@@ -18,7 +18,7 @@ const relicSeasonMissions = {
 
 const judgeRelicHero = {
   "titles": { "en": "Judge’s Relic", "pt": "Relíquia do Judge", "de": "Judges Relikt", "es": "Reliquia de Judge", "fr": "Relique de Judge", "ja": "ジャッジのレリック" },
-  "links": { "en": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Judge%20-%20English.html", "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Juiz.html", "de": "", "es": "", "fr": "", "ja": "" }
+  "links": { "en": "../../hero-wars-alliance/characters-guide/judge-en.html", "pt": "../../hero-wars-alliance/characters-guide/judge-pt.html", "de": "", "es": "", "fr": "", "ja": "" }
 };
 
 const aidanRelicHero = {

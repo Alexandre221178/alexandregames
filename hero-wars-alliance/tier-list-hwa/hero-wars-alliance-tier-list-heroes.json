@@ -659,8 +659,12 @@
   "Judge": {
     "image": "../../imagens/image-shared/judge.webp",
     "guides": {
-      "en": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Judge%20-%20English.html",
-      "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Juiz.html"
+      "en": "../../hero-wars-alliance/characters-guide/judge-en.html",
+      "pt": "../../hero-wars-alliance/characters-guide/judge-pt.html",
+      "es": "../../hero-wars-alliance/characters-guide/judge-es.html",
+      "de": "../../hero-wars-alliance/characters-guide/judge-de.html",
+      "fr": "../../hero-wars-alliance/characters-guide/judge-fr.html",
+      "ja": "../../hero-wars-alliance/characters-guide/judge-ja.html"
     },
     "names": {
        "de": "Richter",
