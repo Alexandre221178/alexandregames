@@ -228,6 +228,57 @@
           }
         }
       ],
+      "skins": [
+        {
+          "name": "Default Skin",
+          "stat": "Intelligence",
+          "bonus": 1365,
+          "level": 60,
+          "derived_bonuses": {
+            "magic_attack": 4095,
+            "magic_defense": 1365,
+            "physical_attack": 1365
+          },
+          "evolution_priority": "Medium-High"
+        },
+        {
+          "name": "Mechanical Skin",
+          "stat": "Magic Attack",
+          "bonus": 10650,
+          "level": 60,
+          "evolution_priority": "Very High"
+        },
+        {
+          "name": "Champion Skin",
+          "stat": "Health",
+          "bonus": 106872,
+          "level": 60,
+          "evolution_priority": "High"
+        },
+        {
+          "name": "Lunar Skin",
+          "stat": "Magic Attack",
+          "bonus": 10650,
+          "level": 60,
+          "evolution_priority": "Very High"
+        },
+        {
+          "name": "Masquerade Skin",
+          "stat": "Magic Defense",
+          "bonus": 10650,
+          "level": 60,
+          "evolution_priority": "Low"
+        },
+        {
+          "name": "Plasma Skin+",
+          "stat": "Magic Penetration",
+          "base_bonus": 10650,
+          "bonus": 21300,
+          "level": 60,
+          "is_skin_plus": true,
+          "evolution_priority": "High"
+        }
+      ],
       "best_teams_overview": "Judge's early shields and recurring stuns give allied damage dealers time to act. The lineups combine protection and control with different damage options.",
       "best_teams": [
         {
