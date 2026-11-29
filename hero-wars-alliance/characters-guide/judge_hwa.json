@@ -1,0 +1,355 @@
+{
+  "game": "Hero Wars Alliance",
+  "heroes": [
+    {
+      "id": "judge",
+      "name": "Judge",
+      "gender": "male",
+      "description": "Judge shields the allies at both ends of the formation early in battle and disrupts enemies with slows and stuns.",
+      "role": ["Control", "Support"],
+      "main_class": "Control",
+      "position": "Middle Line",
+      "level": 120,
+      "main_stat": "Intelligence",
+      "way": "Way of Progress",
+      "how_to_get_soul_stones": ["Arena Shop"],
+      "best_synergy": "Julius and Isaac add shields, Nebula buffs allied damage, Eva provides damage, and Polaris benefits when a stun lands on an already stunned enemy.",
+      "relic_overview": "The Relic gives Judge more stuns and more damage, leaving enemies fewer chances to use their abilities and giving his team more protection. Overload adds a recurring area stun at level 1. Level 10 upgrades Ion Cyclone, level 20 makes Spacial Rift reduce enemy main stats, and level 30 adds magic damage when Judge stuns an enemy.",
+      "relic_try_with": {
+        "heroes": ["Julius", "Eva", "Polaris"],
+        "description": "These Heroes work wonderfully with Judge. He protects them with shields and brings plenty of synergies to the team. Paired with Polaris, he can keep enemies stunned for a long time."
+      },
+      "strong_against": ["Heroes with Dodge"],
+      "strong_against_note": "Great against Heroes who rely on dodging: stunned enemies can't evade attacks. Judge already has plenty of stuns, and his Relic adds even more!",
+      "stats": {
+        "max_with_talisman_of_justice": {
+          "global_attack_percent": 100,
+          "global_defense_percent": 0,
+          "intelligence": 17267,
+          "agility": 3753,
+          "strength": 3858,
+          "health": 1109523,
+          "physical_attack": 37235,
+          "magic_attack": 197084,
+          "armor": 28919,
+          "magic_defense": 60601,
+          "dodge": 0,
+          "vampirism": 0,
+          "armor_penetration": 0,
+          "magic_penetration": 21300,
+          "crit_hit_chance": 0,
+          "magical_crit_hit_chance": 0,
+          "toughness": 4376,
+          "crushing": 0,
+          "magic_reflection": 0,
+          "total_power": 283451
+        },
+        "max_with_talisman_of_condemnation": {
+          "global_attack_percent": 100,
+          "global_defense_percent": 0,
+          "intelligence": 15267,
+          "agility": 3753,
+          "strength": 3858,
+          "health": 1109523,
+          "physical_attack": 35235,
+          "magic_attack": 170789,
+          "armor": 43319,
+          "magic_defense": 58601,
+          "dodge": 0,
+          "vampirism": 0,
+          "armor_penetration": 0,
+          "magic_penetration": 41100,
+          "crit_hit_chance": 0,
+          "magical_crit_hit_chance": 0,
+          "toughness": 4376,
+          "crushing": 0,
+          "magic_reflection": 0,
+          "total_power": 284903
+        }
+      },
+      "talisman_details": {
+        "talisman_of_justice": {
+          "display_name": "Talisman of Justice",
+          "level": 50,
+          "main_stat": "Intelligence",
+          "main_stat_bonus": 2000,
+          "reroll_slots": [
+            {"stat": "Magic Attack", "value": 6600},
+            {"stat": "Magic Attack", "value": 6600},
+            {"stat": "Magic Attack", "value": 6600}
+          ],
+          "total_reroll_bonus": {"stat": "Magic Attack", "value": 19800},
+          "derived_bonuses": {
+            "physical_attack": 2000,
+            "magic_attack": 6000,
+            "magic_defense": 2000
+          },
+          "recommended_for": "Stronger Force Field shields and higher Magic Attack scaling on Judge's skills."
+        },
+        "talisman_of_condemnation": {
+          "display_name": "Talisman of Condemnation",
+          "level": 50,
+          "main_stat": "Armor",
+          "main_stat_bonus": 12000,
+          "reroll_slots": [
+            {"stat": "Magic Penetration", "value": 6600},
+            {"stat": "Magic Penetration", "value": 6600},
+            {"stat": "Magic Penetration", "value": 6600}
+          ],
+          "total_reroll_bonus": {"stat": "Magic Penetration", "value": 19800},
+          "recommended_for": "Matchups where Judge needs more protection against physical damage or more Magic Penetration."
+        },
+        "talisman_2_available": true,
+        "stat_comparison_note": "The maximum-stat comparison shows a difference of 14,400 Armor and 26,295 Magic Attack. The reason those differences exceed the listed talisman bonuses is unconfirmed."
+      },
+      "skills": [
+        {
+          "id": 1,
+          "variant": "base",
+          "color": "gray",
+          "level": 120,
+          "is_ultimate": true,
+          "name": "Ion Cyclone",
+          "type": ["Magic Damage"],
+          "description": "Creates a lightning storm that deals magic damage to every enemy 4 times.",
+          "hits_per_enemy": 4,
+          "damage_per_hit": "20% Magic Attack + 4800",
+          "relic_boost": {
+            "legendary_relic_level": 10,
+            "name": "Ion Cyclone legendary",
+            "description": "The skill now hits each enemy 0.6 times more.",
+            "tip": "Even more damage and stuns (thanks to his Purple Skill)!",
+            "great_synergy_with": ["Polaris"],
+            "reported_additional_hits_per_enemy": 0.6,
+            "relic_total_stats_gain": {
+              "health": 75545,
+              "magic_attack": 7644
+            },
+            "relic_unlocks": {
+              "relic_shards_level_2_to_10": 280,
+              "total_relic_shards_level_0_to_10": 330
+            }
+          }
+        },
+        {
+          "id": 2,
+          "variant": "base",
+          "color": "green",
+          "level": 120,
+          "name": "Force Field",
+          "type": ["Shield"],
+          "description": "Casts a shield on the rightmost and leftmost allies. The shield absorbs all damage.",
+          "shield_durability": "160% Magic Attack + 7200"
+        },
+        {
+          "id": 3,
+          "variant": "base",
+          "color": "blue",
+          "level": 100,
+          "name": "Spacial Rift",
+          "type": ["Slow", "Control"],
+          "description": "Chance to slow is lowered if the target's level is above 120\nCreates a spacial rift in the middle of the enemy team for 7 seconds. The rift slows nearby enemies.",
+          "duration_seconds": 7,
+          "slow_chance_reduced_above_target_level": 120,
+          "relic_boost": {
+            "legendary_relic_level": 20,
+            "name": "Spacial Rift Legendary",
+            "description": "Judge now reduces the main stat of enemies while they are in the Spatial Rift area.",
+            "tip": "Reducing the enemy's Main Stat comes in handy, too! Heroes who rely on dodging will evade less often, while crit-focused Heroes will land fewer critical hits and so on. And Nebula can boost the Main Stat, making a team with her even more effective.",
+            "great_synergy_with": ["Eva", "Nebula"],
+            "main_stat_decrease": "3% Magic Attack",
+            "displayed_main_stat_decrease_with_talisman_of_condemnation": 5123,
+            "relic_total_stats_gain": {
+              "health": 212093,
+              "magic_attack": 21182
+            },
+            "relic_unlocks": {
+              "relic_shards_level_11_to_20": 800,
+              "total_relic_shards_level_0_to_20": 1130
+            }
+          }
+        },
+        {
+          "id": 4,
+          "variant": "base",
+          "color": "violet",
+          "level": 80,
+          "name": "Enhanced Generator",
+          "type": ["Stun", "Control"],
+          "description": "Chance to stun is lowered if the target's level is above 120\nEnhances Judge's abilities with stun effects.\nIon Cyclone stuns for 5 sec. on hit.\nForce Field stuns nearby enemies every 193 sec. for 1 sec.\nSpatial Rift stuns for 1 sec. on dissipation.",
+          "stun_chance_reduced_above_target_level": 120,
+          "ion_cyclone_reported_stun_duration_seconds": 5,
+          "force_field_stun_duration_seconds": 1,
+          "force_field_reported_stun_interval_seconds": 193,
+          "spacial_rift_stun_duration_seconds": 1
+        },
+        {
+          "id": 5,
+          "variant": "legendary",
+          "legendary_relic_level": 1,
+          "name": "Overload",
+          "type": ["Stun", "Control", "Magic Damage"],
+          "description": "Once every 11 sec., stuns the central enemy and all enemies around them for 2 seconds. If an enemy is already stunned, extends the stun by 2 seconds and deals magic damage to them.",
+          "tip": "More stuns and another source of damage! There's a good chance to keep enemies under control for longer. This works especially well with Polaris: she boosts Magic Damage against stunned enemies and can stun them herself!",
+          "great_synergy_with": ["Polaris"],
+          "interval_seconds": 11,
+          "stun_duration_seconds": 2,
+          "stun_extension_seconds": 2,
+          "damage_to_already_stunned_enemies": "150% Magic Attack",
+          "displayed_damage_with_talisman_of_condemnation": 256184,
+          "relic_total_stats_gain": {
+            "health": 42658,
+            "magic_attack": 4260
+          },
+          "relic_unlocks": {
+            "relic_shards_level_0_to_1": 50,
+            "total_relic_shards_level_0_to_1": 50
+          }
+        },
+        {
+          "id": 6,
+          "variant": "legendary",
+          "legendary_relic_level": 30,
+          "name": "Punishing Shock",
+          "type": ["Magic Damage"],
+          "description": "When Judge stuns an enemy, he deals additional magic damage to them. This damage cannot stun.",
+          "tip": "This skill adds bonus damage to every enemy Judge stuns!",
+          "trigger": "Judge stuns an enemy",
+          "damage": "30% Magic Attack",
+          "displayed_damage_with_talisman_of_condemnation": 51236,
+          "damage_can_stun": false,
+          "relic_total_stats_gain": {
+            "health": 430848,
+            "magic_attack": 43027
+          },
+          "relic_unlocks": {
+            "relic_shards_level_21_to_30": 1750,
+            "total_relic_shards_level_0_to_30": 2880
+          }
+        }
+      ],
+      "best_teams_overview": "Judge's early shields and recurring stuns give allied damage dealers time to act. The lineups combine protection and control with different damage options.",
+      "best_teams": [
+        {
+          "rank": 1,
+          "heroes": [
+            {"hero": "Eva", "talisman": "T1"},
+            {"hero": "Isaac", "talisman": "T2"},
+            {"hero": "Nebula", "talisman": "T2"},
+            {"hero": "Judge", "talisman": "T1"},
+            {"hero": "Julius", "talisman": "T2"}
+          ]
+        },
+        {
+          "rank": 2,
+          "heroes": [
+            {"hero": "Eva", "talisman": "T1"},
+            {"hero": "Polaris", "talisman": "T1"},
+            {"hero": "Nebula", "talisman": "T2"},
+            {"hero": "Judge", "talisman": "T1"},
+            {"hero": "Julius", "talisman": "T2"}
+          ]
+        },
+        {
+          "rank": 3,
+          "heroes": [
+            {"hero": "Polaris", "talisman": "T1"},
+            {"hero": "Isaac", "talisman": "T2"},
+            {"hero": "Nebula", "talisman": "T2"},
+            {"hero": "Judge", "talisman": "T1"},
+            {"hero": "Julius", "talisman": "T2"}
+          ]
+        },
+        {
+          "rank": 4,
+          "heroes": [
+            {"hero": "Eva", "talisman": "T1"},
+            {"hero": "Polaris", "talisman": "T1"},
+            {"hero": "Judge", "talisman": "T1"},
+            {"hero": "Byrna", "talisman": "T2"},
+            {"hero": "Julius", "talisman": "T2"}
+          ]
+        },
+        {
+          "rank": 5,
+          "heroes": [
+            {"hero": "Eva", "talisman": "T1"},
+            {"hero": "Polaris", "talisman": "T1"},
+            {"hero": "Isaac", "talisman": "T2"},
+            {"hero": "Judge", "talisman": "T1"},
+            {"hero": "Julius", "talisman": "T2"}
+          ]
+        },
+        {
+          "rank": 6,
+          "heroes": [
+            {"hero": "Eva", "talisman": "T1"},
+            {"hero": "Isaac", "talisman": "T2"},
+            {"hero": "Folio", "talisman": "T2"},
+            {"hero": "Judge", "talisman": "T1"},
+            {"hero": "Julius", "talisman": "T2"}
+          ]
+        }
+      ],
+      "relic_pvp_tests": {
+        "description": "Judge's attack teams were tried against four defensive lineups at Relic levels 0, 1, 10, 20, and 30. Some trials used substitutions.",
+        "defense_teams": [
+          {
+            "id": 1,
+            "heroes": ["Julius", "Satori", "Byrna", "Crow", "Folio"]
+          },
+          {
+            "id": 2,
+            "heroes": ["Electra von Grave", "Tempus", "Iris", "Polaris", "Phobos"]
+          },
+          {
+            "id": 3,
+            "heroes": ["Julius", "Kayla", "Guus", "Peech", "Aidan"]
+          },
+          {
+            "id": 4,
+            "heroes": ["Yasmine", "Dante", "Byrna", "Guus", "Octavia"]
+          }
+        ],
+        "results": [
+          {
+            "legendary_relic_level": 0,
+            "observations": [
+              "Results were weak across the four defenses. Kayla and Aidan were the toughest matchup, with a few wins from the Judge, Isaac, and Julius core.",
+              "Attack teams with Polaris or Folio struggled against Satori, who punishes bonus energy gain."
+            ]
+          },
+          {
+            "legendary_relic_level": 1,
+            "observations": [
+              "The tester estimated an overall improvement of about 30%. Kayla and Aidan remained the hardest matchup.",
+              "Replacing Nebula or Folio with Somna helped against Kayla and Aidan."
+            ]
+          },
+          {
+            "legendary_relic_level": 10,
+            "observations": [
+              "Results improved substantially. Some lineups won 10 of 10 battles against Kayla and Aidan without Somna.",
+              "Polaris lineups also performed better against Satori. A Byrna variant was tried for extra energy.",
+              "Level 10 looked promising as an upgrade stopping point, although results still varied by matchup."
+            ]
+          },
+          {
+            "legendary_relic_level": 20,
+            "observations": [
+              "Performance improved again, with especially encouraging results against Yasmine's dodge lineup.",
+              "The impact of Spacial Rift's main-stat reduction on Dodge and Crit Hit Chance still needs isolated testing."
+            ]
+          },
+          {
+            "legendary_relic_level": 30,
+            "observations": [
+              "Punishing Shock increased Judge's damage and the Progress lineups improved overall. Win rates still varied across the four defenses.",
+              "Isaac and Polaris had no Relics in these tests. Any gains from future Relics for those heroes remain speculative."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
