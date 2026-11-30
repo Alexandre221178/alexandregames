@@ -1,4 +1,4 @@
-/* calendar-hwa data for Alexandre Games - Last updated: 2026-11-25T21:44:51-03:00
+/* calendar-hwa data for Alexandre Games - Last updated: 2026-11-29T21:21:20-03:00
    - Keep links per language empty when you want to fill them manually
    - Image and paths are relative to the page that includes the calendar
 */
