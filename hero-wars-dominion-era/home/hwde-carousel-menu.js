@@ -1,15 +1,15 @@
 (function(){
   // Carousel multi-language injector  npm run update-hwde-hwde 
   const slides = [
-    {
-      link: "../../hero-wars-dominion-era/characters/karkh-en.html",
-      src500: "../../hero-wars-dominion-era/images/hero/karkh/karkh-500px.webp",
-      src400: "../../hero-wars-dominion-era/images/hero/karkh/karkh-400px.webp",
-      alt: "K'arkh for Hero Wars: Dominion Era",
-      title: "K'arkh for Hero Wars: Dominion Era.",
-      strong: "Guide: K'arkh - Hero Wars: Dominion Era",
-      updated: "Updated: November, 2026."
-    },
+     {
+  link: "../../hero-wars-dominion-era/titans/pallant-en.html",
+  src500: "../../hero-wars-dominion-era/images/titans-hwde/pallant/pallant-500px.webp",
+  src400: "../../hero-wars-dominion-era/images/titans-hwde/pallant/pallant-400px.webp",
+  alt: "Pallant for Hero Wars: Dominion Era",
+  title: "Pallant for Hero Wars: Dominion Era.",
+  strong: "Guide: Pallant - Hero Wars: Dominion Era",
+  updated: "Updated: November, 2026."
+},
     {
       link: "../../hero-wars-dominion-era/characters/wodryn-en.html",
       src500: "../../hero-wars-dominion-era/images/hero/wodryn/wodryn-500px.webp",
@@ -48,6 +48,15 @@
       strong: "Guide: Eva - Hero Wars: Dominion Era",
       updated: "Updated: November, 2026."
     },
+    {
+      link: "../../hero-wars-dominion-era/characters/karkh-en.html",
+      src500: "../../hero-wars-dominion-era/images/hero/karkh/karkh-500px.webp",
+      src400: "../../hero-wars-dominion-era/images/hero/karkh/karkh-400px.webp",
+      alt: "K'arkh for Hero Wars: Dominion Era",
+      title: "K'arkh for Hero Wars: Dominion Era.",
+      strong: "Guide: K'arkh - Hero Wars: Dominion Era",
+      updated: "Updated: November, 2026."
+    },
         
     {
       link: "../../hero-wars-dominion-era/guide/mysterious-island-en.html",
@@ -73,15 +82,7 @@
       updated: "Updated: Monthly."
     },
     
-     {
-      link: "../../hero-wars-dominion-era/characters/astrid-and-lucas-en.html",
-      src500: "../../hero-wars-dominion-era/images/hero/astrid-and-lucas/astrid-and-lucas-500px.webp",
-      src400: "../../hero-wars-dominion-era/images/hero/astrid-and-lucas/astrid-and-lucas-400px.webp",
-      alt: "Astrid and Lucas for Hero Wars: Dominion Era",
-      title: "Astrid and Lucas for Hero Wars: Dominion Era.",
-      strong: "Guide: Astrid and Lucas - Hero Wars: Dominion Era",
-      updated: "Updated: September, 2026."
-    },
+     
    
     {
       link: "../../hero-wars-dominion-era/characters/adam-en.html",
@@ -93,25 +94,7 @@
       updated: "Updated: September, 2026."
     },
     
-{
-  link: "../../hero-wars-dominion-era/titans/valdur-en.html",
-  src500: "../../hero-wars-dominion-era/images/titans-hwde/valdur/valdur-500px.webp",
-  src400: "../../hero-wars-dominion-era/images/titans-hwde/valdur/valdur-400px.webp",
-  alt: "Valdur for Hero Wars: Dominion Era",
-  title: "Valdur for Hero Wars: Dominion Era.",
-  strong: "Guide: Valdur - Hero Wars: Dominion Era",
-  updated: "Updated: August, 2026."
-},
 
-    {
-  link: "../../hero-wars-dominion-era/titans/alecto-en.html",
-  src500: "../../hero-wars-dominion-era/images/titans-hwde/alecto/alecto-500px.webp",
-  src400: "../../hero-wars-dominion-era/images/titans-hwde/alecto/alecto-400px.webp",
-  alt: "Alecto for Hero Wars: Dominion Era",
-  title: "Alecto for Hero Wars: Dominion Era.",
-  strong: "Guide: Alecto - Hero Wars: Dominion Era",
-  updated: "Updated: August, 2026."
-},
 
     {
       link: "../../hero-wars-dominion-era/guide/how-to-defeat-seymour-en.html",
@@ -162,6 +145,35 @@
   ];
 
   /* - Eventos Especiais(traducoes esta abaixo):
+{
+  link: "../../hero-wars-dominion-era/titans/valdur-en.html",
+  src500: "../../hero-wars-dominion-era/images/titans-hwde/valdur/valdur-500px.webp",
+  src400: "../../hero-wars-dominion-era/images/titans-hwde/valdur/valdur-400px.webp",
+  alt: "Valdur for Hero Wars: Dominion Era",
+  title: "Valdur for Hero Wars: Dominion Era.",
+  strong: "Guide: Valdur - Hero Wars: Dominion Era",
+  updated: "Updated: August, 2026."
+},
+
+    {
+  link: "../../hero-wars-dominion-era/titans/alecto-en.html",
+  src500: "../../hero-wars-dominion-era/images/titans-hwde/alecto/alecto-500px.webp",
+  src400: "../../hero-wars-dominion-era/images/titans-hwde/alecto/alecto-400px.webp",
+  alt: "Alecto for Hero Wars: Dominion Era",
+  title: "Alecto for Hero Wars: Dominion Era.",
+  strong: "Guide: Alecto - Hero Wars: Dominion Era",
+  updated: "Updated: August, 2026."
+},
+{
+      link: "../../hero-wars-dominion-era/characters/astrid-and-lucas-en.html",
+      src500: "../../hero-wars-dominion-era/images/hero/astrid-and-lucas/astrid-and-lucas-500px.webp",
+      src400: "../../hero-wars-dominion-era/images/hero/astrid-and-lucas/astrid-and-lucas-400px.webp",
+      alt: "Astrid and Lucas for Hero Wars: Dominion Era",
+      title: "Astrid and Lucas for Hero Wars: Dominion Era.",
+      strong: "Guide: Astrid and Lucas - Hero Wars: Dominion Era",
+      updated: "Updated: September, 2026."
+    },
+
  {
       link: "../../hero-wars-dominion-era/events-special-hwde/mead-festival-missions-en.html",
       src500: "../../hero-wars-dominion-era/images/events-special/mead-festival-missions/mead-festival-missions-500px.webp",

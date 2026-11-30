@@ -1,0 +1,98 @@
+{
+  "name": "Pallant",
+  "game": "Hero Wars: Dominion Era",
+  "element": "Distortion",
+  "roles": ["tank"],
+  "gender": "male",
+  "obtention": "Circle of Summoning",
+  "basic_attack": {
+    "value": 1095324,
+    "type": "100% physical attack",
+    "interval_seconds": 3
+  },
+  "stats": {
+    "health": 10882677,
+    "power": 234213,
+    "attack": 1095324,
+    "elemental_attack": 479475,
+    "elemental_armor": 224532
+  },
+  "appearance": {
+    "in_game": "Default Skin",
+    "portrait": "Pallant"
+  },
+  "skills": [
+    {
+      "name": "Shock Impulse",
+      "type": "ultimate",
+      "color": "white",
+      "description": "Deals 3,285,972 damage to the nearest enemy and knocks them back, restoring Pallant's Health by 150% of the damage dealt. The knocked-back target deals 1,971,583 damage to each of its allies in its path.",
+      "target": "nearest enemy",
+      "damage": 3285972,
+      "damage_formula": "300% physical attack",
+      "healing_percent_of_damage_dealt": 150,
+      "knockback_damage": 1971583,
+      "knockback_damage_formula": "180% physical attack"
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default Skin",
+      "stats": {
+        "health": 1022985,
+        "power": 5217
+      }
+    },
+    {
+      "name": "Primordial Skin",
+      "stats": {
+        "elemental_armor": 49065,
+        "power": 15651
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Zorval's Providence",
+      "stats": {
+        "elemental_damage": 479475,
+        "power": 32604
+      }
+    },
+    {
+      "name": "Crown of Distortion",
+      "stats": {
+        "elemental_armor": 175467,
+        "power": 55973
+      }
+    },
+    {
+      "name": "Distorted Defense Seal",
+      "stats": {
+        "health": 3995583,
+        "physical_attack": 299673,
+        "power": 40755
+      }
+    },
+    {
+      "name": "Elemental Spirit of Distortion",
+      "stats": {
+        "physical_attack": 299673,
+        "power_per_titan": 20377
+      }
+    }
+  ],
+  "levels": {
+    "stats": {
+      "health": 5845907,
+      "physical_attack": 495064,
+      "power": 63478
+    }
+  },
+  "pallant_best_teams": [
+    {
+      "composition": ["Valdur", "Tenebris", "Orm", "Alecto", "Pallant"],
+      "notes": "Use Tenebris in the Distortion lineup until Metida, the Distortion Super Titan, arrives in Hero Wars: Dominion Era."
+    }
+  ]
+}

@@ -200,6 +200,7 @@
 "update-lumira-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js titans lumira",
 
 "update-orm-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js titans orm",
+"update-pallant-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js titans pallant",
 
 "update-umbra-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js titans umbra",
 "update-valdur-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js titans valdur"

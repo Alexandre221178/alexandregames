@@ -33,6 +33,26 @@ window.CALENDAR_MONTH_HEADER = {
   "ja": "パラント＆ヒーローシーズン — 2026年11月30日〜12月27日"
 };
 
+const pallantGuide = {
+  titles: {
+    en: "📖 Pallant Guide",
+    pt: "📖 Guia do Pallant",
+    de: "📖 Pallant-Leitfaden",
+    es: "📖 Guía de Pallant",
+    fr: "📖 Guide de Pallant",
+    ja: "📖 パラント攻略ガイド"
+  },
+  links: {
+    en: "../../hero-wars-dominion-era/titans/pallant-en.html",
+    pt: "../../hero-wars-dominion-era/titans/pallant-pt.html",
+    de: "../../hero-wars-dominion-era/titans/pallant-de.html",
+    es: "../../hero-wars-dominion-era/titans/pallant-es.html",
+    fr: "../../hero-wars-dominion-era/titans/pallant-fr.html",
+    ja: "../../hero-wars-dominion-era/titans/pallant-ja.html"
+  },
+  noStrip: true
+};
+
 window.CALENDAR_DATA = [
   {
     "weekday": "Monday",
@@ -42,6 +62,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -79,6 +100,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -112,6 +134,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -136,6 +159,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -160,6 +184,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -199,6 +224,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -228,6 +254,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
         "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
@@ -470,6 +497,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -490,7 +518,8 @@ window.CALENDAR_DATA = [
       },
       {
         "titles": { "en": "🥋 Pallant: New Primordial Skin", "pt": "🥋 Pallant: Nova Skin Primordial", "de": "🥋 Pallant: Neuer urzeitlicher Skin", "es": "🥋 Pallant: Nuevo aspecto primordial", "fr": "🥋 Pallant : Nouveau skin primordial", "ja": "🥋 パラント：新原初のスキン" },
-        "labelOnly": true
+        "links": Object.fromEntries(Object.entries(pallantGuide.links).map(([lang, url]) => [lang, url + "#skins"])),
+        "noStrip": true
       }
     ]
   },
@@ -502,6 +531,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -530,6 +560,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -558,6 +589,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -591,6 +623,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -629,6 +662,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
@@ -657,6 +691,7 @@ window.CALENDAR_DATA = [
     "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
     "labelOnly": true,
     "extra": [
+      pallantGuide,
       {
         "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
         "labelOnly": true
