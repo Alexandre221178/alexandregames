@@ -38,6 +38,19 @@
                     "armor_penetration": 45088,
                     "critical_hit_chance": 13149,
                     "crushing": 7307
+                },
+                "max_with_talisman_of_sniper": {
+                    "agility": 13547,
+                    "intelligence": 2046,
+                    "strength": 2771,
+                    "health": 724927,
+                    "physical_attack": 110709,
+                    "magic_attack": 6138,
+                    "physical_armor": 33767,
+                    "magical_armor": 3879,
+                    "armor_penetration": 25288,
+                    "critical_hit_chance": 13149,
+                    "crushing": 7307
                 }
             },
             "talisman_details": {
@@ -58,6 +71,21 @@
                         { "stat": "splittingPhysicalArmor", "value": 6600 },
                         { "stat": "splittingPhysicalArmor", "value": 6600 }
                     ]
+                },
+                "talisman_of_sniper": {
+                    "coin_talisman": 0,
+                    "display_name": "Talisman of Sniper",
+                    "border": {
+                        "level": 50,
+                        "main_stat": "Health",
+                        "main_stat_value": 110000
+                    },
+                    "rerolls": [
+                        { "stat": "physical_armor", "value": 6600 },
+                        { "stat": "physical_armor", "value": 6600 },
+                        { "stat": "physical_armor", "value": 6600 }
+                    ],
+                    "total_reroll_bonus": { "stat": "Armor", "value": 19800 }
                 }
             },
             "skills": [
