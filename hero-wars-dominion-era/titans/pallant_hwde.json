@@ -93,6 +93,34 @@
     {
       "composition": ["Valdur", "Tenebris", "Orm", "Alecto", "Pallant"],
       "notes": "Use Tenebris in the Distortion lineup until Metida, the Distortion Super Titan, arrives in Hero Wars: Dominion Era."
+    },
+    {
+      "composition": ["Lumira", "Valdur", "Alecto", "Pallant", "Rigel"],
+      "totems": [
+        { "name": "Elemental Distortion", "elemental_skill": "Dark Matter", "primal_skill": "Primal Zeal" },
+        { "name": "Supernova", "elemental_skill": "Dreamveil", "primal_skill": "Echo Aegis" }
+      ]
+    },
+    {
+      "composition": ["Valdur", "Tenebris", "Alecto", "Pallant", "Brustar"],
+      "totems": [
+        { "name": "Elemental Distortion", "elemental_skill": "Dark Matter", "primal_skill": "Primal Zeal" },
+        { "name": "Black Hole", "elemental_skill": "Nova Flare", "primal_skill": "Call of Elements" }
+      ]
+    },
+    {
+      "composition": ["Valdur", "Tidus", "Nova", "Alecto", "Pallant"],
+      "totems": [
+        { "name": "Elemental Distortion", "elemental_skill": "Dark Matter", "primal_skill": "Primal Zeal" },
+        { "name": "Blessing of the Deep", "elemental_skill": "The Depths Whisper", "primal_skill": "Pulse of the Ancients" }
+      ]
+    },
+    {
+      "composition": ["Valdur", "Tidus", "Hyperion", "Alecto", "Pallant"],
+      "totems": [
+        { "name": "Elemental Distortion", "elemental_skill": "Dark Matter", "primal_skill": "Primal Zeal" },
+        { "name": "Blessing of the Deep", "elemental_skill": "The Depths Whisper", "primal_skill": "Pulse of the Ancients" }
+      ]
     }
   ]
 }
