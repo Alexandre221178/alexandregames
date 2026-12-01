@@ -268,6 +268,21 @@ function injectGiveawayStyles() {
   document.head.appendChild(style);
 }
 
+function renderGiveawayAnnouncement(content) {
+  const title = content.title || content.heading;
+  const blocks = [content.para1, content.para2, content.para3, content.para4, content.para5]
+    .filter(Boolean)
+    .map(paragraph => `<div>${paragraph}</div>`)
+    .join('');
+
+  if (!title && !blocks) return '';
+
+  return `<div class="alexandre-tips">
+  ${title ? `<h2>${title}</h2>` : ''}
+${blocks}
+</div>`;
+}
+
 function injectGiveawayContent() {
   const pathname = window.location.pathname;
   let lang = 'en';
@@ -303,25 +318,15 @@ function injectGiveawayContent() {
   const giveaway = giveawaySource
     ? (giveawaySource.giveaway || giveawaySource)
     : {};
-  const announcementBlocks = [announcement.para1, announcement.para2, announcement.para3, announcement.para4, announcement.para5]
-    .filter(Boolean)
-    .map(content => `<div>${content}</div>`)
-    .join('');
-  const announcementTitle = announcement.title || announcement.heading;
   const rewards = Array.isArray(giveaway.rewards) ? giveaway.rewards : [];
-  const hasAnnouncement = Boolean(announcementTitle || announcementBlocks.trim());
   const hasRewards = rewards.length > 0;
   const useCompactLayout = giveaway.layout === 'compact';
-
-  if (!hasAnnouncement && !hasRewards) return;
+  const hasSeparateAnnouncement = announcement !== giveaway;
 
   let html = '';
 
-  if (hasAnnouncement && (!useCompactLayout || announcementSource !== giveawaySource)) {
-    html += `<div class="alexandre-tips">
-  ${announcementTitle ? `<h2>${announcementTitle}</h2>` : ''}
-${announcementBlocks}
-</div>`;
+  if (!useCompactLayout || hasSeparateAnnouncement) {
+    html += renderGiveawayAnnouncement(announcement);
   }
 
   if (useCompactLayout) {
@@ -338,9 +343,7 @@ ${announcementBlocks}
       const winnerLabel = escapeGiveawayHtml(reward.winner_label || '');
       return `<p class="giveaway-winner">${escapeGiveawayHtml(giveaway.winnerHeader || 'Winner ID')}: <strong>${winnerLabel || winnerId}</strong>${winnerLabel ? `<span>ID ${winnerId}</span>` : ''}</p>`;
     }).join('');
-    const giveawayTitle = announcementSource === giveawaySource
-      ? announcementTitle
-      : giveaway.title || giveaway.heading;
+    const giveawayTitle = giveaway.title || giveaway.heading;
     container.innerHTML = html + `<section class="alexandre-tips giveaway-compact">
       ${giveawayTitle ? `<h2>${giveawayTitle}</h2>` : ''}
       <div>${giveaway.para1 || ''}</div>
@@ -353,6 +356,10 @@ ${announcementBlocks}
       ${giveaway.detailsHtml ? `<details class="giveaway-details"><summary>${escapeGiveawayHtml(giveaway.detailsLabel || 'Details')}</summary>${giveaway.detailsHtml}</details>` : ''}
     </section>`;
     return;
+  }
+
+  if (hasSeparateAnnouncement) {
+    html += renderGiveawayAnnouncement(giveaway);
   }
 
   if (hasRewards) {
@@ -417,7 +424,7 @@ ${announcementBlocks}
 </div>`;
   }
 
-  container.innerHTML = html;
+  if (html) container.innerHTML = html;
 }
 
 // Chama a função quando o DOM estiver pronto
