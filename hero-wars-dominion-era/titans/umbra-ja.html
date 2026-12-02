@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta property="article:published_time" content="2026-06-20T20:32:02-03:00">
-<meta property="article:modified_time" content="2026-06-20T20:32:02-03:00">
+<meta property="article:modified_time" content="2026-12-02T16:04:59-03:00">
 
-<link rel="stylesheet" href="../../css/estilo13z.css">
+<link rel="stylesheet" href="../../css/estilo13al07.css">
 
 <title>アンブラ攻略：闇の最強サモナー｜ヒーローウォーズ：ドミニオン・エラ</title>
 <meta name="description" content="ヒーローウォーズ：ドミニオン・エラのアンブラを、スキル、カリゴの計算式、スキン、アーティファクト、トーテム融合、対策、最強チームまで解説。">
@@ -75,11 +75,64 @@
       margin-left: 13px;
     }
   }
+  @media (max-width: 768px) {
+    body {
+      width: auto;
+      margin-inline: 0;
+    }
+    .container-principal {
+      --umbra-mobile-gutter: 16px;
+      padding-inline: var(--umbra-mobile-gutter);
+    }
+    #menu-container {
+      width: auto;
+      margin-inline: calc(-1 * var(--umbra-mobile-gutter));
+    }
+    #ad-mobile {
+      max-width: 100%;
+    }
+  }
 </style>
 </head>
 <body>
+<div class="container-principal">
+<div class="container-fixo">
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        function inserirAnuncio(id) {
+            var adContainer = document.getElementById(id);
+            if (adContainer) {
+                adContainer.style.display = "block";
+                var adDiv = document.createElement("ins");
+                adDiv.className = "adsbygoogle";
+                adDiv.style.display = "block";
+                adDiv.setAttribute("data-ad-client", "ca-pub-7838775403194689");
+                adDiv.setAttribute("data-ad-slot", "5099130776");
+                adDiv.setAttribute("data-ad-format", "auto");
+                adDiv.setAttribute("data-full-width-responsive", "true");
+                adContainer.appendChild(adDiv);
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            }
+        }
+
+        if (window.innerWidth > 768) {
+            inserirAnuncio("ad-desktop"); // Mostra no desktop
+        } else {
+            inserirAnuncio("ad-mobile"); // Mostra no mobile
+        }
+    });
+</script>
+
+<div class="menu-fixo">
+    <!-- O conteúdo do menu será inserido aqui via JavaScript -->
+
+</div>
+<!-- Anúncio para Desktop -->
+<div id="ad-desktop" style="display: block;"> </div>
+</div>
+
 <div class="container">
-<div id="menu-container"></div>
+<div id="menu-container"></div><!-- Contêiner do menu -->
 <script src="../../alex-java/nav13-global-ja.js" defer></script>
 <script src="../../alex-java/lazy-load.js"></script>
 
@@ -103,20 +156,7 @@
 </div>
 </header>
 
-<div class="ad-fold-container">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7838775403194689"
-   crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-   style="display:block; width:100%; height:auto;"
-   data-ad-client="ca-pub-7838775403194689"
-   data-ad-slot="5099130776"
-   data-ad-format="auto"
-   data-full-width-responsive="true"></ins>
-<script>
-   (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-</div>
-
+<div id="ad-mobile" style="display: none;"></div>
 <div id="second-half" class="hidden">
 
 <div class="content-wrapper">
@@ -167,12 +207,12 @@
   <li><strong>役割：</strong> サモナー</li>
   <li><strong>属性：</strong> 闇</li>
   <li><strong>ポジション：</strong> 14（中列）</li>
-  <li><strong>パワー：</strong> 218,567</li>
+  <li><strong>パワー：</strong> 249,870</li>
   <li><strong>攻撃：</strong> 795,605</li>
   <li><strong>通常攻撃：</strong> 3.8秒ごとに799,605</li>
   <li><strong>エレメンタル攻撃：</strong> 479,475</li>
   <li><strong>体力：</strong> 14,881,865</li>
-  <li><strong>エレメンタルアーマー：</strong> 175,467</li>
+  <li><strong>エレメンタルアーマー：</strong> 273,597</li>
   <li><strong>シナジー：</strong> 闇タイタン、カリゴ、闇の精霊のトーテム</li>
 </ul>
 </div>
@@ -292,7 +332,7 @@
 <div class="sectionx">
 <section class="best-skin-section" id="best-skin-umbra">
 <h2>タイタン・アンブラの最適スキン - ヒーローウォーズ：ドミニオン・エラ</h2>
-<p>アンブラには現在スキンが1つあり、それは彼が最も欲しいステータスである体力です。体力が増えるとアンブラは生き残りやすくなり、カリゴの潜在的な爆発も大きくなります。</p>
+<p>まずデフォルトスキンを強化しましょう。体力が増えるとアンブラが生き残りやすくなり、カリゴの爆発で狙えるダメージも大きくなります。プライモーディアルスキンはエレメンタルアーマーを増やし、PvPで光属性のタイタンと戦う際に役立ちます。</p>
 
 <div class="emblem">
     <div class="emblem-title">
@@ -303,6 +343,17 @@
 <p><strong>体力：+1,022,985 | パワー：+5,217</strong></p>
 <p><strong>PvP強化優先度：</strong> <span style="color: #006400;"><b>非常に高い</b></span> - これはアンブラにとって最良のスキン投資です。体力は2つの要素を同時に改善します。アンブラが長く生き残り、カリゴもより硬くなります。計算式：<b style="color: #027b02;">（カリゴのボーナス体力 = 1,022,985 x 30% = 体力+306,896）</b>。カリゴが最後までその追加体力を維持できれば、追加の最終爆発ダメージになります。</p>
 <p><strong>ダンジョン強化優先度：</strong> <span style="color: #4CAF50;"><b>高い</b></span> - 混合5v5ダンジョン部屋では、体力はすべての属性に対して機能し、カリゴにも役立つため、今でも最も安全なステータスです。アンブラは単一属性ダンジョンの中核タイタンではないため、リソースが限られている場合はメインのダンジョンタンクを強化した後に上げましょう。</p>
+</div>
+
+<div class="emblem">
+    <div class="emblem-title">
+        <img src="../../hero-wars-dominion-era/images/titans-hwde/umbra/skin-primordial-icon.webp" alt="アンブラのプライモーディアルスキン" title="アンブラのプライモーディアルスキン - ヒーローウォーズ：ドミニオン・エラ" loading="lazy">
+        <h3>プライモーディアルスキン</h3>
+    </div>
+
+<p><strong>エレメンタルアーマー：+98,130 | パワー：+31,303</strong></p>
+<p><strong>PvP強化優先度：</strong> <span style="color: #4CAF50;"><b>高い</b></span> - デフォルトスキンの次に強化すると、光属性のタイタンから受けるエレメンタルダメージに耐えやすくなります。</p>
+<p><strong>ダンジョン強化優先度：</strong> <span style="color: #F44336;"><b>低い</b></span> - 混合部屋では、アンブラの生存力とカリゴの体力を高めるデフォルトスキンを優先しましょう。</p>
 </div>
 </section>
 </div>
@@ -739,6 +790,7 @@
 })();
 </script>
 
+</div>
 </div>
 </div>
 </body>
