@@ -10,6 +10,9 @@
   rewards:['energy x500'] },
 https://www.hero-wars.com/?nx_source=group_posting_boxweb&gift_id=CUBSAvOSJn
 */window.HWDE_GIFTS = [
+
+  { date:'2026-12-03', type:'link', giftId:'bcd7e317c56d65f3e85fb299f03bc7a3', note:'level',
+  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
   { date:'2026-12-03', type:'link', giftLinkWeb:'https://herowars.me/4AioRUE', giftLinkFb:'https://herowars.me/4jrn7RT', note:'until|2026-12-07T02:00:00Z',
   rewards:['energy x500'] },
   { date:'2026-12-02', type:'link', giftId:'2b4ad39cbe7fba47583da3f43f71f215', note:'level',
