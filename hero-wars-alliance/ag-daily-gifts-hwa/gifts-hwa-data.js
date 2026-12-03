@@ -18,74 +18,43 @@ window.HWA_GIFTS = [
 { date:'2026-11-29', type:'hub', code:'QUICKRESEARCH', note:'until|2026-12-20T01:00:00Z',
    rewards:['large-skin-stone-chest x5', 'energy x100' ] },
 
-{ date:'2026-11-29', type:'daily', mission:'2-5', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
-{ date:'2026-11-28', type:'daily', mission:'3-5', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
    { date:'2026-12-27', type:'hub', code:'PRESIDENT', note:'until|2026-12-20T01:00:00Z',
     rewards:['world-energy x30', '1h-research-speedup X1', '1h-training-speedup x1', '1h-general-speedup x2', '1h-construction-speedup x1', 'energy x20'] },
 
-
-{ date:'2026-11-27', type:'daily', mission:'2-2', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-
     { date:'2026-11-26', type:'hub', code:'SNOW', note:'until|2026-12-20T01:00:00Z',
    rewards:['artifact-chest-key x5', 'energy x100' ] },
-{ date:'2026-11-26', type:'daily', mission:'3-11', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
-{ date:'2026-11-25', type:'daily', mission:'2-12', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
      { date:'2026-11-24', type:'special', mission:'3-4', note:'until|2026-12-20T01:00:00Z',
    rewards:['adventure-coin x1000', 'energy x20', 'adventure-energy x50' ] },
-{ date:'2026-11-24', type:'daily', mission:'3-3', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+
 
 { date:'2026-11-23', type:'hub', code:'REALMUPDATES', note:'until|2026-12-20T01:00:00Z',
     rewards:['energy x20', 'world-energy x30', 'random-resources-chest-100k x6'] },
     
-{ date:'2026-11-23', type:'daily', mission:'2-8', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
 { date:'2026-11-22', type:'hub', code:'VALDURCALENDAR', note:'until|2026-12-20T01:00:00Z',
    rewards:['intelligence-skin-stone x350', 'strength-skin-stone x350', 'agility-skin-stone x350','energy x20',] },
 
-  { date:'2026-11-22', type:'daily', mission:'3-14', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-{ date:'2026-11-21', type:'daily', mission:'2-11', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+ 
 
   { date:'2026-11-20', type:'hub', code:'VALDURTRAILER', note:'until|2026-12-20T01:00:00Z',
      rewards:['boxys-gift x3', 'realm-gift x3','energy x100' ] },
-  { date:'2026-11-20', type:'daily', mission:'3-2', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+  
     { date:'2026-11-19', type:'special', mission:'2-7', note:'until|2026-11-23T01:00:00Z',
      rewards:['boxys-gift x3', 'energy x100', 'realm-gift x3'] },
     
     { date:'2026-11-19', type:'special', mission:'2-4', note:'until|2026-11-23T01:00:00Z',
     rewards:['adventure-coin x1000', 'energy x100'] },
 
-  { date:'2026-11-19', type:'daily', mission:'2-9', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-
+  
  { date:'2026-11-18', type:'hub', code:'VALDURSEASON', note:'until|2026-11-23T01:00:00Z',
     rewards:['energy x100', 'large-skin-stone-chest x5'] },
-    
-  { date:'2026-11-18', type:'daily', mission:'3-12', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-  { date:'2026-11-17', type:'daily', mission:'2-14', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-
+ 
      { date:'2026-11-16', type:'hub', code:'ffffffffdddddd4444', note:'until|2026-11-23T01:00:00Z',
     rewards:['world-energy x30', '1h-research-speedup X1', '1h-training-speedup x1', '1h-general-speedup x2', '1h-construction-speedup x1', 'energy x20'] },
 
-{ date:'2026-11-16', type:'daily', mission:'3-8', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-
-  { date:'2026-11-15', type:'daily', mission:'2-5', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
   { date:'2026-11-14', type:'hub', code:'HAPPYBDAYHWA26', note:'until|2026-11-17T01:00:00Z',
    rewards:['birthday-coin x600'] },
     
