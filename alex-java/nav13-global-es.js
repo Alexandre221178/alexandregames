@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/realm-tips-and-guides-es.html">🏰Consejos y Guías Completas del Reino</a>
         <a href="https://alexandregames.com/hero-wars-alliance/menu-review-en-hwa.html">🎨 Consejos de Eventos y Reseñas</a>
         <a href="https://alexandregames.com/hero-wars-alliance/guide/relic-guide-es.html">✨ Guía de Reliquias</a>
-        <a href="https://alexandregames.com/hero-wars-alliance/event-special-hwa/pallant-adventure-shop-en.html">🧭 Guía de la Tienda de Temporada - Elarite Heat</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/event-hwa/season-adventure-shop-en.html">🧭 Guía de la tienda de aventura de Valdur</a>
         <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/titans-guide-hwa-es.html">⚔️ Guía de Titanes</a>
         <br><br><br><br>
     </div>

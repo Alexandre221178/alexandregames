@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/realm-tips-and-guides-ja.html">🏰レルムの完全攻略ヒント＆ガイド</a>
         <a href="https://alexandregames.com/hero-wars-alliance/menu-review-en-hwa.html">🎨 イベント攻略とレビュー</a>
         <a href="https://alexandregames.com/hero-wars-alliance/guide/relic-guide-ja.html">✨ レリックガイド</a>
-        <a href="https://alexandregames.com/hero-wars-alliance/event-special-hwa/pallant-adventure-shop-en.html">🧭 シーズンショップガイド — エラライト・ヒート</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/event-hwa/season-adventure-shop-en.html">🧭 ヴァルドゥルシーズンのアドベンチャーショップガイド</a>
         <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/titans-guide-hwa-ja.html">⚔️ タイタンガイド</a>
         <br><br><br><br>
     </div>

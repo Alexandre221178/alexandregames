@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <a href="https://alexandregames.com/hero-wars-alliance/guide/relic-guide-en.html">✨Relic Guide</a>           
 
-        <a href="https://alexandregames.com/hero-wars-alliance/event-special-hwa/pallant-adventure-shop-en.html">🧭 Season Shop Guide - Elarite Heat</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/event-hwa/season-adventure-shop-en.html">🧭 Valdur Season Adventure Shop Guide</a>
         <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/titans-guide-hwa-en.html">⚔️ Titans Guide</a>
        
         <br><br><br><br>
