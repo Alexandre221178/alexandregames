@@ -1,6 +1,15 @@
 (function(){
   // Active guides shown below the main calendar - carousel.
   var slides = [
+    {
+      link: "/hero-wars-alliance/event-hwa/season-adventure-shop-en.html",
+      src500: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-500px.webp",
+      src400: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-400px.webp",
+      alt: "Valdur Season Adventure Shop",
+      title: "Valdur Season Adventure Shop Guide",
+      strong: "Valdur Season Adventure Shop Guide",
+      updated: "Updated: December 4, 2026."
+    },
 
 
     

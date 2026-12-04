@@ -29,6 +29,32 @@ div.calendar #calendar-container {
   box-sizing: border-box !important;
 }
 
+div.calendar > a.calendar-shop-button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: #452481;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+div.calendar > a.calendar-shop-button:hover {
+  background: #341962;
+  color: #fff;
+  text-decoration: underline;
+}
+
+div.calendar > a.calendar-shop-button:focus-visible {
+  outline: 3px solid #452481;
+  outline-offset: 3px;
+}
+
 .calendar-week {
   grid-column: 1 / -1;
   min-width: 0;

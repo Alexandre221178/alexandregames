@@ -2,6 +2,15 @@
 document.addEventListener('DOMContentLoaded', () => {
     const navHTML = `
 <style>
+    html:lang(ja) #menu-container {
+        --ja-nav-height: 80px;
+        min-height: var(--ja-nav-height);
+    }
+
+    html:lang(ja) #menu-container > nav {
+        height: var(--ja-nav-height) !important;
+    }
+
     .dropdown-content {
         max-height: 381px;
         overflow-y: auto;
@@ -147,7 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>    
 -->
 <div class="dropdown">
-   <button class="dropbtn"><span>ヒーローウォーズ アライアンス (モバイル)</span></button>
+   <button class="dropbtn"><span>ヒーローウォーズ アライアンス<br> (モバイル)</span></button>
     <div class="dropdown-content"> <br>                
         <a href="https://alexandregames.com/hero-wars-alliance/home/hwa-index-ja.html">🏠 ホーム — ヒーローウォーズ・アライアンス</a>
         <a href="https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-ja.html">🎁 デイリーギフト</a>
@@ -168,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>  
 
 <div class="dropdown">
-    <button class="dropbtn"><span>ヒーローウォーズ：ドミニオン・エラ（ウェブ版・フェイスブック版）</span></button>
+    <button class="dropbtn"><span>ヒーローウォーズ：ドミニオン・エラ<br>（ウェブ版・フェイスブック版）</span></button>
     <div class="dropdown-content"> <br>  
         <a href="https://alexandregames.com/hero-wars-dominion-era/home/hwde-ja.html">🏠 ホーム — ヒーローウォーズ：ドミニオン・エラ</a>
         <a href="https://alexandregames.com/hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-ja.html">🎁 デイリーギフト</a>
