@@ -138,24 +138,24 @@
         <dl class="valdur-currencies">
           <div>
             <dt><img src="../images/events/shared/valor-coin.webp" alt="" width="38" height="38">Valor Coins</dt>
-            <dd>Earn them by defeating the final Adventure boss. Save them for Valdur’s Soul Stones first.</dd>
+            <dd>Earn them by defeating the final Adventure boss. After Module 35, one coin buys 1,000 fragments of a Valdur artifact.</dd>
           </div>
           <div>
             <dt><img src="../images/events/shared/adventure-coin.webp" alt="" width="38" height="38">Adventure Coins</dt>
-            <dd>Earn them from seasonal event quests and Adventure missions. Spend them on Valdur’s artifacts or Rune Spheres, depending on what you’re building.</dd>
+            <dd>Earn them from seasonal event quests and Adventure missions. Spend them on Valdur’s Soul Stones, artifacts, or Rune Spheres, depending on what you’re building.</dd>
           </div>
           <div>
             <dt><img src="../images/events/shared/emeralds.webp" alt="" width="38" height="38">Emeralds</dt>
             <dd>Use them for select offers, including Adventure Energy and the two featured hero skins.</dd>
           </div>
         </dl>
-        <p>Open the shop from the lower-left corner of the Adventure map. Some offers unlock as you clear modules. <a href="https://support-hwa.nexters.com/hc/en-us/articles/29868032474514-Seasonal-Adventure-Recurring-Event-Overview">Nexters’ Seasonal Adventure guide</a></p>
+        <p>Open the shop from the lower-left corner of the Adventure map. Some offers unlock as you clear modules.</p>
       </section>
 
       <section id="adventure-shop" class="valdur-shop" aria-labelledby="shop-title">
         <div class="valdur-shop-header">
           <h2 id="shop-title">Adventure Shop</h2>
-          <p>Compare rewards per purchase, prices, and limits. Check the in-game shop for entries marked “Check in game.”</p>
+          <p>Each card shows the price of one bundle. For offers with changing prices, the cards list the recorded bundles in purchase order. Select the bundles available to you.</p>
         </div>
         <div class="valdur-tools" hidden>
           <div class="valdur-filters" role="group" aria-label="Filter shop offers by currency">
@@ -172,25 +172,79 @@
           <p class="valdur-sr-only" id="valdur-filter-status" role="status"></p>
         </div>
         <div class="valdur-offers" id="valdur-offers">
-          <article class="valdur-offer" data-currency="valor" data-tier="first">
+          <article class="valdur-offer" data-slot="1" data-currency="adventure" data-tier="first" data-price="450" data-units="30" data-unit="Valdur Soul Stones">
             <div class="valdur-offer-top">
               <div class="valdur-item-art"><img src="../../imagens/image-shared/valdur-75px.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Buy first</span>
             </div>
             <h3><a href="#titan-priorities">Valdur Soul Stones</a></h3>
-            <p class="valdur-offer-note">Use Valor Coins here first to summon or evolve Valdur.</p>
+            <p class="valdur-offer-note">Use Adventure Coins here first to summon or evolve Valdur.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Soul Stone bundle</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> Valor Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>30 × Valdur Soul Stones</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 450 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="valdur-stones-quantity">Plan purchases</label>
-              <input id="valdur-stones-quantity" aria-label="Planned purchases for Valdur Soul Stones" type="number" inputmode="numeric" min="0" step="1" value="0" autocomplete="off">
+              <label for="offer-1-1">Plan purchases</label>
+              <input id="offer-1-1" aria-label="Valdur Soul Stones, 30 for 450 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="first">
+          <article class="valdur-offer" data-slot="1" data-currency="adventure" data-tier="first" data-price="750" data-units="50" data-unit="Valdur Soul Stones">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../../imagens/image-shared/valdur-75px.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Buy first</span>
+            </div>
+            <h3><a href="#titan-priorities">Valdur Soul Stones</a></h3>
+            <p class="valdur-offer-note">Use Adventure Coins here first to summon or evolve Valdur.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>50 × Valdur Soul Stones</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 750 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>1 purchase</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-1-2">Plan purchases</label>
+              <input id="offer-1-2" aria-label="Valdur Soul Stones, 50 for 750 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="1" data-currency="adventure" data-tier="first" data-price="3750" data-units="250" data-unit="Valdur Soul Stones">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../../imagens/image-shared/valdur-75px.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Buy first</span>
+            </div>
+            <h3><a href="#titan-priorities">Valdur Soul Stones</a></h3>
+            <p class="valdur-offer-note">Use Adventure Coins here first to summon or evolve Valdur.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>250 × Valdur Soul Stones</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,750 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>2 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-1-3">Plan purchases</label>
+              <input id="offer-1-3" aria-label="Valdur Soul Stones, 250 for 3,750 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="2" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="1" data-currency="adventure" data-tier="first" data-price="4500" data-units="300" data-unit="Valdur Soul Stones">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../../imagens/image-shared/valdur-75px.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Buy first</span>
+            </div>
+            <h3><a href="#titan-priorities">Valdur Soul Stones</a></h3>
+            <p class="valdur-offer-note">Use Adventure Coins here first to summon or evolve Valdur.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>300 × Valdur Soul Stones</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 4,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-1-4">Plan purchases</label>
+              <input id="offer-1-4" aria-label="Valdur Soul Stones, 300 for 4,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="2" data-currency="adventure" data-tier="first" data-price="50" data-units="15" data-unit="fragments">
             <div class="valdur-offer-top">
               <div class="valdur-item-art"><img src="../images/titans-artifacts/zorvals-call-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Titan priority</span>
@@ -198,35 +252,53 @@
             <h3><a href="#titan-priorities">Zorval’s Call</a></h3>
             <p class="valdur-offer-note">Valdur’s rarest artifact and my first Titan pick.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Weapon fragments</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>15 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 50 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>1 purchase</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="zorvals-call-quantity">Plan purchases</label>
-              <input id="zorvals-call-quantity" aria-label="Planned purchases for Zorval’s Call" type="number" inputmode="numeric" min="0" step="1" value="0" autocomplete="off">
+              <label for="offer-2-1">Plan purchases</label>
+              <input id="offer-2-1" aria-label="Zorval’s Call, 15 for 50 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="first">
+          <article class="valdur-offer" data-slot="2" data-currency="adventure" data-tier="first" data-price="300" data-units="100" data-unit="fragments">
             <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/titans-artifacts/chthonic-summon-seal-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/zorvals-call-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Titan priority</span>
             </div>
-            <h3><a href="#titan-priorities">Chthonic Summon Seal</a></h3>
-            <p class="valdur-offer-note">Valdur’s second artifact pick for Physical Attack and Health.</p>
+            <h3><a href="#titan-priorities">Zorval’s Call</a></h3>
+            <p class="valdur-offer-note">Valdur’s rarest artifact and my first Titan pick.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Seal fragments</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>100 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 300 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="chthonic-seal-quantity">Plan purchases</label>
-              <input id="chthonic-seal-quantity" aria-label="Planned purchases for Chthonic Summon Seal" type="number" inputmode="numeric" min="0" step="1" value="0" autocomplete="off">
+              <label for="offer-2-2">Plan purchases</label>
+              <input id="offer-2-2" aria-label="Zorval’s Call, 100 for 300 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="first">
+          <article class="valdur-offer" data-slot="2" data-currency="adventure" data-tier="first" data-price="800" data-units="300" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/zorvals-call-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
+            </div>
+            <h3><a href="#titan-priorities">Zorval’s Call</a></h3>
+            <p class="valdur-offer-note">Valdur’s rarest artifact and my first Titan pick.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>300 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 800 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-2-3">Plan purchases</label>
+              <input id="offer-2-3" aria-label="Zorval’s Call, 300 for 800 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="3" data-currency="adventure" data-tier="first" data-price="50" data-units="15" data-unit="fragments">
             <div class="valdur-offer-top">
               <div class="valdur-item-art"><img src="../images/titans-artifacts/elarite-crown-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Titan priority</span>
@@ -234,140 +306,161 @@
             <h3><a href="#titan-priorities">Elarite Crown</a></h3>
             <p class="valdur-offer-note">Valdur’s third artifact pick, especially useful against Light and Dark Titans.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Crown fragments</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>15 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 50 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>1 purchase</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="elarite-crown-quantity">Plan purchases</label>
-              <input id="elarite-crown-quantity" aria-label="Planned purchases for Elarite Crown" type="number" inputmode="numeric" min="0" step="1" value="0" autocomplete="off">
+              <label for="offer-3-1">Plan purchases</label>
+              <input id="offer-3-1" aria-label="Elarite Crown, 15 for 50 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="first" data-price="37000" data-units="1000" data-unit="Rune Spheres">
+          <article class="valdur-offer" data-slot="3" data-currency="adventure" data-tier="first" data-price="300" data-units="100" data-unit="fragments">
             <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/rune-sphere-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Hero priority</span>
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/elarite-crown-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
             </div>
-            <h3><a href="#hero-progression">Rune Spheres</a></h3>
-            <p class="valdur-offer-note">My first Adventure Coin pick for your main heroes.</p>
+            <h3><a href="#titan-priorities">Elarite Crown</a></h3>
+            <p class="valdur-offer-note">Valdur’s third artifact pick, especially useful against Light and Dark Titans.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>1,000 Rune Spheres</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 37,000 Adventure Coins</dd></div>
+              <div><dt>Per purchase</dt><dd>100 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 300 Adventure Coins</dd></div>
               <div><dt>Limit</dt><dd>3 purchases</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="rune-spheres-quantity">Plan purchases</label>
-              <input id="rune-spheres-quantity" aria-label="Planned purchases for Rune Spheres" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
+              <label for="offer-3-2">Plan purchases</label>
+              <input id="offer-3-2" aria-label="Elarite Crown, 100 for 300 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="valor" data-tier="first" data-price="1" data-units="3" data-unit="relic shards">
+          <article class="valdur-offer" data-slot="3" data-currency="adventure" data-tier="first" data-price="800" data-units="300" data-unit="fragments">
             <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/relic-shard-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">High value</span>
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/elarite-crown-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
             </div>
-            <h3><a href="#titan-priorities">Relic Shards</a></h3>
-            <p class="valdur-offer-note">For eligible hero relic upgrades after your Valdur goal.</p>
+            <h3><a href="#titan-priorities">Elarite Crown</a></h3>
+            <p class="valdur-offer-note">Valdur’s third artifact pick, especially useful against Light and Dark Titans.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>3 relic shards</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
-              <div><dt>Limit</dt><dd>20 purchases</dd></div>
-              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+              <div><dt>Per purchase</dt><dd>300 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 800 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="relic-shards-quantity">Plan purchases</label>
-              <input id="relic-shards-quantity" aria-label="Planned purchases for Relic Shards" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
+              <label for="offer-3-3">Plan purchases</label>
+              <input id="offer-3-3" aria-label="Elarite Crown, 300 for 800 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="valor" data-tier="optional" data-units="15" data-unit="recipe fragments">
+          <article class="valdur-offer" data-slot="4" data-currency="adventure" data-tier="first" data-price="50" data-units="15" data-unit="fragments">
             <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/equipment-hwa/ion-gauntlets-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Judge only</span>
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/chthonic-summon-seal-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
             </div>
-            <h3><a href="#red-gear">Ion Gauntlets Recipe</a></h3>
-            <p class="valdur-offer-note">Rare red gear with up to 300 recipe fragments in the shop.</p>
+            <h3><a href="#titan-priorities">Chthonic Summon Seal</a></h3>
+            <p class="valdur-offer-note">Valdur’s second artifact pick for Physical Attack and Health.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>15 recipe fragments</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> Valor Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>20 purchases</dd></div>
-            </dl>
-            <div class="valdur-quantity" hidden>
-              <label for="ion-gauntlets-quantity">Plan purchases</label>
-              <input id="ion-gauntlets-quantity" aria-label="Planned purchases for Ion Gauntlets Recipe" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
-              <span class="valdur-quantity-reward"></span>
-            </div>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/equipment-hwa/arcane-destabilizer-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Farm first</span>
-            </div>
-            <h3><a href="#red-gear">Arcane Destabilizer Recipe</a></h3>
-            <p class="valdur-offer-note">Campaign 13-4 also drops Lycanthrope’s Fang.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Recipe fragments</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="emerald" data-tier="optional" data-price="500" data-units="25" data-unit="Adventure Energy">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/adventure-energy-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Late-season option</span>
-            </div>
-            <h3><a href="#emerald-spending">Adventure Energy</a></h3>
-            <p class="valdur-offer-note">Buy enough to reach a specific unlock or boss reward.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>25 Adventure Energy</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/emeralds.webp" alt="" width="19" height="19" loading="lazy"> 500 Emeralds</dd></div>
-              <div><dt>Limit</dt><dd>20 purchases</dd></div>
-              <div><dt>Unlock</dt><dd>After Module 21</dd></div>
-            </dl>
-            <div class="valdur-quantity" hidden>
-              <label for="adventure-energy-quantity">Plan purchases</label>
-              <input id="adventure-energy-quantity" aria-label="Planned purchases for Adventure Energy" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
-              <span class="valdur-quantity-reward"></span>
-            </div>
-          </article>
-          <article class="valdur-offer" data-currency="emerald" data-tier="skip" data-price="10000" data-units="1" data-unit="skin unlock">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art valdur-item-portrait"><img src="../images/hero/drayne/goddess-guardian-skin-plus.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Save Emeralds</span>
-            </div>
-            <h3><a href="#emerald-spending">Goddess Guardian Skin</a></h3>
-            <p class="valdur-offer-note">Drayne · +106,645 Health at max level.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>1 skin unlock</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/emeralds.webp" alt="" width="19" height="19" loading="lazy"> 10,000 Emeralds</dd></div>
+              <div><dt>Per purchase</dt><dd>15 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 50 Adventure Coins</dd></div>
               <div><dt>Limit</dt><dd>1 purchase</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="drayne-skin-quantity">Plan purchases</label>
-              <input id="drayne-skin-quantity" aria-label="Planned purchases for Goddess Guardian Skin" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
+              <label for="offer-4-1">Plan purchases</label>
+              <input id="offer-4-1" aria-label="Chthonic Summon Seal, 15 for 50 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="emerald" data-tier="skip" data-price="10000" data-units="1" data-unit="skin unlock">
+          <article class="valdur-offer" data-slot="4" data-currency="adventure" data-tier="first" data-price="300" data-units="100" data-unit="fragments">
             <div class="valdur-offer-top">
-              <div class="valdur-item-art valdur-item-portrait"><img src="../images/hero/electra/jade-flame-skin-plus.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Save Emeralds</span>
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/chthonic-summon-seal-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
             </div>
-            <h3><a href="#emerald-spending">Jade Flame Skin</a></h3>
-            <p class="valdur-offer-note">Electra von Grave · +2,960 Magic Reflection at max level.</p>
+            <h3><a href="#titan-priorities">Chthonic Summon Seal</a></h3>
+            <p class="valdur-offer-note">Valdur’s second artifact pick for Physical Attack and Health.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>1 skin unlock</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/emeralds.webp" alt="" width="19" height="19" loading="lazy"> 10,000 Emeralds</dd></div>
-              <div><dt>Limit</dt><dd>1 purchase</dd></div>
+              <div><dt>Per purchase</dt><dd>100 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 300 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="electra-skin-quantity">Plan purchases</label>
-              <input id="electra-skin-quantity" aria-label="Planned purchases for Jade Flame Skin" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
+              <label for="offer-4-2">Plan purchases</label>
+              <input id="offer-4-2" aria-label="Chthonic Summon Seal, 100 for 300 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="skip" data-price="2500" data-units="1" data-unit="spin">
+          <article class="valdur-offer" data-slot="4" data-currency="adventure" data-tier="first" data-price="800" data-units="300" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/chthonic-summon-seal-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
+            </div>
+            <h3><a href="#titan-priorities">Chthonic Summon Seal</a></h3>
+            <p class="valdur-offer-note">Valdur’s second artifact pick for Physical Attack and Health.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>300 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 800 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-4-3">Plan purchases</label>
+              <input id="offer-4-3" aria-label="Chthonic Summon Seal, 300 for 800 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="5" data-currency="adventure" data-tier="optional" data-price="300" data-units="2" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/artifacts/weapon-judge-chart-of-endless-stars.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Leftovers only</span>
+            </div>
+            <h3><a href="#titan-priorities">Chart of Endless Stars</a></h3>
+            <p class="valdur-offer-note">Judge’s weapon artifact. Consider it after your main upgrades.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>2 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 300 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-5-1">Plan purchases</label>
+              <input id="offer-5-1" aria-label="Chart of Endless Stars, 2 for 300 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="5" data-currency="adventure" data-tier="optional" data-price="700" data-units="5" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/artifacts/weapon-judge-chart-of-endless-stars.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Leftovers only</span>
+            </div>
+            <h3><a href="#titan-priorities">Chart of Endless Stars</a></h3>
+            <p class="valdur-offer-note">Judge’s weapon artifact. Consider it after your main upgrades.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>5 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 700 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>6 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-5-2">Plan purchases</label>
+              <input id="offer-5-2" aria-label="Chart of Endless Stars, 5 for 700 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="6" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="5" data-currency="adventure" data-tier="optional" data-price="1500" data-units="10" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/artifacts/weapon-judge-chart-of-endless-stars.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Leftovers only</span>
+            </div>
+            <h3><a href="#titan-priorities">Chart of Endless Stars</a></h3>
+            <p class="valdur-offer-note">Judge’s weapon artifact. Consider it after your main upgrades.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>10 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-5-3">Plan purchases</label>
+              <input id="offer-5-3" aria-label="Chart of Endless Stars, 10 for 1,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="6" data-currency="adventure" data-tier="skip" data-price="2500" data-units="1" data-unit="Coin of Luck">
             <div class="valdur-offer-top">
               <div class="valdur-item-art"><img src="../images/events/shared/coin-of-luck-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Use free coins</span>
@@ -375,165 +468,352 @@
             <h3><a href="#skip-offers">Coin of Luck</a></h3>
             <p class="valdur-offer-note">Try Hero’s Fortune with the coins you earn for free.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>1 spin</dd></div>
+              <div><dt>Per purchase</dt><dd>1 × Coin of Luck</dd></div>
               <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 2,500 Adventure Coins</dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="coin-of-luck-quantity">Plan purchases</label>
-              <input id="coin-of-luck-quantity" aria-label="Planned purchases for Coin of Luck" type="number" inputmode="numeric" min="0" step="1" value="0" autocomplete="off">
+              <label for="offer-6-1">Plan purchases</label>
+              <input id="offer-6-1" aria-label="Coin of Luck, 1 for 2,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="valor" data-tier="skip" data-price="1" data-units="2" data-unit="chests">
+          <article class="valdur-offer" data-slot="6" data-currency="adventure" data-tier="skip" data-price="4000" data-units="1" data-unit="Coin of Luck">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/coin-of-luck-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Use free coins</span>
+            </div>
+            <h3><a href="#skip-offers">Coin of Luck</a></h3>
+            <p class="valdur-offer-note">Try Hero’s Fortune with the coins you earn for free.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Coin of Luck</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 4,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-6-2">Plan purchases</label>
+              <input id="offer-6-2" aria-label="Coin of Luck, 1 for 4,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="6" data-currency="adventure" data-tier="skip" data-price="5000" data-units="1" data-unit="Coin of Luck">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/coin-of-luck-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Use free coins</span>
+            </div>
+            <h3><a href="#skip-offers">Coin of Luck</a></h3>
+            <p class="valdur-offer-note">Try Hero’s Fortune with the coins you earn for free.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Coin of Luck</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 5,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-6-3">Plan purchases</label>
+              <input id="offer-6-3" aria-label="Coin of Luck, 1 for 5,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="6" data-currency="adventure" data-tier="skip" data-price="6000" data-units="1" data-unit="Coin of Luck">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/coin-of-luck-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Use free coins</span>
+            </div>
+            <h3><a href="#skip-offers">Coin of Luck</a></h3>
+            <p class="valdur-offer-note">Try Hero’s Fortune with the coins you earn for free.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Coin of Luck</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 6,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>50 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-6-4">Plan purchases</label>
+              <input id="offer-6-4" aria-label="Coin of Luck, 1 for 6,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="7" data-currency="valor" data-tier="skip" data-price="1" data-units="1" data-unit="Coin of Luck">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/coin-of-luck-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Use free coins</span>
+            </div>
+            <h3><a href="#skip-offers">Coin of Luck</a></h3>
+            <p class="valdur-offer-note">Try Hero’s Fortune with the coins you earn for free.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Coin of Luck</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
+              <div><dt>Limit</dt><dd>200 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-7-1">Plan purchases</label>
+              <input id="offer-7-1" aria-label="Coin of Luck, 1 for 1 Valor Coin, planned purchases" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="8" data-currency="emerald" data-tier="skip" data-price="10000" data-units="1" data-unit="Drayne · Goddess Guardian Skin">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art valdur-item-portrait"><img src="../images/hero/drayne/goddess-guardian-skin-plus.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Save Emeralds</span>
+            </div>
+            <h3><a href="#emerald-spending">Drayne · Goddess Guardian Skin</a></h3>
+            <p class="valdur-offer-note">Drayne · +106,645 Health at max level.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Drayne · Goddess Guardian Skin</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/emeralds.webp" alt="" width="19" height="19" loading="lazy"> 10,000 Emeralds</dd></div>
+              <div><dt>Limit</dt><dd>1 purchase</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 1</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-8-1">Plan purchases</label>
+              <input id="offer-8-1" aria-label="Drayne · Goddess Guardian Skin, 1 for 10,000 Emeralds, planned purchases" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="9" data-currency="emerald" data-tier="skip" data-price="10000" data-units="1" data-unit="Electra von Grave · Jade Flame Skin">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art valdur-item-portrait"><img src="../images/hero/electra/jade-flame-skin-plus.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Save Emeralds</span>
+            </div>
+            <h3><a href="#emerald-spending">Electra von Grave · Jade Flame Skin</a></h3>
+            <p class="valdur-offer-note">Electra von Grave · +2,960 Magic Reflection at max level.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Electra von Grave · Jade Flame Skin</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/emeralds.webp" alt="" width="19" height="19" loading="lazy"> 10,000 Emeralds</dd></div>
+              <div><dt>Limit</dt><dd>1 purchase</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 1</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-9-1">Plan purchases</label>
+              <input id="offer-9-1" aria-label="Electra von Grave · Jade Flame Skin, 1 for 10,000 Emeralds, planned purchases" type="number" inputmode="numeric" min="0" max="1" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="10" data-currency="valor" data-tier="first" data-price="1" data-units="1000" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/zorvals-call-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
+            </div>
+            <h3><a href="#titan-priorities">Zorval’s Call</a></h3>
+            <p class="valdur-offer-note">Valdur’s rarest artifact and my first Titan pick.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1,000 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
+              <div><dt>Limit</dt><dd>19 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-10-1">Plan purchases</label>
+              <input id="offer-10-1" aria-label="Zorval’s Call, 1,000 for 1 Valor Coin, planned purchases" type="number" inputmode="numeric" min="0" max="19" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="11" data-currency="valor" data-tier="first" data-price="1" data-units="1000" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/elarite-crown-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
+            </div>
+            <h3><a href="#titan-priorities">Elarite Crown</a></h3>
+            <p class="valdur-offer-note">Valdur’s third artifact pick, especially useful against Light and Dark Titans.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1,000 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
+              <div><dt>Limit</dt><dd>19 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-11-1">Plan purchases</label>
+              <input id="offer-11-1" aria-label="Elarite Crown, 1,000 for 1 Valor Coin, planned purchases" type="number" inputmode="numeric" min="0" max="19" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="12" data-currency="valor" data-tier="first" data-price="1" data-units="1000" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/titans-artifacts/chthonic-summon-seal-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Titan priority</span>
+            </div>
+            <h3><a href="#titan-priorities">Chthonic Summon Seal</a></h3>
+            <p class="valdur-offer-note">Valdur’s second artifact pick for Physical Attack and Health.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1,000 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
+              <div><dt>Limit</dt><dd>19 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-12-1">Plan purchases</label>
+              <input id="offer-12-1" aria-label="Chthonic Summon Seal, 1,000 for 1 Valor Coin, planned purchases" type="number" inputmode="numeric" min="0" max="19" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="13" data-currency="valor" data-tier="optional" data-price="1" data-units="15" data-unit="fragments">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/ion-gauntlets-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Judge only</span>
+            </div>
+            <h3><a href="#red-gear">Ion Gauntlets – Recipe</a></h3>
+            <p class="valdur-offer-note">Rare red gear with up to 300 recipe fragments in the shop.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>15 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
+              <div><dt>Limit</dt><dd>20 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-13-1">Plan purchases</label>
+              <input id="offer-13-1" aria-label="Ion Gauntlets – Recipe, 15 for 1 Valor Coin, planned purchases" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="14" data-currency="valor" data-tier="skip" data-price="1" data-units="2" data-unit="Progress Chest">
             <div class="valdur-offer-top">
               <div class="valdur-item-art"><img src="../images/events/shared/progress-chest-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Skip</span>
             </div>
-            <h3><a href="#skip-offers">Progress Chests</a></h3>
+            <h3><a href="#skip-offers">Progress Chest</a></h3>
             <p class="valdur-offer-note">Save Valor Coins for harder-to-replace rewards.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>2 chests</dd></div>
+              <div><dt>Per purchase</dt><dd>2 × Progress Chest</dd></div>
               <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Limit</dt><dd>100 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
             </dl>
             <div class="valdur-quantity" hidden>
-              <label for="progress-chests-quantity">Plan purchases</label>
-              <input id="progress-chests-quantity" aria-label="Planned purchases for Progress Chests" type="number" inputmode="numeric" min="0" step="1" value="0" autocomplete="off">
+              <label for="offer-14-1">Plan purchases</label>
+              <input id="offer-14-1" aria-label="Progress Chest, 2 for 1 Valor Coin, planned purchases" type="number" inputmode="numeric" min="0" max="100" step="1" value="0" autocomplete="off">
               <span class="valdur-quantity-reward"></span>
             </div>
           </article>
-          <article class="valdur-offer" data-currency="unknown" data-tier="optional">
+          <article class="valdur-offer" data-slot="15" data-currency="adventure" data-tier="optional" data-price="1500" data-units="10" data-unit="fragments">
             <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/artifact-coin.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Leftovers only</span>
-            </div>
-            <h3><a href="#titan-priorities">Extra Hero Weapon Artifact</a></h3>
-            <p class="valdur-offer-note">Check the hero on the in-game offer before spending.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Weapon fragments</dd></div>
-              <div><dt>Price</dt><dd>Check in game</dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/rune-stone-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Optional</span>
-            </div>
-            <h3><a href="#hero-progression">Rune Stones</a></h3>
-            <p class="valdur-offer-note">Regular guild activity and events give you other ways to earn them.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Glyph materials</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/equipment-hwa/chaos-core-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Optional</span>
-            </div>
-            <h3><a href="#hero-progression">Chaos Cores</a></h3>
-            <p class="valdur-offer-note">Use event and regular rewards before spending here.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Artifact evolution materials</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/mastery-crystal-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Optional</span>
-            </div>
-            <h3><a href="#hero-progression">Mastery Crystals</a></h3>
-            <p class="valdur-offer-note">Prioritize Rune Spheres when both upgrades can wait.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Talisman materials</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/strength-skin-stone.webp" alt="" width="58" height="58" loading="lazy"><img src="../images/events/shared/agility-skin-stone.webp" alt="" width="58" height="58" loading="lazy"><img src="../images/events/shared/intelligence-skin-stones.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Leftovers only</span>
-            </div>
-            <h3><a href="#hero-progression">Skin Stones</a></h3>
-            <p class="valdur-offer-note">Choose the stat type your main heroes need.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Strength, Agility, or Intelligence</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/large-skin-stone-chest-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Leftovers only</span>
-            </div>
-            <h3><a href="#hero-progression">Skin Stone Chests</a></h3>
-            <p class="valdur-offer-note">Spend leftover coins after your main purchases.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Skin Stone bundles</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="skip">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/artifact-essence-chest-icon.webp" alt="" width="58" height="58" loading="lazy"><img src="../images/events/shared/artifact-scroll-chest-icon.webp" alt="" width="58" height="58" loading="lazy"><img src="../images/events/shared/artifact-metal-chest-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Usually skip</span>
-            </div>
-            <h3><a href="#skip-offers">Artifact Chests</a></h3>
-            <p class="valdur-offer-note">Consider only to finish an important hero upgrade.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Essence, Scroll, or Metal</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/meta-cube-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/arcane-destabilizer-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Farm first</span>
             </div>
-            <h3><a href="#skip-offers">Meta Cubes</a></h3>
-            <p class="valdur-offer-note">Earn them in the Realm and through event rewards.</p>
+            <h3><a href="#red-gear">Arcane Destabilizer - Recipe</a></h3>
+            <p class="valdur-offer-note">Campaign 13-4 also drops Lycanthrope’s Fang.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Talisman materials</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>10 × fragments</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>30 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
             </dl>
-          </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="skip">
-            <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/events/shared/skin-shop-certificate-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
-              <span class="valdur-priority">Usually skip</span>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-15-1">Plan purchases</label>
+              <input id="offer-15-1" aria-label="Arcane Destabilizer - Recipe, 10 for 1,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="30" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
             </div>
-            <h3><a href="#skip-offers">Skin Shop Certificate</a></h3>
-            <p class="valdur-offer-note">Outland Chests and the Outland Shop can supply certificates.</p>
-            <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Eligible skin unlock</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
-            </dl>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="skip">
+          <article class="valdur-offer" data-slot="16" data-currency="emerald" data-tier="optional" data-price="500" data-units="25" data-unit="Adventure Energy">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/adventure-energy-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Late-season option</span>
+            </div>
+            <h3><a href="#emerald-spending">Adventure Energy</a></h3>
+            <p class="valdur-offer-note">Buy enough to reach a specific unlock or boss reward.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>25 × Adventure Energy</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/emeralds.webp" alt="" width="19" height="19" loading="lazy"> 500 Emeralds</dd></div>
+              <div><dt>Limit</dt><dd>20 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 21</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-16-1">Plan purchases</label>
+              <input id="offer-16-1" aria-label="Adventure Energy, 25 for 500 Emeralds, planned purchases" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="17" data-currency="valor" data-tier="first" data-price="1" data-units="3" data-unit="Relic Shard">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/relic-shard-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">High value</span>
+            </div>
+            <h3><a href="#titan-priorities">Relic Shard</a></h3>
+            <p class="valdur-offer-note">For eligible hero relic upgrades after your Valdur goal.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>3 × Relic Shard</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/valor-coin.webp" alt="" width="19" height="19" loading="lazy"> 1 Valor Coin</dd></div>
+              <div><dt>Limit</dt><dd>20 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-17-1">Plan purchases</label>
+              <input id="offer-17-1" aria-label="Relic Shard, 3 for 1 Valor Coin, planned purchases" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="18" data-currency="adventure" data-tier="skip" data-price="100" data-units="100" data-unit="Spark of Power">
             <div class="valdur-offer-top">
               <div class="valdur-item-art"><img src="../images/events/shared/spark-of-power.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Skip</span>
             </div>
-            <h3><a href="#skip-offers">Sparks of Power</a></h3>
+            <h3><a href="#skip-offers">Spark of Power</a></h3>
             <p class="valdur-offer-note">Develop your Titans to earn Sparks over time.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Hero stat materials</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>100 × Spark of Power</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 100 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>20 purchases</dd></div>
             </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-18-1">Plan purchases</label>
+              <input id="offer-18-1" aria-label="Spark of Power, 100 for 100 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="skip">
+          <article class="valdur-offer" data-slot="19" data-currency="adventure" data-tier="optional" data-price="1100" data-units="500" data-unit="Intelligence Skin Stone">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/intelligence-skin-stones.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Leftovers only</span>
+            </div>
+            <h3><a href="#hero-progression">Intelligence Skin Stone</a></h3>
+            <p class="valdur-offer-note">Choose the stat type your main heroes need.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>500 × Intelligence Skin Stone</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,100 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>15 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-19-1">Plan purchases</label>
+              <input id="offer-19-1" aria-label="Intelligence Skin Stone, 500 for 1,100 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="15" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="20" data-currency="adventure" data-tier="optional" data-price="1100" data-units="500" data-unit="Strength Skin Stone">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/strength-skin-stone.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Leftovers only</span>
+            </div>
+            <h3><a href="#hero-progression">Strength Skin Stone</a></h3>
+            <p class="valdur-offer-note">Choose the stat type your main heroes need.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>500 × Strength Skin Stone</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,100 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>15 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-20-1">Plan purchases</label>
+              <input id="offer-20-1" aria-label="Strength Skin Stone, 500 for 1,100 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="15" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="21" data-currency="adventure" data-tier="optional" data-price="1100" data-units="500" data-unit="Agility Skin Stone">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/agility-skin-stone.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Leftovers only</span>
+            </div>
+            <h3><a href="#hero-progression">Agility Skin Stone</a></h3>
+            <p class="valdur-offer-note">Choose the stat type your main heroes need.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>500 × Agility Skin Stone</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,100 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>15 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-21-1">Plan purchases</label>
+              <input id="offer-21-1" aria-label="Agility Skin Stone, 500 for 1,100 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="15" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="22" data-currency="adventure" data-tier="skip" data-price="100" data-units="100000" data-unit="Gold">
             <div class="valdur-offer-top">
               <div class="valdur-item-art"><img src="../images/events/shared/gold.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Usually skip</span>
@@ -541,23 +821,618 @@
             <h3><a href="#skip-offers">Gold</a></h3>
             <p class="valdur-offer-note">Try the Titan Dungeon or Realm missions first.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Gold bundle</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>100,000 × Gold</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 100 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>20 purchases</dd></div>
             </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-22-1">Plan purchases</label>
+              <input id="offer-22-1" aria-label="Gold, 100,000 for 100 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
           </article>
-          <article class="valdur-offer" data-currency="adventure" data-tier="optional">
+          <article class="valdur-offer" data-slot="23" data-currency="adventure" data-tier="optional" data-price="300" data-units="1" data-unit="Magic Hat">
             <div class="valdur-offer-top">
-              <div class="valdur-item-art"><img src="../images/equipment-hwa/sphere-of-power-icon.webp" alt="" width="58" height="58" loading="lazy"><img src="../images/equipment-hwa/la-mortes-map-icon.webp" alt="" width="58" height="58" loading="lazy"><img src="../images/equipment-hwa/talisman-equipment-purple-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/magic-hat-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
               <span class="valdur-priority">Farm first</span>
             </div>
-            <h3><a href="#skip-offers">Gold, Purple &amp; Blue Gear</a></h3>
+            <h3><a href="#skip-offers">Magic Hat</a></h3>
             <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
             <dl class="valdur-offer-details">
-              <div><dt>Per purchase</dt><dd>Equipment and recipes</dd></div>
-              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> Adventure Coins<small>Check amount in game</small></dd></div>
-              <div><dt>Limit</dt><dd>Check in game</dd></div>
+              <div><dt>Per purchase</dt><dd>1 × Magic Hat</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 300 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>10 purchases</dd></div>
             </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-23-1">Plan purchases</label>
+              <input id="offer-23-1" aria-label="Magic Hat, 1 for 300 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="10" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="24" data-currency="adventure" data-tier="optional" data-price="200" data-units="1" data-unit="Sacred Rosary">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/sacred-rosary-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Sacred Rosary</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Sacred Rosary</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 200 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>10 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-24-1">Plan purchases</label>
+              <input id="offer-24-1" aria-label="Sacred Rosary, 1 for 200 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="10" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="25" data-currency="adventure" data-tier="optional" data-price="200" data-units="1" data-unit="Enchanted Lute">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/enchanted-lute-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Enchanted Lute</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Enchanted Lute</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 200 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>10 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-25-1">Plan purchases</label>
+              <input id="offer-25-1" aria-label="Enchanted Lute, 1 for 200 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="10" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="26" data-currency="adventure" data-tier="optional" data-price="3000" data-units="1" data-unit="All-seer">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/all-seer-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">All-seer</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × All-seer</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-26-1">Plan purchases</label>
+              <input id="offer-26-1" aria-label="All-seer, 1 for 3,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="27" data-currency="adventure" data-tier="optional" data-price="2500" data-units="1" data-unit="Scroll of Tales">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/scroll-of-tales-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Scroll of Tales</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Scroll of Tales</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 2,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-27-1">Plan purchases</label>
+              <input id="offer-27-1" aria-label="Scroll of Tales, 1 for 2,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="28" data-currency="adventure" data-tier="skip" data-price="200" data-units="5" data-unit="Artifact Essence Chest">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/artifact-essence-chest-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Usually skip</span>
+            </div>
+            <h3><a href="#skip-offers">Artifact Essence Chest</a></h3>
+            <p class="valdur-offer-note">Consider only to finish an important hero upgrade.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>5 × Artifact Essence Chest</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 200 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>30 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 12</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-28-1">Plan purchases</label>
+              <input id="offer-28-1" aria-label="Artifact Essence Chest, 5 for 200 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="30" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="29" data-currency="adventure" data-tier="skip" data-price="200" data-units="5" data-unit="Artifact Scroll Chest">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/artifact-scroll-chest-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Usually skip</span>
+            </div>
+            <h3><a href="#skip-offers">Artifact Scroll Chest</a></h3>
+            <p class="valdur-offer-note">Consider only to finish an important hero upgrade.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>5 × Artifact Scroll Chest</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 200 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>30 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 12</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-29-1">Plan purchases</label>
+              <input id="offer-29-1" aria-label="Artifact Scroll Chest, 5 for 200 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="30" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="30" data-currency="adventure" data-tier="skip" data-price="200" data-units="5" data-unit="Artifact Metal Chest">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/artifact-metal-chest-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Usually skip</span>
+            </div>
+            <h3><a href="#skip-offers">Artifact Metal Chest</a></h3>
+            <p class="valdur-offer-note">Consider only to finish an important hero upgrade.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>5 × Artifact Metal Chest</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 200 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>30 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 12</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-30-1">Plan purchases</label>
+              <input id="offer-30-1" aria-label="Artifact Metal Chest, 5 for 200 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="30" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="31" data-currency="adventure" data-tier="optional" data-price="2000" data-units="1" data-unit="Talisman">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/talisman-equipment-purple-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Talisman</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Talisman</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 2,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 14</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-31-1">Plan purchases</label>
+              <input id="offer-31-1" aria-label="Talisman, 1 for 2,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="32" data-currency="adventure" data-tier="optional" data-price="1800" data-units="1" data-unit="Traitor’s Crown">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/traitors-crown-icon.png" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Traitor’s Crown</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Traitor’s Crown</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,800 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 14</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-32-1">Plan purchases</label>
+              <input id="offer-32-1" aria-label="Traitor’s Crown, 1 for 1,800 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="33" data-currency="adventure" data-tier="optional" data-price="1300" data-units="1" data-unit="Dragon Shield">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/dragon-shield-icon.png" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Dragon Shield</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Dragon Shield</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,300 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 14</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-33-1">Plan purchases</label>
+              <input id="offer-33-1" aria-label="Dragon Shield, 1 for 1,300 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="34" data-currency="adventure" data-tier="optional" data-price="1100" data-units="1" data-unit="Hand of Glory">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/hand-of-glory-icon.png" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Hand of Glory</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Hand of Glory</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,100 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 14</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-34-1">Plan purchases</label>
+              <input id="offer-34-1" aria-label="Hand of Glory, 1 for 1,100 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="35" data-currency="adventure" data-tier="optional" data-price="14000" data-units="1" data-unit="All-Seeing Eye">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/all-seeing-eye-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">All-Seeing Eye</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × All-Seeing Eye</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 14,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 14</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-35-1">Plan purchases</label>
+              <input id="offer-35-1" aria-label="All-Seeing Eye, 1 for 14,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="36" data-currency="adventure" data-tier="optional" data-price="600" data-units="2" data-unit="Large Skin Stone Chest">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/large-skin-stone-chest-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Leftovers only</span>
+            </div>
+            <h3><a href="#hero-progression">Large Skin Stone Chest</a></h3>
+            <p class="valdur-offer-note">Spend leftover coins after your main purchases.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>2 × Large Skin Stone Chest</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 600 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>15 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 19</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-36-1">Plan purchases</label>
+              <input id="offer-36-1" aria-label="Large Skin Stone Chest, 2 for 600 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="15" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="37" data-currency="adventure" data-tier="optional" data-price="19000" data-units="20000" data-unit="Rune Stone">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/rune-stone-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Optional</span>
+            </div>
+            <h3><a href="#hero-progression">Rune Stone</a></h3>
+            <p class="valdur-offer-note">Regular guild activity and events give you other ways to earn them.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>20,000 × Rune Stone</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 19,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>10 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 19</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-37-1">Plan purchases</label>
+              <input id="offer-37-1" aria-label="Rune Stone, 20,000 for 19,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="10" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="38" data-currency="adventure" data-tier="optional" data-price="1100" data-units="1" data-unit="Pastor’s Seal">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/pastors-seal-icon.png" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Pastor’s Seal</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Pastor’s Seal</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 1,100 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 26</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-38-1">Plan purchases</label>
+              <input id="offer-38-1" aria-label="Pastor’s Seal, 1 for 1,100 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="39" data-currency="adventure" data-tier="optional" data-price="12000" data-units="1" data-unit="Oracle&#x27;s Censer">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/oracles-censer-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Oracle&#x27;s Censer</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Oracle&#x27;s Censer</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 12,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 26</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-39-1">Plan purchases</label>
+              <input id="offer-39-1" aria-label="Oracle&#x27;s Censer, 1 for 12,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="40" data-currency="adventure" data-tier="optional" data-price="3500" data-units="1" data-unit="Sphere of Power - Recipe">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/sphere-of-power-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Sphere of Power - Recipe</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Sphere of Power - Recipe</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 26</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-40-1">Plan purchases</label>
+              <input id="offer-40-1" aria-label="Sphere of Power - Recipe, 1 for 3,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="41" data-currency="adventure" data-tier="optional" data-price="3500" data-units="1" data-unit="Blued Plate Armor - Recipe">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/blued-plate-armor-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Blued Plate Armor - Recipe</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Blued Plate Armor - Recipe</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 26</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-41-1">Plan purchases</label>
+              <input id="offer-41-1" aria-label="Blued Plate Armor - Recipe, 1 for 3,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="42" data-currency="adventure" data-tier="optional" data-price="3500" data-units="1" data-unit="Oracle&#x27;s Censer - Recipe">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/oracles-censer-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Oracle&#x27;s Censer - Recipe</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Oracle&#x27;s Censer - Recipe</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-42-1">Plan purchases</label>
+              <input id="offer-42-1" aria-label="Oracle&#x27;s Censer - Recipe, 1 for 3,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="43" data-currency="adventure" data-tier="optional" data-price="9000" data-units="1" data-unit="Asklepius’ Staff">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/asklepius-staff-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Asklepius’ Staff</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Asklepius’ Staff</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 9,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-43-1">Plan purchases</label>
+              <input id="offer-43-1" aria-label="Asklepius’ Staff, 1 for 9,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="44" data-currency="adventure" data-tier="optional" data-price="9000" data-units="1" data-unit="Blued Plate Armor">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/blued-plate-armor-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Blued Plate Armor</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Blued Plate Armor</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 9,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-44-1">Plan purchases</label>
+              <input id="offer-44-1" aria-label="Blued Plate Armor, 1 for 9,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="45" data-currency="adventure" data-tier="optional" data-price="3000" data-units="1" data-unit="Citadel Guardian">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/citadel-guardian-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Citadel Guardian</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Citadel Guardian</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-45-1">Plan purchases</label>
+              <input id="offer-45-1" aria-label="Citadel Guardian, 1 for 3,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="46" data-currency="adventure" data-tier="optional" data-price="3000" data-units="1" data-unit="Riversar’s Tiara">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/riversars-tiara-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Riversar’s Tiara</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Riversar’s Tiara</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-46-1">Plan purchases</label>
+              <input id="offer-46-1" aria-label="Riversar’s Tiara, 1 for 3,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="47" data-currency="adventure" data-tier="optional" data-price="3000" data-units="1" data-unit="Enigma’s Chronicles">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/enigmas-chronicles-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Enigma’s Chronicles</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Enigma’s Chronicles</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-47-1">Plan purchases</label>
+              <input id="offer-47-1" aria-label="Enigma’s Chronicles, 1 for 3,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="48" data-currency="adventure" data-tier="optional" data-price="3500" data-units="1" data-unit="Asklepius’ Staff - Recipe">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/asklepius-staff-recipe-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Asklepius’ Staff - Recipe</a></h3>
+            <p class="valdur-offer-note">Double up on Campaign farming and event Energy quests.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Asklepius’ Staff - Recipe</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 3,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 28</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-48-1">Plan purchases</label>
+              <input id="offer-48-1" aria-label="Asklepius’ Staff - Recipe, 1 for 3,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="49" data-currency="adventure" data-tier="skip" data-price="11000" data-units="1" data-unit="Skin Shop Certificate">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/skin-shop-certificate-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Usually skip</span>
+            </div>
+            <h3><a href="#skip-offers">Skin Shop Certificate</a></h3>
+            <p class="valdur-offer-note">Outland Chests and the Outland Shop can supply certificates.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1 × Skin Shop Certificate</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 11,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 33</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-49-1">Plan purchases</label>
+              <input id="offer-49-1" aria-label="Skin Shop Certificate, 1 for 11,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="50" data-currency="adventure" data-tier="optional" data-price="9500" data-units="10" data-unit="Chaos Core">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/equipment-hwa/chaos-core-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Optional</span>
+            </div>
+            <h3><a href="#hero-progression">Chaos Core</a></h3>
+            <p class="valdur-offer-note">Use event and regular rewards before spending here.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>10 × Chaos Core</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 9,500 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 33</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-50-1">Plan purchases</label>
+              <input id="offer-50-1" aria-label="Chaos Core, 10 for 9,500 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="51" data-currency="adventure" data-tier="optional" data-price="19000" data-units="20000" data-unit="Rune Stone">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/rune-stone-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Optional</span>
+            </div>
+            <h3><a href="#hero-progression">Rune Stone</a></h3>
+            <p class="valdur-offer-note">Regular guild activity and events give you other ways to earn them.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>20,000 × Rune Stone</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 19,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-51-1">Plan purchases</label>
+              <input id="offer-51-1" aria-label="Rune Stone, 20,000 for 19,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="52" data-currency="adventure" data-tier="first" data-price="37000" data-units="1000" data-unit="Rune Sphere">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/rune-sphere-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Hero priority</span>
+            </div>
+            <h3><a href="#hero-progression">Rune Sphere</a></h3>
+            <p class="valdur-offer-note">My first Adventure Coin pick for your main heroes.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>1,000 × Rune Sphere</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 37,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>3 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-52-1">Plan purchases</label>
+              <input id="offer-52-1" aria-label="Rune Sphere, 1,000 for 37,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="3" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="53" data-currency="adventure" data-tier="optional" data-price="17000" data-units="10000" data-unit="Meta Cube">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/meta-cube-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Farm first</span>
+            </div>
+            <h3><a href="#skip-offers">Meta Cube</a></h3>
+            <p class="valdur-offer-note">Earn them in the Realm and through event rewards.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>10,000 × Meta Cube</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 17,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-53-1">Plan purchases</label>
+              <input id="offer-53-1" aria-label="Meta Cube, 10,000 for 17,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
+          </article>
+          <article class="valdur-offer" data-slot="54" data-currency="adventure" data-tier="optional" data-price="17000" data-units="10000" data-unit="Mastery Crystal">
+            <div class="valdur-offer-top">
+              <div class="valdur-item-art"><img src="../images/events/shared/mastery-crystal-icon.webp" alt="" width="58" height="58" loading="lazy"></div>
+              <span class="valdur-priority">Optional</span>
+            </div>
+            <h3><a href="#hero-progression">Mastery Crystal</a></h3>
+            <p class="valdur-offer-note">Prioritize Rune Spheres when both upgrades can wait.</p>
+            <dl class="valdur-offer-details">
+              <div><dt>Per purchase</dt><dd>10,000 × Mastery Crystal</dd></div>
+              <div><dt>Price</dt><dd><img src="../images/events/shared/adventure-coin.webp" alt="" width="19" height="19" loading="lazy"> 17,000 Adventure Coins</dd></div>
+              <div><dt>Limit</dt><dd>5 purchases</dd></div>
+              <div><dt>Unlock</dt><dd>After Module 35</dd></div>
+            </dl>
+            <div class="valdur-quantity" hidden>
+              <label for="offer-54-1">Plan purchases</label>
+              <input id="offer-54-1" aria-label="Mastery Crystal, 10,000 for 17,000 Adventure Coins, planned purchases" type="number" inputmode="numeric" min="0" max="5" step="1" value="0" autocomplete="off">
+              <span class="valdur-quantity-reward"></span>
+            </div>
           </article>
         </div>
       </section>
@@ -574,22 +1449,22 @@
 
         <div id="titan-priorities">
           <h3>Valdur’s Soul Stones come first</h3>
-          <p>I’d spend my <strong>Valor Coins on Valdur’s Soul Stones</strong> first. Work toward the unlock or next evolution you can realistically reach this season. Valdur and his unique artifacts are tied to special events, so these offers are worth protecting in your budget. <a href="https://support-hwa.nexters.com/hc/en-us/articles/4988731459602-All-About-Titans">Nexters’ Titan guide</a></p>
-          <p>For a Valdur build, my <strong>Adventure Coin</strong> order is <strong>Zorval’s Call (weapon) → Chthonic Summon Seal → Elarite Crown</strong>. Buy the weapon first because it’s the hardest piece to replace. The seal adds Physical Attack and Health. The crown matters especially when Valdur faces Light and Dark Titans. Leave the extra hero weapon artifact until you have spare coins.</p>
+          <p>I’d spend my <strong>Adventure Coins on Valdur’s Soul Stones</strong> first. Work toward the unlock or next evolution you can realistically reach this season. Valdur and his unique artifacts are tied to special events, so these offers are worth protecting in your budget.</p>
+          <p>For a Valdur build, my <strong>Adventure Coin</strong> order is <strong>Zorval’s Call (weapon) → Chthonic Summon Seal → Elarite Crown</strong>. Buy the weapon first because it’s the hardest piece to replace. The seal adds Physical Attack and Health. The crown matters especially when Valdur faces Light and Dark Titans. Leave Judge’s Chart of Endless Stars until you have spare coins.</p>
           <p><a href="../titans-guide/valdur-en.html">Valdur’s Alliance build and artifacts</a> · <a href="../../hero-wars-dominion-era/titans/valdur-en.html">Valdur’s Dominion Era guide</a></p>
-          <p><strong>Relic Shards</strong> are my next broad-use Valor purchase once Valdur’s Soul Stone goal is covered. Use these universal shards to upgrade eligible hero relics from relic level 2 onward. The offer opens after <strong>Adventure Module 35</strong>. At 3 shards per Valor Coin, the 20-purchase limit gives <strong>60 shards for 20 Valor Coins</strong>. <a href="../guide/relic-guide-en.html">Hero relic guide</a></p>
+          <p><strong>Relic Shards</strong> are a useful Valor purchase once your Valdur artifact needs are covered. Use these universal shards to upgrade eligible hero relics from relic level 2 onward. The offer opens after <strong>Adventure Module 35</strong>. At 3 shards per Valor Coin, the 20-purchase limit gives <strong>60 shards for 20 Valor Coins</strong>. <a href="../guide/relic-guide-en.html">Hero relic guide</a></p>
         </div>
 
         <div id="hero-progression">
           <h3>Rune Spheres are my first pick for hero progression</h3>
           <p>If you’re prioritizing your main heroes, reserve your Adventure Coins for <strong>Rune Spheres</strong> before buying routine materials. After relics, Class Runes are one of my biggest long-term priorities. Each shop bundle gives 1,000 Rune Spheres for 37,000 Adventure Coins. The three bundles together give <strong>3,000 Rune Spheres for 111,000 Adventure Coins</strong>. If your coins need to cover both heroes and Titans, commit to a Valdur artifact target or a Rune Sphere target before filling out the rest of your plan.</p>
-          <p><strong>Rune Stones, Chaos Cores, and Mastery Crystals</strong> help too, but I’d get those through regular play and event rewards whenever possible. Rune Spheres have fewer free sources, though an active guild and event milestones can still supply some. <a href="https://support-hwa.nexters.com/hc/en-us/articles/4405566545298-Items-Resources-and-Currencies">Nexters’ resource guide</a></p>
+          <p><strong>Rune Stones, Chaos Cores, and Mastery Crystals</strong> help too, but I’d get those through regular play and event rewards whenever possible. Rune Spheres have fewer free sources, though an active guild and event milestones can still supply some.</p>
           <p><strong>Skin Stones and Skin Stone Chests</strong> are good uses for leftover Adventure Coins. I’d buy the stat type my main heroes actually need. Players still working on their first team will often use up their budget on the higher priorities.</p>
         </div>
 
         <div id="red-gear">
           <h3>Judge’s Ion Gauntlets are worth a closer look</h3>
-          <p><strong>Ion Gauntlets</strong> are rare red equipment exclusive to Judge. The finished item gives <strong>+2,232 Magic Attack</strong> and <strong>+930 Toughness</strong>. You can buy 15 recipe fragments per purchase with Valor Coins, up to 20 purchases for <strong>300 fragments</strong>. I’d consider them after Valdur’s Soul Stones if Judge already has a spot in my main lineup. <a href="https://support-hwa.nexters.com/hc/en-us/articles/38584455461650-Red-Equipment">Nexters’ red equipment list</a></p>
+          <p><strong>Ion Gauntlets</strong> are rare red equipment exclusive to Judge. The finished item gives <strong>+2,232 Magic Attack</strong> and <strong>+930 Toughness</strong>. You can buy 15 recipe fragments per purchase with Valor Coins, up to 20 purchases for <strong>300 fragments</strong>. I’d consider them after Valdur’s Soul Stones if Judge already has a spot in my main lineup.</p>
           <p><strong>Arcane Destabilizer</strong> fits heroes including Iris, Soleil, Satori, Amira, Mojo, Faceless, and Xe’Sha. Check the Tower for availability and farm <strong>Campaign 13-4</strong> when you need both Arcane Destabilizer recipe fragments and Lycanthrope’s Fang. If you’re already farming the Fang for several heroes, check your inventory before you spend Adventure Coins. You may have enough recipe fragments by the time you finish the Fang grind.</p>
         </div>
 
@@ -600,18 +1475,18 @@
             <div><strong>Electra von Grave · Jade Flame Skin</strong><span>+2,960 Magic Reflection at max level · 10,000 Emeralds</span></div>
           </div>
           <p>Electra’s <strong>+5,920 Magic Reflection</strong> comes from the <strong>Skin+</strong> upgrade. Check the offer name before spending. <a href="../events-tips-hwa/electra-skin-plus-charisma-shop.html">Electra’s Jade Flame Skin and Skin+ guide</a></p>
-          <p>I’d skip the two 10,000-Emerald skins and put that <strong>20,000-Emerald</strong> budget toward discounted Outland Chests. Compare the price per opening in the sale. At 40 Emeralds per chest you can open 500, and a lower unit price can get you more. Chests can give Skin Stones, Outland Coins, skins, or Skin Shop Certificates. Keep 5,000 matching Skin Stones on hand for any skin that becomes available to buy directly. Nexters lists Drayne’s base Goddess Guardian Skin as eligible for certificates and Electra’s base Jade Flame Skin among the Outland Chest rewards. <a href="https://support-hwa.nexters.com/hc/en-us/articles/6070554878226-Outland-and-Skin-Stones">Nexters’ Outland guide</a> · <a href="https://hwa.nexters.com/news-hub/elarite-heat-season/elarite-heat-season-updates">Official skin availability update</a></p>
+          <p>I’d skip the two 10,000-Emerald skins and put that <strong>20,000-Emerald</strong> budget toward discounted Outland Chests. Compare the price per opening in the sale. At 40 Emeralds per chest you can open 500, and a lower unit price can get you more. Chests can give Skin Stones, Outland Coins, skins, or Skin Shop Certificates. Keep 5,000 matching Skin Stones on hand for any skin that becomes available to buy directly. Drayne’s base Goddess Guardian Skin is eligible for certificates, and Electra’s base Jade Flame Skin is an Outland Chest reward.</p>
           <h3>Buy Adventure Energy when you know what it unlocks</h3>
           <p>After <strong>Adventure Module 21</strong>, you can buy <strong>25 Adventure Energy for 500 Emeralds</strong>, up to 20 times. That’s 500 Energy for 10,000 Emeralds at the cap. I’d wait until late in the Adventure and buy enough to reach a specific reward, unlock Module 35’s Relic Shards, or finish a boss run. Use your earned Adventure Energy first.</p>
         </div>
 
         <div id="skip-offers">
           <h3>Use free Coins of Luck on Hero’s Fortune</h3>
-          <p>Claim free Coins of Luck from gifts and Adventure missions when offered. I’d use those on <strong>Hero’s Fortune</strong> and keep my Adventure Coins. Skins, Skin+, and Talismans are tempting, but the wheel can also land on Meta Cubes, artifact materials, Soul Stones, Mastery Crystals, or Skin Stones. At <strong>2,500 Adventure Coins per spin</strong>, I’d rather save for a guaranteed upgrade I already need.</p>
+          <p>Claim free Coins of Luck from gifts and Adventure missions when offered. I’d use those on <strong>Hero’s Fortune</strong> and keep my Adventure Coins. Skins, Skin+, and Talismans are tempting, but the wheel can also land on Meta Cubes, artifact materials, Soul Stones, Mastery Crystals, or Skin Stones. With spins starting at <strong>2,500 Adventure Coins</strong> and rising to 6,000, I’d rather save for a guaranteed upgrade I already need.</p>
 
           <h3>Where I’d hold back</h3>
           <ul class="valdur-advice-list">
-            <li><strong>Progress Chests.</strong> One Valor Coin buys two chests. Most of the Progress Soul Stones and artifacts are easier to replace than Valdur’s Soul Stones or universal Relic Shards.</li>
+            <li><strong>Progress Chests.</strong> One Valor Coin buys two chests. I’d keep that coin for Valdur’s artifact fragments or universal Relic Shards.</li>
             <li><strong>Artifact Chests.</strong> Keep your Adventure Coins unless a specific chest will finish an important upgrade for one of your main heroes.</li>
             <li><strong>Meta Cubes and Skin Shop Certificates.</strong> Farm Meta Cubes in the Realm. Get certificates through Outland or save Skin Stones for the skins you can unlock directly.</li>
             <li><strong>Sparks of Power.</strong> My least valuable purchase here. Titan upgrades supply Sparks over time, and developed accounts often end up with more than they can use.</li>
