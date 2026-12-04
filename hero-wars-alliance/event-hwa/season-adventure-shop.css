@@ -1,0 +1,576 @@
+﻿.valdur-container {
+  min-width: 0;
+  flex: 1;
+  order: 1;
+}
+
+@media (max-width: 768px) {
+  .valdur-page {
+    width: auto;
+    margin: 0;
+  }
+}
+
+@media (min-width: 769px) {
+  .valdur-container > #menu-container {
+    max-width: 100%;
+  }
+}
+
+.valdur-guide #ad-mobile {
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+.valdur-main {
+  display: block;
+  container-type: inline-size;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 clamp(10px, 2vw, 28px) 32px;
+}
+
+.valdur-guide {
+  --ink: #172737;
+  --muted: #4b5e70;
+  --line: #d8e3eb;
+  --ice: #eff5f9;
+  --navy: #122337;
+  --gold: #f4d89c;
+  --display-font: Georgia, 'Times New Roman', serif;
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.valdur-guide :is(h1, h2, h3, p) {
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  text-align: left;
+}
+
+.valdur-guide h2 {
+  font: 700 clamp(1.9rem, 4vw, 2.75rem)/1.12 var(--display-font);
+  letter-spacing: -.025em;
+}
+
+.valdur-guide h3 {
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.valdur-guide p,
+.valdur-guide dd {
+  font-size: 1rem;
+}
+
+.valdur-guide a {
+  color: #205678;
+  text-underline-offset: .18em;
+}
+
+.valdur-guide :is(a, button, input):focus-visible {
+  outline: 2px solid #2d90c0;
+  outline-offset: 3px;
+}
+
+.valdur-guide [hidden] {
+  display: none !important;
+}
+
+.valdur-guide [id] {
+  scroll-margin-top: 84px;
+}
+
+.valdur-hero {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 1.12fr);
+  min-height: 360px;
+  overflow: hidden;
+  border: 1px solid #2c435a;
+  border-radius: 18px;
+  background: var(--navy);
+  color: #fff;
+}
+
+.valdur-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 15px;
+  padding: clamp(22px, 4vw, 48px);
+}
+
+.valdur-hero p {
+  color: #dce8f3;
+}
+
+.valdur-hero .valdur-kicker {
+  color: var(--gold);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+}
+
+.valdur-hero h1 {
+  font: 700 clamp(2.25rem, 4.5vw, 3.75rem)/1.01 var(--display-font);
+  letter-spacing: -.035em;
+}
+
+.valdur-hero picture {
+  display: block;
+  position: relative;
+}
+
+.valdur-hero picture::after {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 18%;
+  background: linear-gradient(90deg, var(--navy), transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.valdur-hero picture img {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.valdur-hero-links,
+.valdur-jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+
+.valdur-hero-links a,
+.valdur-hero-links a:hover {
+  color: #f7eee0;
+  font-size: .92rem;
+}
+
+.valdur-hero-links .valdur-primary-link,
+.valdur-hero-links .valdur-primary-link:hover {
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--gold);
+  color: #212738;
+  text-decoration: none;
+}
+
+.valdur-hero .valdur-byline {
+  color: #c1d0df;
+  font-size: .83rem;
+}
+
+.valdur-guide .share-buttons {
+  margin-top: 10px;
+}
+
+.valdur-guide .share-button {
+  border: 0;
+  cursor: pointer;
+}
+
+.valdur-section,
+.valdur-shop {
+  margin: clamp(24px, 4vw, 44px) 0 0;
+}
+
+.valdur-section > h2,
+.valdur-section > p {
+  margin-bottom: 14px;
+}
+
+.valdur-currencies,
+.valdur-skin-stats {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 14px;
+}
+
+.valdur-currencies {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.valdur-currencies > div,
+.valdur-skin-stats > div {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--ice);
+}
+
+.valdur-currencies dt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-weight: 750;
+}
+
+.valdur-currencies img,
+.valdur-offer-details img,
+.valdur-filters img {
+  flex: none;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+.valdur-currencies dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.valdur-shop {
+  padding: clamp(12px, 2.6vw, 26px);
+  border: 1px solid #2c435a;
+  border-radius: 16px;
+  background: var(--navy);
+}
+
+.valdur-shop-header h2 {
+  margin-bottom: 6px;
+  color: #f7faff;
+}
+
+.valdur-shop-header p {
+  color: #dce8f3;
+}
+
+.valdur-tools {
+  margin: 16px 0 0;
+}
+
+.valdur-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.valdur-filters button,
+#valdur-plan-reset {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border: 1px solid #7791a9;
+  border-radius: 7px;
+  background: #203951;
+  color: #f6f9fc;
+  font-size: .85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.valdur-filters button:hover,
+#valdur-plan-reset:enabled:hover {
+  background: #344f69;
+}
+
+.valdur-filters button[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: #212738;
+}
+
+.valdur-plan {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 12px;
+  padding: 11px 13px;
+  margin-top: 10px;
+  border: 1px solid #496078;
+  border-radius: 10px;
+  background: #203951;
+  color: #fff;
+}
+
+.valdur-plan p,
+.valdur-plan output {
+  line-height: 1.35;
+  font-size: .86rem;
+}
+
+.valdur-plan p span {
+  color: #d5e2ee;
+}
+
+.valdur-plan output {
+  grid-column: 1;
+  color: var(--gold);
+  overflow-wrap: anywhere;
+}
+
+#valdur-plan-reset {
+  grid-area: 1 / 2 / span 2;
+}
+
+#valdur-plan-reset:disabled {
+  opacity: .58;
+  cursor: default;
+}
+
+.valdur-offers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.valdur-offer {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #c8dbe8;
+  border-top: 3px solid #77a5c5;
+  border-radius: 12px;
+  background: #f7fbfe;
+}
+
+.valdur-offer[data-tier="first"] {
+  border-top-color: #e5b569;
+}
+
+.valdur-offer[data-tier="skip"] {
+  border-top-color: #ac9fac;
+}
+
+.valdur-offer-top,
+.valdur-item-art {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.valdur-offer-top {
+  min-height: 54px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.valdur-item-art img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+
+.valdur-item-art img:not(:only-child) {
+  width: 37px;
+  height: 37px;
+}
+
+.valdur-item-portrait img {
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 8px;
+}
+
+.valdur-priority {
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: #e0eef7;
+  color: #234760;
+  font-size: .72rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+[data-tier="first"] .valdur-priority {
+  background: #f7ebd4;
+  color: #634215;
+}
+
+[data-tier="skip"] .valdur-priority {
+  background: #ede7ef;
+  color: #594759;
+}
+
+.valdur-offer h3 {
+  font-size: 1.02rem;
+  line-height: 1.24;
+}
+
+.valdur-offer h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.valdur-offer h3 a:hover {
+  color: #205678;
+  text-decoration: underline;
+}
+
+.valdur-offer .valdur-offer-note {
+  margin-bottom: auto;
+  color: var(--muted);
+  font-size: .84rem;
+  line-height: 1.38;
+}
+
+.valdur-offer-details {
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+
+.valdur-offer-details div {
+  display: grid;
+  grid-template-columns: minmax(68px, 1fr) auto;
+  gap: 6px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.valdur-offer-details dt,
+.valdur-offer-details dd {
+  font-size: .78rem;
+  line-height: 1.32;
+}
+
+.valdur-offer-details dt {
+  color: var(--muted);
+}
+
+.valdur-offer-details dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 700;
+}
+
+.valdur-offer-details small {
+  display: block;
+  color: var(--muted);
+  font-size: .71rem;
+  font-weight: 400;
+}
+
+.valdur-quantity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px 8px;
+}
+
+.valdur-quantity label,
+.valdur-quantity-reward {
+  color: var(--muted);
+  font-size: .76rem;
+}
+
+.valdur-quantity input {
+  width: 60px;
+  min-height: 38px;
+  padding: 4px 5px;
+  border: 1px solid #7891a6;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.valdur-quantity-reward {
+  flex-basis: 100%;
+}
+
+.valdur-prose {
+  max-width: 880px;
+}
+
+.valdur-jump {
+  padding: 12px 0;
+  border-block: 1px solid var(--line);
+  font-size: .88rem;
+}
+
+.valdur-prose h3 {
+  margin: 22px 0 7px;
+}
+
+.valdur-prose p,
+.valdur-advice-list li {
+  margin: 0 0 9px;
+  line-height: 1.65;
+}
+
+.valdur-skin-stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 10px 0;
+}
+
+.valdur-skin-stats span {
+  display: block;
+  color: var(--muted);
+}
+
+.valdur-advice-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.valdur-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@container (max-width: 1030px) {
+  .valdur-offers {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 760px) {
+  .valdur-hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .valdur-hero picture::after {
+    display: none;
+  }
+
+  .valdur-hero picture img {
+    position: static;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .valdur-offers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .valdur-currencies {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container (max-width: 430px) {
+  .valdur-offers,
+  .valdur-skin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .valdur-plan {
+    grid-template-columns: 1fr;
+  }
+
+  #valdur-plan-reset {
+    grid-area: auto;
+    justify-self: start;
+  }
+}
