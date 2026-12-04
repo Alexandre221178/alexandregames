@@ -33,18 +33,48 @@
             },
             "stats": {
                 "max_with_talisman_of_forgotten_paths": {
+                    "total_power": 201216,
+                    "global_attack_percent": 130,
+                    "global_defense_percent": 30,
                     "intelligence": 3527,
                     "agility": 16622,
                     "strength": 5172,
-                    "health": 718538,
-                    "physical_attack": 78303,
+                    "health": 731329,
+                    "physical_attack": 79013,
                     "magic_attack": 25687,
-                    "physical_armor": 24232.7,
-                    "magical_armor": 10921.5,
+                    "physical_armor": 24232,
+                    "magical_armor": 10921,
+                    "dodge": 0,
+                    "vampirism": 0,
+                    "armor_penetration": 29390,
+                    "magic_penetration": 0,
+                    "crit_hit_chance": 9206,
+                    "magic_crit_hit_chance": 0,
                     "toughness": 1860,
-                    "armor_penetration": 28674,
-                    "crit_hit_chance": 8822.8,
-                    "crushing": 4363
+                    "crushing": 4799,
+                    "magic_reflection": 0
+                },
+                "max_with_talisman_of_the_royal_hunt": {
+                    "total_power": 204481,
+                    "global_attack_percent": 130,
+                    "global_defense_percent": 30,
+                    "intelligence": 3527,
+                    "agility": 14622,
+                    "strength": 5172,
+                    "health": 545291,
+                    "physical_attack": 73013,
+                    "magic_attack": 25687,
+                    "physical_armor": 22232,
+                    "magical_armor": 10921,
+                    "dodge": 0,
+                    "vampirism": 0,
+                    "armor_penetration": 49685,
+                    "magic_penetration": 0,
+                    "crit_hit_chance": 9206,
+                    "magic_crit_hit_chance": 0,
+                    "toughness": 1860,
+                    "crushing": 13599,
+                    "magic_reflection": 0
                 }
             },
             "talisman_details": {
@@ -71,7 +101,26 @@
                     },
                     "total_bonus_summary": "Agility +2000 | Physical Attack +6000 | Armor +2000 | Health +181500"
                 },
-                "recommended": "talisman_of_forgotten_paths"
+                "talisman_of_the_royal_hunt": {
+                    "display_name": "Talisman of the Royal Hunt",
+                    "border": {
+                        "level": 50,
+                        "main_stat": "Crushing",
+                        "main_stat_value": 8000
+                    },
+                    "rerolls": [
+                        { "stat": "armor_penetration", "value": 6600 },
+                        { "stat": "armor_penetration", "value": 6600 },
+                        { "stat": "armor_penetration", "value": 6600 }
+                    ],
+                    "total_reroll_bonus": {
+                        "stat": "armor_penetration",
+                        "value": 19800
+                    },
+                    "reroll_revealed_percent": 100,
+                    "total_bonus_summary": "Crushing +8000 | Armor Penetration +19800"
+                },
+                "recommended": "talisman_of_the_royal_hunt"
             },
             "skills": [
                 {
@@ -80,7 +129,7 @@
                     "name": "Basic Attack",
                     "type": ["Physical Damage"],
                     "description": "Leonel's basic attack deals physical damage.",
-                    "damage": "78303 (100% Phys.atk.)",
+                    "damage": "79013 (100% Phys.atk.)",
                     "cooldown_seconds": 5.1,
                     "animation_delay_seconds": 0.67
                 },
@@ -95,8 +144,8 @@
                     "cannot_be_targeted_while_active": true,
                     "animation_delay_seconds": 0.5,
                     "range": 3000,
-                    "first_hit_physical_damage": "94727.25 (75% Phys.atk. + 36000)",
-                    "additional_physical_damage_per_subsequent_hit": "57151.5 (50% Phys.atk. + 18000)"
+                    "first_hit_physical_damage": "95259.75 (75% Phys.atk. + 36000)",
+                    "additional_physical_damage_per_subsequent_hit": "57506.5 (50% Phys.atk. + 18000)"
                 },
                 {
                     "id": 2,
@@ -109,8 +158,8 @@
                     "cooldown_seconds": 12,
                     "animation_delay_seconds": 0.7,
                     "range": 100,
-                    "physical_damage_per_hit": "108303 (100% Phys.atk. + 30000)",
-                    "physical_damage_per_hit_against_shielded_enemies": "324909 (300% Phys.atk. + 90000)",
+                    "physical_damage_per_hit": "109013 (100% Phys.atk. + 30000)",
+                    "physical_damage_per_hit_against_shielded_enemies": "327039 (300% Phys.atk. + 90000)",
                     "applies_mark_of_fate_to_shielded_enemies": true
                 },
                 {
@@ -126,8 +175,8 @@
                     "animation_delay_seconds": 0.8,
                     "duration_seconds": 7,
                     "range": 100,
-                    "critical_hit_chance_increase": "29490.9 (30% Phys.atk. + 6000)",
-                    "leonel_only_critical_hit_chance_increase": "70727.25 (75% Phys.atk. + 12000)",
+                    "critical_hit_chance_increase": "29703.9 (30% Phys.atk. + 6000)",
+                    "leonel_only_critical_hit_chance_increase": "71259.75 (75% Phys.atk. + 12000)",
                     "leonel_only_critical_damage": "300%"
                 },
                 {
