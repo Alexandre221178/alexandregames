@@ -1,13 +1,13 @@
 /* npm run update-gifts-hwa - Whats - Bonus_Link: https://hwa.nexters.com/c/ALEXANDREGAMES
-{ date:'2026-11-##', type:'daily', mission:'#', note:'daily|80',
+{ date:'2026-12-##', type:'daily', mission:'#', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 nao esquecer zap*/
 window.HWA_GIFTS = [  
-  { date:'2026-11-04', type:'daily', mission:'3-2', note:'daily|80',
+  { date:'2026-12-04', type:'daily', mission:'3-2', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-  { date:'2026-11-03', type:'daily', mission:'2-14', note:'daily|80',
+  { date:'2026-12-03', type:'daily', mission:'2-14', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-  { date:'2026-11-02', type:'daily', mission:'3-12', note:'daily|80',
+  { date:'2026-12-02', type:'daily', mission:'3-12', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
  { date:'2026-12-02', type:'special', mission:'3-8', note:'until|2026-12-20T01:00:00Z',
    rewards:['artifact-chest-key x5', 'energy x20', 'adventure-energy x50'] },
