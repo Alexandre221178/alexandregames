@@ -2019,6 +2019,31 @@ td.team-cell span{
   flex-shrink: 0;
 }
 
+.adam-guide ul.hero-info {
+  flex-wrap: wrap;
+  gap: 0.375rem 1rem;
+}
+
+.adam-guide ul.hero-info > li {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (width > 768px) {
+  .adam-guide > .container {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .adam-guide > .container-fixo {
+    flex-shrink: 0;
+  }
+
+  .adam-guide #menu-container {
+    width: 100%;
+  }
+}
+
 @media (max-width: 768px) {
   .hero-info {
     flex-direction: column;

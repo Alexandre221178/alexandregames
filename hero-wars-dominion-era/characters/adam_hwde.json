@@ -21,7 +21,7 @@
 		"physical_attack": 89457,
 		"magic_attack": 9741,
 		"armor": 32452,
-		"magic_defense": 14879,
+		"magic_defense": 36179,
 		"dodge": 11565,
 		"crit_hit_chance": 0,
 		"accuracy": 17009,
@@ -29,7 +29,7 @@
 		"vampirism": 0,
 		"magic_penetration": 0,
 		"armor_penetration": 26680,
-		"power": 180136
+		"power": 190786
 	},
 	"skills": [
 		{
@@ -151,6 +151,13 @@
 			},
 			"costs": {
 				"agility_skin_stone": 55410
+			}
+		},
+		{
+			"name": "Winter Skin",
+			"stats": {
+				"magic_defense": 21300,
+				"power": 10650
 			}
 		}
 	],
