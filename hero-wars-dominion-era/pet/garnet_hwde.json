@@ -1,0 +1,211 @@
+{
+  "id": "garnet",
+  "name": "Garnet",
+  "game": "Hero Wars: Dominion Era",
+  "entity_type": "pet",
+  "description": "A vampire pet that grants Vampirism to allies and turns excess Vampirism healing into bonus Health.",
+  "stats": {
+    "power": 181943,
+    "skill_power": 12360,
+    "patronage_power": 11064,
+    "magic_penetration": 0,
+    "armor_penetration": 47911
+  },
+  "appearance": {
+    "in_game": "Default Skin",
+    "portrait": "../images/pets/garnet/garnet-150px.webp",
+    "image": "../images/pets/garnet/garnet-300px.webp"
+  },
+  "patronage": {
+    "description": "Increases the chosen hero's Armor Penetration and Magic Penetration and grants Night Initiation at Violet rank.",
+    "bonus_stats": {
+      "magic_penetration": 9958,
+      "armor_penetration": 9958
+    },
+    "skill_id": 3,
+    "eligible_heroes": [
+      "adam", "amira", "artemis", "astrid_and_lucas", "augustus", "cascade", "cleaver",
+      "cornelius", "dante", "daredevil", "dorian", "elmir", "eva", "folio", "fox",
+      "galahad", "ginger", "heidi", "helios", "iris", "ishmael", "jhu", "karkh",
+      "kai", "kayla", "keira", "krista", "lars", "lyria", "maya", "mushy_and_shroom",
+      "orion", "qing-mao", "satori", "tristan", "yasmine"
+    ]
+  },
+  "skills": [
+    {
+      "id": 1,
+      "name": "Predator Domain",
+      "type": "periodic",
+      "color": "white",
+      "category": "active",
+      "description": "All allies gain 75% Vampirism for 10 seconds.",
+      "vampirism_percent": 75,
+      "vampirism_formula": "0.5% skill power + 13.2",
+      "duration_seconds": 10,
+      "cooldown_seconds": 15,
+      "scales_with": ["skill_power"]
+    },
+    {
+      "id": 2,
+      "name": "Bloody Abundance",
+      "type": "passive",
+      "color": "green",
+      "category": "active",
+      "description": "For an ally already at full Health, Vampirism healing becomes bonus Health of the same amount, up to 200,000 bonus Health per ally.",
+      "trigger": "an ally receives Vampirism healing while at full Health",
+      "max_bonus_health_per_ally": 200000,
+      "max_bonus_health_formula": "1500% skill power + 14600",
+      "scales_with": ["skill_power"]
+    },
+    {
+      "id": 3,
+      "name": "Night Initiation",
+      "type": "passive",
+      "color": "violet",
+      "category": "patronage",
+      "description": "The hero patroned by Garnet gains 45.07% Vampirism.",
+      "vampirism_percent": 45.07,
+      "vampirism_formula": "0.27% patronage power + 15.2",
+      "scales_with": ["patronage_power"]
+    }
+  ],
+  "levels": {
+    "max_level": 130,
+    "stat_bonuses": {
+      "patronage_power": 3900,
+      "skill_power": 3900,
+      "power": 42900
+    },
+    "upgrade_cost": {
+      "pet_potion": 450551,
+      "garnet_soul_stone": 3710,
+      "evolution_gold": 9150000
+    }
+  },
+  "gear": [
+    {
+      "rank": "gray",
+      "equipment": [
+        { "name": "Small Duskstone", "quantity": 6 }
+      ],
+      "upgrade_cost": { "chaos_particle": 240, "gold": 48000, "emeralds": 1680 }
+    },
+    {
+      "rank": "green",
+      "equipment": [
+        { "name": "Small Duskstone", "quantity": 4 },
+        { "name": "Duskstone", "quantity": 2 }
+      ],
+      "upgrade_cost": { "chaos_particle": 430, "gold": 86000, "emeralds": 3010 }
+    },
+    {
+      "rank": "green+1",
+      "equipment": [
+        { "name": "Small Duskstone", "quantity": 2 },
+        { "name": "Duskstone", "quantity": 4 }
+      ],
+      "upgrade_cost": { "chaos_particle": 620, "gold": 124000, "emeralds": 4340 }
+    },
+    {
+      "rank": "blue",
+      "equipment": [
+        { "name": "Duskstone", "quantity": 2 },
+        { "name": "Moonstone", "quantity": 2 },
+        { "name": "Uncommon Duskstone", "quantity": 1 },
+        { "name": "Uncommon Moonstone", "quantity": 1 }
+      ],
+      "upgrade_cost": { "chaos_particle": 1380, "gold": 276000, "emeralds": 9660 }
+    },
+    {
+      "rank": "blue+1",
+      "equipment": [
+        { "name": "Duskstone", "quantity": 1 },
+        { "name": "Moonstone", "quantity": 1 },
+        { "name": "Uncommon Duskstone", "quantity": 2 },
+        { "name": "Uncommon Moonstone", "quantity": 2 }
+      ],
+      "upgrade_cost": { "chaos_particle": 1950, "gold": 390000, "emeralds": 13650 }
+    },
+    {
+      "rank": "blue+2",
+      "equipment": [
+        { "name": "Uncommon Duskstone", "quantity": 2 },
+        { "name": "Uncommon Moonstone", "quantity": 2 },
+        { "name": "Rare Duskstone", "quantity": 1 },
+        { "name": "Rare Moonstone", "quantity": 1 }
+      ],
+      "upgrade_cost": { "chaos_particle": 3580, "gold": 716000, "emeralds": 25060 }
+    },
+    {
+      "rank": "violet",
+      "equipment": [
+        { "name": "Rare Duskstone", "quantity": 2 },
+        { "name": "Rare Moonstone", "quantity": 2 },
+        { "name": "Excellent Duskstone", "quantity": 1 },
+        { "name": "Excellent Moonstone", "quantity": 1 }
+      ],
+      "upgrade_cost": { "chaos_particle": 8600, "gold": 1720000, "emeralds": 60200 }
+    },
+    {
+      "rank": "violet+1",
+      "equipment": [
+        { "name": "Rare Duskstone", "quantity": 1 },
+        { "name": "Rare Moonstone", "quantity": 1 },
+        { "name": "Excellent Duskstone", "quantity": 2 },
+        { "name": "Excellent Moonstone", "quantity": 2 }
+      ],
+      "upgrade_cost": { "chaos_particle": 11500, "gold": 2300000, "emeralds": 80500 }
+    },
+    {
+      "rank": "violet+2",
+      "equipment": [
+        { "name": "Excellent Duskstone", "quantity": 2 },
+        { "name": "Excellent Moonstone", "quantity": 2 },
+        { "name": "Flawless Duskstone", "quantity": 1 },
+        { "name": "Flawless Moonstone", "quantity": 1 }
+      ],
+      "upgrade_cost": { "chaos_particle": 21850, "gold": 4370000, "emeralds": 152950 }
+    },
+    {
+      "rank": "violet+3",
+      "equipment": [
+        { "name": "Excellent Duskstone", "quantity": 1 },
+        { "name": "Excellent Moonstone", "quantity": 1 },
+        { "name": "Flawless Duskstone", "quantity": 2 },
+        { "name": "Flawless Moonstone", "quantity": 2 }
+      ],
+      "upgrade_cost": { "chaos_particle": 29300, "gold": 5860000, "emeralds": 205100 }
+    }
+  ],
+  "gear_totals": {
+    "equipment": [
+      { "name": "Small Duskstone", "quantity": 12 },
+      { "name": "Duskstone", "quantity": 9 },
+      { "name": "Uncommon Duskstone", "quantity": 5 },
+      { "name": "Rare Duskstone", "quantity": 4 },
+      { "name": "Excellent Duskstone", "quantity": 6 },
+      { "name": "Flawless Duskstone", "quantity": 3 },
+      { "name": "Moonstone", "quantity": 3 },
+      { "name": "Uncommon Moonstone", "quantity": 5 },
+      { "name": "Rare Moonstone", "quantity": 4 },
+      { "name": "Excellent Moonstone", "quantity": 6 },
+      { "name": "Flawless Moonstone", "quantity": 3 }
+    ],
+    "upgrade_cost": {
+      "chaos_particle": 79450,
+      "gold": 15890000,
+      "emeralds": 556150
+    },
+    "stat_bonuses": {
+      "skill_power": 8417,
+      "patronage_power": 7121,
+      "armor_penetration": 46411,
+      "power": 131870
+    }
+  },
+  
+  "release": {
+    "date": "2026-12-07",
+    "event": "Mysteries of the Old Castle"
+  }
+}
