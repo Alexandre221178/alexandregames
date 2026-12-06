@@ -165,6 +165,66 @@
           "effect": "Burning effect."
         }
       ]
+    },
+    "redirected_damage": {
+      "name": {
+        "en": "Redirected Damage",
+        "pt": "Dano Redirecionado"
+      },
+      "description": "Damage dealt in response to another event in battle.",
+      "examples": [
+        "A skill triggers an extra hit after an attack.",
+        "Part of the damage is reflected back at the attacker."
+      ],
+      "affected_sources": [
+        {
+          "source": "Aurora",
+          "skill_slot": 4,
+          "effect": "After Aurora takes enough magic damage, the skill deals redirected magic damage to nearby enemies."
+        },
+        {
+          "source": "Peppy",
+          "skill_slot": 2,
+          "effect": "When the shielded hero takes damage, the shield deals redirected damage to all enemies near that hero."
+        },
+        {
+          "source": "Cascade",
+          "skill_slot": 3,
+          "effect": "Damage dealt by the skill counts as redirected damage."
+        },
+        {
+          "source": "Helios",
+          "skill_slot": 4,
+          "effect": "Damage dealt by the skill in retaliation counts as redirected damage."
+        }
+      ],
+      "skill_trigger_exclusions": [
+        {
+          "hero": "Helios",
+          "skill_slot": 4,
+          "effect": "An enemy critical hit triggers retaliation only if the hit deals non-redirected damage."
+        },
+        {
+          "hero": "Keira",
+          "skill_slot": 4,
+          "effect": "The extra hit requires a physical attack that fully penetrates the target's Armor. Redirected physical damage cannot trigger it."
+        },
+        {
+          "hero": "Arachne",
+          "skill_slot": 4,
+          "effect": "Arachne applies poison when she deals damage, except when that damage is pure or redirected."
+        },
+        {
+          "hero": "Sebastian",
+          "skill_slot": 4,
+          "effect": "The extra hit triggers when an ally deals non-redirected critical physical damage."
+        },
+        {
+          "hero": "Yasmine",
+          "skill_slot": 3,
+          "effect": "Yasmine applies poison when she lands a critical hit that deals non-redirected damage."
+        }
+      ]
     }
   },
   "hero_mechanics_changes": {
