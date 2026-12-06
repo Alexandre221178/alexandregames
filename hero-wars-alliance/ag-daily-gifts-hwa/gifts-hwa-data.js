@@ -7,20 +7,11 @@ window.HWA_GIFTS = [
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
   { date:'2026-12-05', type:'hub', code:'PLASMA', note:'until|2026-12-20T01:00:00Z',
    rewards:['agility-skin-stone x500', 'energy x20' ] },
-  { date:'2026-12-05', type:'daily', mission:'2-9', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-  { date:'2026-12-04', type:'daily', mission:'3-2', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-  { date:'2026-12-03', type:'daily', mission:'2-14', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-  { date:'2026-12-02', type:'daily', mission:'3-12', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+  
  { date:'2026-12-02', type:'special', mission:'3-8', note:'until|2026-12-20T01:00:00Z',
    rewards:['artifact-chest-key x5', 'energy x20', 'adventure-energy x50'] },
 
   { date:'2026-12-01', type:'daily', mission:'2-13', note:'daily|80',
-    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-{ date:'2026-11-30', type:'daily', mission:'3-7', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
 { date:'2026-11-29', type:'hub', code:'QUICKRESEARCH', note:'until|2026-12-20T01:00:00Z',
