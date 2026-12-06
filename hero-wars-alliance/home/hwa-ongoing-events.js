@@ -1,123 +1,43 @@
 (function(){
   // Active guides shown below the main calendar - carousel.
   var slides = [
-    {
-      link: "/hero-wars-alliance/event-hwa/season-adventure-shop-en.html",
-      src500: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-500px.webp",
-      src400: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-400px.webp",
-      alt: "Valdur Season Adventure Shop",
-      title: "Valdur Season Adventure Shop Guide",
-      strong: "Valdur Season Adventure Shop Guide",
-      updated: "Updated: December 4, 2026."
+     {
+      link: "/hero-wars-alliance/event-hwa/ascendant-glory-trial-of-legends-en.html",
+      src500: "/hero-wars-alliance/images/events/ascendant-glory/trial-of-legends-500px.webp",
+      src400: "/hero-wars-alliance/images/events/ascendant-glory/trial-of-legends-400px.webp",
+      alt: "Trial of Legends Event Guide for Hero Wars Alliance",
+      title: "Trial of Legends Event Guide for Hero Wars Alliance",
+      strong: "Trial of Legends Event Guide",
+      updated: "Updated: December, 2026."
     },
-
 
     
     {
-      link: "/hero-wars-alliance/event-hwa/trade-routes-event-group-en.html",
-      src500: "/hero-wars-alliance/images/events/trade-routes/trade-routes-500px.webp",
-      src400: "/hero-wars-alliance/images/events/trade-routes/trade-routes-400px.webp",
-      alt: "Trade Routes Event Group Guide for Hero Wars Alliance",
-      title: "Trade Routes Event Group Guide for Hero Wars Alliance",
-      strong: "Guide: Trade Routes Event Group - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
+      link: "/hero-wars-alliance/event-hwa/ascendant-glory-rising-legend-en.html",
+      src500: "/hero-wars-alliance/images/events/ascendant-glory/rising-legend-500px.webp",
+      src400: "/hero-wars-alliance/images/events/ascendant-glory/rising-legend-400px.webp",
+      alt: "Rising Legend Event Guide for Hero Wars Alliance",
+      title: "Rising Legend Event Guide for Hero Wars Alliance",
+      strong: "Rising Legend Event Guide",
+      updated: "Updated: December, 2026."
     },
-    
     {
-      link: "/hero-wars-alliance/event-hwa/trade-routes-bountiful-roads-en.html",
-      src500: "/hero-wars-alliance/images/events/trade-routes/bountiful-roads-500px.webp",
-      src400: "/hero-wars-alliance/images/events/trade-routes/bountiful-roads-400px.webp",
-      alt: "Bountiful Roads Event Guide for Hero Wars Alliance",
-      title: "Bountiful Roads Event Guide for Hero Wars Alliance",
-      strong: "Guide: Bountiful Roads Event Guide - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
-    },
-{
-      link: "/hero-wars-alliance/event-hwa/trade-routes-roads-unlocked-en.html",
-      src500: "/hero-wars-alliance/images/events/trade-routes/roads-unlocked-500px.webp",
-      src400: "/hero-wars-alliance/images/events/trade-routes/roads-unlocked-400px.webp",
-      alt: "Roads Unlocked Event Guide for Hero Wars Alliance",
-      title: "Roads Unlocked Event Guide for Hero Wars Alliance",
-      strong: "Guide: Roads Unlocked Best Tower Strategy to Push for 25 Chests - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
+      link: "/hero-wars-alliance/event-hwa/ascendant-glory-spark-of-glory-en.html",
+      src500: "/hero-wars-alliance/images/events/ascendant-glory/spark-glory-500px.webp",
+      src400: "/hero-wars-alliance/images/events/ascendant-glory/spark-glory-400px.webp",
+      alt: "Spark of Glory Skin Plus Event Guide for Hero Wars Alliance",
+      title: "Spark of Glory Skin Plus Event Guide for Hero Wars Alliance",
+      strong: "Spark of Glory Skin+ Event Guide",
+      updated: "Updated: December, 2026."
     },
    
-    
     {
-      link: "/hero-wars-alliance/event-hwa/trade-routes-grand-caravan-en.html",
-      src500: "/hero-wars-alliance/images/events/trade-routes/grand-caravan-500px.webp",
-      src400: "/hero-wars-alliance/images/events/trade-routes/grand-caravan-400px.webp",
-      alt: "Grand Caravan Event Guide for Hero Wars Alliance",
-      title: "Grand Caravan Event Guide for Hero Wars Alliance",
-      strong: "Guide: Grand Caravan Event Guide - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
-    },
-       
-    {
-      link: "/hero-wars-alliance/event-hwa/trade-routes-caravan-hall-en.html",//link do shop
-      src500: "/hero-wars-alliance/images/events/trade-routes/caravan-hall-500px.webp",
-      src400: "/hero-wars-alliance/images/events/trade-routes/caravan-hall-400px.webp",
-      alt: "Caravan Hall Shop Guide for Hero Wars Alliance",
-      title: "Caravan Hall Shop Guide for Hero Wars Alliance",
-      strong: "Guide: Caravan Hall Shop - Hero Wars Alliance",
-      updated: "Updated: November, 2026."//shop
-    }, 
-    
-{
-      link: "/hero-wars-alliance/guide/talisman-guide-hwa-en.html",
-      src500: "/hero-wars-alliance/images/guides/talisman-hwa/talisman-guide-hwa-500px.webp",
-      src400: "/hero-wars-alliance/images/guides/talisman-hwa/talisman-guide-hwa-400px.webp",
-      alt: "All Talisman Guides for Hero Wars Alliance",
-      title: "Talisman Guide for Hero Wars Alliance",
-      strong: "Guide: All Talisman - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
-    },
-
-{
-      link: "/hero-wars-alliance/event-hwa/ancient-awakening-event-shop-en.html",
-      src500: "/hero-wars-alliance/images/events/ancient-awakening/ancient-awakening-event-shop-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ancient-awakening/ancient-awakening-event-shop-400px.webp",
-      alt: "Ancient Awakening Shop Guide for Hero Wars Alliance",
-      title: "Ancient Awakening Shop Guide for Hero Wars Alliance",
-      strong: "Guide (Ancient Awakening): Valdur - Event Shop - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
-    },
-    
-{
-      link: "/hero-wars-alliance/event-hwa/ancient-awakening-main-event.html",
-      src500: "/hero-wars-alliance/images/events/ancient-awakening/ancient-awakening-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ancient-awakening/ancient-awakening-400px.webp",
-      alt: "Ancient Awakening Guide for Hero Wars Alliance",
-      title: "Ancient Awakening Guide for Hero Wars Alliance",
-      strong: "Guide (Ancient Awakening): Ancient Awakening - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
-    },
-    
-    {
-      link: "/hero-wars-alliance/event-hwa/ancient-awakening-firstborn-force.html",
-      src500: "/hero-wars-alliance/images/events/ancient-awakening/events-firstborn-force-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ancient-awakening/events-firstborn-force-400px.webp",
-      alt: "Firstborn Force Guide for Hero Wars Alliance",
-      title: "Firstborn Force Guide for Hero Wars Alliance",
-      strong: "Guide (Ancient Awakening): Firstborn Force - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
-    },
-    {
-      link: "/hero-wars-alliance/event-hwa/ancient-awakening-unstable-equilibrium.html",
-      src500: "/hero-wars-alliance/images/events/ancient-awakening/events-unstable-equilibrium-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ancient-awakening/events-unstable-equilibrium-400px.webp",
-      alt: "Unstable Equilibrium Guide for Hero Wars Alliance",
-      title: "Unstable Equilibrium Guide for Hero Wars Alliance",
-      strong: "Guide (Ancient Awakening): Unstable Equilibrium - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
-    },
-    {
-      link: "/hero-wars-alliance/event-hwa/ancient-awakening-event-shop-en.html",
-      src500: "/hero-wars-alliance/images/events/ancient-awakening/ancient-awakening-event-shop-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ancient-awakening/ancient-awakening-event-shop-400px.webp",
-      alt: "Ancient Awakening Event Shop Guide for Hero Wars Alliance",
-      title: "Ancient Awakening Event Shop Guide for Hero Wars Alliance",
-      strong: "Guide (Ancient Awakening): Event Shop - Hero Wars Alliance",
+      link: "/hero-wars-alliance/event-hwa/ascendant-glory-champions-gallery-en.html",
+      src500: "/hero-wars-alliance/images/events/ascendant-glory/champions-gallery-500px.webp",
+      src400: "/hero-wars-alliance/images/events/ascendant-glory/champions-gallery-400px.webp",
+      alt: "Champion's Gallery Shop Guide for Hero Wars Alliance",
+      title: "Champion's Gallery Shop Guide for Hero Wars Alliance",
+      strong: "Byrna Skin+ - Champion's Gallery Shop Guide",
       updated: "Updated: November, 2026."
     },
 
@@ -130,43 +50,27 @@
       strong: "Ascendant Glory Event Group Guide",
       updated: "Updated: November, 2026."
     },
-    {
-      link: "/hero-wars-alliance/event-hwa/ascendant-glory-rising-legend-en.html",
-      src500: "/hero-wars-alliance/images/events/ascendant-glory/rising-legend-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ascendant-glory/rising-legend-400px.webp",
-      alt: "Rising Legend Event Guide for Hero Wars Alliance",
-      title: "Rising Legend Event Guide for Hero Wars Alliance",
-      strong: "Rising Legend Event Guide",
-      updated: "Updated: November, 2026."
-    },
-    {
-      link: "/hero-wars-alliance/event-hwa/ascendant-glory-spark-of-glory-en.html",
-      src500: "/hero-wars-alliance/images/events/ascendant-glory/spark-glory-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ascendant-glory/spark-glory-400px.webp",
-      alt: "Spark of Glory Skin Plus Event Guide for Hero Wars Alliance",
-      title: "Spark of Glory Skin Plus Event Guide for Hero Wars Alliance",
-      strong: "Spark of Glory Skin+ Event Guide",
-      updated: "Updated: November, 2026."
-    },
-    {
-      link: "/hero-wars-alliance/event-hwa/ascendant-glory-trial-of-legends-en.html",
-      src500: "/hero-wars-alliance/images/events/ascendant-glory/trial-of-legends-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ascendant-glory/trial-of-legends-400px.webp",
-      alt: "Trial of Legends Event Guide for Hero Wars Alliance",
-      title: "Trial of Legends Event Guide for Hero Wars Alliance",
-      strong: "Trial of Legends Event Guide",
-      updated: "Updated: November, 2026."
-    },
-    {
-      link: "/hero-wars-alliance/event-hwa/ascendant-glory-champions-gallery-en.html",
-      src500: "/hero-wars-alliance/images/events/ascendant-glory/champions-gallery-500px.webp",
-      src400: "/hero-wars-alliance/images/events/ascendant-glory/champions-gallery-400px.webp",
-      alt: "Champion's Gallery Shop Guide for Hero Wars Alliance",
-      title: "Champion's Gallery Shop Guide for Hero Wars Alliance",
-      strong: "Byrna Skin+ - Champion's Gallery Shop Guide",
-      updated: "Updated: November, 2026."
-    },
     
+    {
+      link: "/hero-wars-alliance/event-hwa/season-adventure-shop-en.html",
+      src500: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-500px.webp",
+      src400: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-400px.webp",
+      alt: "Valdur Season Adventure Shop",
+      title: "Valdur Season Adventure Shop Guide",
+      strong: "Valdur Season Adventure Shop Guide",
+      updated: "Updated: December 4, 2026."
+    },
+
+    
+{
+      link: "/hero-wars-alliance/guide/talisman-guide-hwa-en.html",
+      src500: "/hero-wars-alliance/images/guides/talisman-hwa/talisman-guide-hwa-500px.webp",
+      src400: "/hero-wars-alliance/images/guides/talisman-hwa/talisman-guide-hwa-400px.webp",
+      alt: "All Talisman Guides for Hero Wars Alliance",
+      title: "Talisman Guide for Hero Wars Alliance",
+      strong: "Guide: All Talisman - Hero Wars Alliance",
+      updated: "Updated: November, 2026."
+    },
 
 
 //#############################################    
@@ -417,8 +321,8 @@
       src400: "/hero-wars-alliance/images/events/ancient-awakening/ancient-awakening-event-shop-400px.webp",
       alt: "Ancient Awakening Shop Guide for Hero Wars Alliance",
       title: "Ancient Awakening Shop Guide for Hero Wars Alliance",
-      strong: "Guide (Ancient Awakening): Metida - Event Shop - Hero Wars Alliance",
-      updated: "Updated: September, 2026."
+      strong: "Guide (Ancient Awakening): Valdur - Event Shop - Hero Wars Alliance",
+      updated: "Updated: November, 2026."
     },
     
 {
@@ -428,7 +332,7 @@
       alt: "Ancient Awakening Guide for Hero Wars Alliance",
       title: "Ancient Awakening Guide for Hero Wars Alliance",
       strong: "Guide (Ancient Awakening): Ancient Awakening - Hero Wars Alliance",
-      updated: "Updated: September, 2026."
+      updated: "Updated: November, 2026."
     },
     
     {
@@ -438,7 +342,7 @@
       alt: "Firstborn Force Guide for Hero Wars Alliance",
       title: "Firstborn Force Guide for Hero Wars Alliance",
       strong: "Guide (Ancient Awakening): Firstborn Force - Hero Wars Alliance",
-      updated: "Updated: September, 2026."
+      updated: "Updated: November, 2026."
     },
     {
       link: "/hero-wars-alliance/event-hwa/ancient-awakening-unstable-equilibrium.html",
@@ -447,7 +351,7 @@
       alt: "Unstable Equilibrium Guide for Hero Wars Alliance",
       title: "Unstable Equilibrium Guide for Hero Wars Alliance",
       strong: "Guide (Ancient Awakening): Unstable Equilibrium - Hero Wars Alliance",
-      updated: "Updated: September, 2026."
+      updated: "Updated: November, 2026."
     },
     {
       link: "/hero-wars-alliance/event-hwa/ancient-awakening-event-shop-en.html",
@@ -456,9 +360,8 @@
       alt: "Ancient Awakening Event Shop Guide for Hero Wars Alliance",
       title: "Ancient Awakening Event Shop Guide for Hero Wars Alliance",
       strong: "Guide (Ancient Awakening): Event Shop - Hero Wars Alliance",
-      updated: "Updated: September, 2026."
+      updated: "Updated: November, 2026."
     },
-    
 
 #########guides-to-share###############
 Guide (Ancient Awakening) Ancient Awakening:
@@ -478,24 +381,13 @@ https://alexandregames.com/hero-wars-alliance/event-hwa/ancient-awakening-event-
 /* Trade Routes Events - Evento de Talismans
 
 {
-      link: "/hero-wars-alliance/event-hwa/trade-routes-caravan-hall-en.html",//link do shop
-      src500: "/hero-wars-alliance/images/events/trade-routes/caravan-hall-500px.webp",
-      src400: "/hero-wars-alliance/images/events/trade-routes/caravan-hall-400px.webp",
-      alt: "Caravan Hall Shop Guide for Hero Wars Alliance",
-      title: "Caravan Hall Shop Guide for Hero Wars Alliance",
-      strong: "Guide: Caravan Hall Shop - Hero Wars Alliance",
-      updated: "Updated: October, 2026."//shop
-    }, 
-
-    
-    {
       link: "/hero-wars-alliance/event-hwa/trade-routes-event-group-en.html",
       src500: "/hero-wars-alliance/images/events/trade-routes/trade-routes-500px.webp",
       src400: "/hero-wars-alliance/images/events/trade-routes/trade-routes-400px.webp",
       alt: "Trade Routes Event Group Guide for Hero Wars Alliance",
       title: "Trade Routes Event Group Guide for Hero Wars Alliance",
       strong: "Guide: Trade Routes Event Group - Hero Wars Alliance",
-      updated: "Updated: October, 2026."
+      updated: "Updated: November, 2026."
     },
     
     {
@@ -505,7 +397,7 @@ https://alexandregames.com/hero-wars-alliance/event-hwa/ancient-awakening-event-
       alt: "Bountiful Roads Event Guide for Hero Wars Alliance",
       title: "Bountiful Roads Event Guide for Hero Wars Alliance",
       strong: "Guide: Bountiful Roads Event Guide - Hero Wars Alliance",
-      updated: "Updated: October, 2026."
+      updated: "Updated: November, 2026."
     },
 {
       link: "/hero-wars-alliance/event-hwa/trade-routes-roads-unlocked-en.html",
@@ -514,7 +406,7 @@ https://alexandregames.com/hero-wars-alliance/event-hwa/ancient-awakening-event-
       alt: "Roads Unlocked Event Guide for Hero Wars Alliance",
       title: "Roads Unlocked Event Guide for Hero Wars Alliance",
       strong: "Guide: Roads Unlocked Best Tower Strategy to Push for 25 Chests - Hero Wars Alliance",
-      updated: "Updated: October, 2026."
+      updated: "Updated: November, 2026."
     },
    
     
@@ -525,8 +417,18 @@ https://alexandregames.com/hero-wars-alliance/event-hwa/ancient-awakening-event-
       alt: "Grand Caravan Event Guide for Hero Wars Alliance",
       title: "Grand Caravan Event Guide for Hero Wars Alliance",
       strong: "Guide: Grand Caravan Event Guide - Hero Wars Alliance",
-      updated: "Updated: October, 2026."
+      updated: "Updated: November, 2026."
     },
+       
+    {
+      link: "/hero-wars-alliance/event-hwa/trade-routes-caravan-hall-en.html",//link do shop
+      src500: "/hero-wars-alliance/images/events/trade-routes/caravan-hall-500px.webp",
+      src400: "/hero-wars-alliance/images/events/trade-routes/caravan-hall-400px.webp",
+      alt: "Caravan Hall Shop Guide for Hero Wars Alliance",
+      title: "Caravan Hall Shop Guide for Hero Wars Alliance",
+      strong: "Guide: Caravan Hall Shop - Hero Wars Alliance",
+      updated: "Updated: November, 2026."//shop
+    }, 
        
     
 {
