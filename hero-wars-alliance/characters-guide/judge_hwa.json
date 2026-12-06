@@ -23,8 +23,8 @@
       "strong_against_note": "Great against Heroes who rely on dodging: stunned enemies can't evade attacks. Judge already has plenty of stuns, and his Relic adds even more!",
       "stats": {
         "max_with_talisman_of_justice": {
-          "global_attack_percent": 100,
-          "global_defense_percent": 0,
+          "global_attack_percent": 130,
+          "global_defense_percent": 30,
           "intelligence": 17267,
           "agility": 3753,
           "strength": 3858,
@@ -45,8 +45,8 @@
           "total_power": 283451
         },
         "max_with_talisman_of_condemnation": {
-          "global_attack_percent": 100,
-          "global_defense_percent": 0,
+          "global_attack_percent": 130,
+          "global_defense_percent": 30,
           "intelligence": 15267,
           "agility": 3753,
           "strength": 3858,
