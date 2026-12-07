@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- npm run update-heroes-calculator-cost-hwa-hwa -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta property="article:published_time" content="2026-12-06T23:35:05-03:00" />
+    <meta property="article:modified_time" content="2026-12-07T06:38:54-03:00" />
+  <title>Calculateur du coût des améliorations de héros dans Hero Wars Alliance | Alexandre Games</title>
+  <meta name="description" content="Calculez l’EXP des héros et de l’équipe, l’or pour les compétences et l’évolution, ainsi que le coût des apparences, runes, artefacts, reliques et du Don des éléments dans Hero Wars Alliance.">
+  
+  <link rel="canonical" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-fr.html">
+<link rel="alternate" hreflang="en" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-en.html">
+<link rel="alternate" hreflang="x-default" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-en.html">
+<link rel="alternate" hreflang="pt" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-pt.html">
+<link rel="alternate" hreflang="es" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-es.html">
+<link rel="alternate" hreflang="de" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-de.html">
+<link rel="alternate" hreflang="ja" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-ja.html">
+<link rel="alternate" hreflang="fr" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-fr.html">
+  <meta property="og:title" content="Calculateur du coût des améliorations de héros | Alexandre Games">
+  <meta property="og:url" content="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-fr.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://alexandregames.com/hero-wars-alliance/images/beginners-guide-hwa/heroes-calculator-cost-hwa/heroes-calculator-cost-hwa-1200px.webp">
+  <link rel="stylesheet" href="../../css/estilo13al07.css">
+  <link rel="stylesheet" href="hero-upgrade-calculator.css">
+  <script src="hero-upgrade-calculator.js" defer></script>
+<link rel="apple-touch-icon" sizes="180x180" href="../../imagens/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../imagens/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../imagens/favicon-16x16.png">
+<link rel="manifest" href="../../imagens/site.webmanifest">
+
+         <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P90XK71HW9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-P90XK71HW9');
+</script>
+
+<!-- Google adsense) --> 
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7838775403194689"
+     crossorigin="anonymous"></script>
+
+</head>
+<body>
+<div class="container-principal">
+<div class="container-fixo">
+    
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        function inserirAnuncio(id) {
+            var adContainer = document.getElementById(id);
+            if (adContainer) {
+                adContainer.style.display = "block";
+                var adDiv = document.createElement("ins");
+                adDiv.className = "adsbygoogle";
+                adDiv.style.display = "block";
+                adDiv.setAttribute("data-ad-client", "ca-pub-7838775403194689");
+                adDiv.setAttribute("data-ad-slot", "3843707081");
+                adDiv.setAttribute("data-ad-format", "auto");
+                adDiv.setAttribute("data-full-width-responsive", "true");
+                adContainer.appendChild(adDiv);
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            }
+        }
+
+        if (window.innerWidth > 768) {
+            inserirAnuncio("ad-desktop"); // Mostra no desktop
+        } else {
+            inserirAnuncio("ad-mobile"); // Mostra no mobile
+        }
+    });
+</script>
+        
+<div class="menu-fixo">
+    <!-- O conteúdo do menu será inserido aqui via JavaScript -->
+
+</div>
+<!-- Anúncio para Desktop -->
+<div id="ad-desktop" style="display: block;"> </div>
+</div> 
+
+<div class="container">
+<div id="menu-container"></div><!-- Contêiner do menu -->
+<script src="../../alex-java/nav13-global-fr.js" defer></script>
+
+<!-- Anúncio para Mobile obrigatorio depois do header para ad aparecer so no mobile -->
+<div id="ad-mobile" style="display: none;"></div>
+<!-- second half retirar melhora - pagespeed test</div> -->        
+
+
+<main class="upgrade">
+  <div class="intro">
+    <div class="intro-copy"><p class="game">Alexandre Games · Hero Wars Alliance</p>
+      <h1>Calculateur d’amélioration des héros</h1>
+      <p class="intro-description">Choisissez une amélioration pour connaître les ressources nécessaires, ou calculez l’EXP à gagner pour votre prochain niveau d’équipe.</p>
+      <div id="google_translate_element"></div>
+      <div class="intro-actions" role="group" aria-label="Partager ou traduire">
+        <button type="button" onclick="translatePage()" class="intro-action">🌍 Traduire</button>
+        <a id="whatsapp-share" class="intro-action" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="facebook-share" class="intro-action" href="#" target="_blank" rel="noopener">Facebook</a>
+        <a id="reddit-share" class="intro-action" href="#" target="_blank" rel="noopener">Reddit</a>
+        <button type="button" id="link-share" class="intro-action">Copier le lien</button>
+      </div>
+    </div>
+    <div class="resources" aria-hidden="true"><img src="../images/events/shared/gold.webp" width="82" height="82" alt=""><img src="../images/events/shared/huge-exp-potion.webp" width="108" height="108" alt=""><img src="../images/events/shared/hero-soul-stones.webp" width="68" height="68" alt=""></div>
+  </div>
+
+  <noscript>Activez JavaScript pour calculer le coût des améliorations.</noscript>
+  <p id="load-status" role="status">Chargement des données…</p>
+  <label id="local-data" hidden>Ouvrir hero-upgrade-costs.json <input type="file" accept=".json"></label>
+  <fieldset id="planner" disabled>
+    <legend class="sr">Planificateur d’amélioration des héros</legend>
+    <div class="modes" role="group" aria-label="Type d’amélioration">
+      <button type="button" data-mode="level" aria-pressed="true"><img src="../images/events/shared/big-exp-potion.webp" width="32" height="32" alt="">Niveau du héros</button>
+      <button type="button" data-mode="skills" aria-pressed="false"><img src="../images/events/shared/gold.webp" width="32" height="32" alt="">Compétences de base</button>
+      <button type="button" data-mode="evolution" aria-pressed="false"><img src="../images/events/shared/hero-soul-stones.webp" width="32" height="32" alt="">Évolution en étoiles</button>
+      <button type="button" data-mode="skins" aria-pressed="false"><img src="../images/events/shared/agility-skin-stone.webp" width="32" height="32" alt="">Apparences</button>
+      <button type="button" data-mode="glyphs" aria-pressed="false"><img src="../images/events/shared/rune-stone.webp" width="32" height="32" alt="">Glyphes et runes</button>
+      <button type="button" data-mode="artifacts" aria-pressed="false"><img src="../images/events/shared/artifact-essence-chest.webp" width="32" height="32" alt="">Artefacts</button>
+      <button type="button" data-mode="relics" aria-pressed="false"><img src="../images/events/shared/relic-shard.webp" width="32" height="32" alt="">Reliques</button>
+      <button type="button" data-mode="gift" aria-pressed="false"><img src="../images/events/shared/spark-of-power.webp" width="32" height="32" alt="">Don des éléments</button>
+      <button type="button" data-mode="team" aria-pressed="false"><img src="../images/events/shared/energy.webp" width="32" height="32" alt="">EXP d’équipe</button>
+    </div>
+    <div class="workspace">
+      <div class="settings">
+        <section id="level"><h2>Progression du héros</h2><p>Choisissez un niveau cible inférieur ou égal à celui de votre équipe. Un héros peut atteindre le niveau 120.</p>
+          <div class="fields"><label>Niveau actuel<input id="start-level" type="number" min="1" max="120" step="1" value="1" required></label><label>Niveau cible<input id="end-level" type="number" min="1" max="120" step="1" value="60" required></label></div>
+          <label>EXP déjà acquise pour le niveau suivant<input id="partial" type="number" min="0" max="24" step="1" value="0" required></label>
+          <div class="inventory"><h3>Potions disponibles</h3><p>Indiquez combien de potions vous comptez utiliser.</p><div class="potions">
+            <label>
+              <span class="potion-label"><img src="../images/events/shared/smaller-exp-potion.webp" width="28" height="28" alt="">Petite · 50 EXP</span>
+              <input id="small" type="number" min="0" max="9999999" step="1" value="0" required>
+            </label>
+            <label>
+              <span class="potion-label"><img src="../images/events/shared/regular-exp-potion.png" width="28" height="28" alt="">Ordinaire · 300 EXP</span>
+              <input id="regular" type="number" min="0" max="9999999" step="1" value="0" required>
+            </label>
+            <label>
+              <span class="potion-label"><img src="../images/events/shared/big-exp-potion.webp" width="28" height="28" alt="">Grande · 1 500 EXP</span>
+              <input id="big" type="number" min="0" max="9999999" step="1" value="0" required>
+            </label>
+            <label>
+              <span class="potion-label"><img src="../images/events/shared/huge-exp-potion.webp" width="28" height="28" alt="">Énorme · 7 500 EXP</span>
+              <input id="huge" type="number" min="0" max="9999999" step="1" value="0" required>
+            </label>
+          </div></div>
+        </section>
+        <section id="skills" hidden><h2>Amélioration des compétences</h2><p>Indiquez le niveau de la compétence une fois que vous l’avez débloquée au rang de promotion requis.</p>
+          <label>Compétence<select id="slot"><option value="white">Première compétence · Blanc</option><option value="green">Deuxième compétence · Vert</option><option value="blue">Troisième compétence · Bleu</option><option value="violet">Quatrième compétence · Violet</option></select></label>
+          <div class="fields"><label>Niveau actuel de la compétence<input id="start-skill" type="number" min="1" max="120" step="1" value="1" required></label><label>Niveau cible de la compétence<input id="end-skill" type="number" min="1" max="120" step="1" value="60" required></label></div>
+          <p id="skill-limit"></p>
+        </section>
+        <section id="evolution" hidden><h2>Évolution en étoiles</h2><p>Planifiez la prochaine évolution d’un héros déjà invoqué. Six étoiles correspondent à l’Étoile absolue.</p>
+          <div class="fields"><label>Nombre actuel d’étoiles<input id="start-stars" type="number" min="1" max="6" step="1" value="3" required></label><label>Nombre d’étoiles visé<input id="end-stars" type="number" min="1" max="6" step="1" value="6" required></label></div>
+          <label>Pierres d’âme du héros disponibles<input id="stones" type="number" min="0" max="9999999" step="1" value="0" required></label>
+        </section>
+        <section id="skins" hidden>
+          <h2>Amélioration des apparences</h2>
+          <label>Barème de coût de l’apparence<select id="skin-type"><option value="default">Apparence par défaut</option><option value="standard">Standard</option><option value="champion">Apparence de champion</option><option value="winter">Ancienne apparence d’hiver (78 pierres pour le niveau 2)</option></select></label>
+          <div class="fields">
+            <label>Niveau actuel<input id="start-skin" type="number" min="0" max="60" step="1" value="1" required></label>
+            <label>Niveau cible<input id="end-skin" type="number" min="0" max="60" step="1" value="60" required></label>
+          </div>
+          <p>Choisissez le niveau 1 si vous avez déjà débloqué l’apparence. Partez du niveau 0 pour inclure le premier niveau et, le cas échéant, le prix d’achat en pierres d’apparence. Les apparences d’hiver qui nécessitent 65 pierres pour atteindre le niveau 2 suivent le barème standard.</p>
+          <label>Pierres d’apparence du type requis disponibles<input id="skin-owned" type="number" min="0" max="9999999" step="1" value="0" required></label>
+        </section>
+        <section id="glyphs" hidden>
+          <h2>Glyphes et runes de classe</h2>
+          <label>Amélioration<select id="rune-type"><option value="glyph-levels">Niveaux des glyphes</option><option value="class-rune">Paliers de la rune de classe</option></select></label>
+          <div id="glyph-levels">
+            <div class="fields">
+            <label>Niveau actuel<input id="start-glyph" type="number" min="0" max="80" step="1" value="0" required></label>
+            <label>Niveau cible<input id="end-glyph" type="number" min="0" max="80" step="1" value="40" required></label>
+          </div>
+            <label>Nombre de glyphes avec ces niveaux de départ et d’arrivée<input id="glyph-count" type="number" min="1" max="5" step="1" value="1" required></label>
+          </div>
+          <div id="class-rune" hidden>
+            <div class="fields">
+            <label>Palier actuel<input id="start-rune" type="number" min="0" max="9" step="1" value="0" required></label>
+            <label>Palier cible<input id="end-rune" type="number" min="0" max="9" step="1" value="1" required></label>
+          </div>
+            <p>Indiquez combien de fois vous avez déjà amélioré la rune de classe de ce héros.</p>
+          </div>
+        </section>
+        <section id="artifacts" hidden>
+          <h2>Artefacts du héros</h2>
+          <label>Amélioration<select id="artifact-upgrade"><option value="artifact-levels">Niveaux des artefacts</option><option value="artifact-evolution">Étoiles des artefacts</option></select></label>
+          <div id="artifact-levels">
+            <label>Artefact<select id="artifact-slot"><option value="essence">Arme · Essence</option><option value="scrolls">Livre · Parchemins</option><option value="metal">Anneau · Métal</option></select></label>
+            <div class="fields">
+            <label>Niveau actuel<input id="start-artifact" type="number" min="1" max="100" step="1" value="1" required></label>
+            <label>Niveau cible<input id="end-artifact" type="number" min="1" max="100" step="1" value="100" required></label>
+          </div>
+          </div>
+          <div id="artifact-evolution" hidden>
+            <div class="fields">
+            <label>Nombre actuel d’étoiles<input id="start-artifact-star" type="number" min="0" max="6" step="1" value="1" required></label>
+            <label>Nombre d’étoiles visé<input id="end-artifact-star" type="number" min="0" max="6" step="1" value="6" required></label>
+          </div>
+            <p>Choisissez 0 étoile pour inclure l’éveil de l’artefact.</p>
+          </div>
+        </section>
+        <section id="relics" hidden>
+          <h2>Reliques du héros</h2>
+          <p>Choisissez le niveau 0 si la relique est encore verrouillée. Le niveau 1 exige des fragments propres au héros. À partir du niveau 2, vous pouvez utiliser l’un ou l’autre type de fragment.</p>
+          <div class="fields">
+            <label>Niveau actuel<input id="start-relic" type="number" min="0" max="30" step="1" value="0" required></label>
+            <label>Niveau cible<input id="end-relic" type="number" min="0" max="30" step="1" value="30" required></label>
+          </div>
+          <p class="relic-source"><a href="../guide/relic-guide-fr.html#shards">Coûts en fragments de relique et conditions par palier</a></p>
+        </section>
+        <section id="gift" hidden>
+          <h2>Don des éléments</h2>
+          <p>Calculez l’or et les étincelles de puissance nécessaires pour un héros.</p>
+          <div class="fields">
+            <label>Niveau actuel<input id="start-gift" type="number" min="0" max="30" step="1" value="0" required></label>
+            <label>Niveau cible<input id="end-gift" type="number" min="0" max="30" step="1" value="30" required></label>
+          </div>
+          <label>Étincelles de puissance disponibles<input id="gift-owned" type="number" min="0" max="9999999" step="1" value="0" required></label>
+        </section>
+        <section id="team" hidden>
+          <h2>EXP de niveau d’équipe</h2>
+          <p>Indiquez le niveau de votre profil et l’EXP affichée à côté de votre avatar.</p>
+          <div class="fields">
+            <label>Niveau actuel<input id="start-team" type="number" min="1" max="120" step="1" value="1" required></label>
+            <label>Niveau cible<input id="end-team" type="number" min="1" max="120" step="1" value="120" required></label>
+          </div>
+          <label>EXP d’équipe déjà acquise pour le niveau suivant<input id="team-partial" type="number" min="0" max="19" step="1" value="0" required></label>
+          <label>EXP d’équipe gagnée par jour (0 pour ignorer l’estimation de durée)<input id="team-daily" type="number" min="0" max="9999999" step="1" value="0" required></label>
+        </section>
+      </div>
+      <section class="estimate" aria-live="polite" aria-atomic="true">
+        <h2 id="result-title">Coût estimé de l’amélioration</h2>
+        <div id="result"></div>
+      </section>
+    </div>
+  </fieldset>
+  <p class="related"><a href="stats-guide-hwa-fr.html">Consulter le guide des statistiques de Hero Wars Alliance →</a></p>
+</main>
+<div id="author-alexandre-games"></div>
+<section>
+    <h2>Donnez votre avis</h2>
+    <p id="commentParagraph">Ce calculateur vous a-t-il plu ? Vous avez des questions ou des suggestions ? Cliquez sur le bouton ci-dessous pour les partager dans les commentaires du blog Alexandre Games.</p>
+    <button id="loadScript">Charger les commentaires</button>
+    <!-- button code is in the footer JS -->
+    <div id="loadingMessage" style="display: none;">Chargement des commentaires…</div>
+    <div id="graphcomment"></div>
+
+</section>
+
+<footer>
+    <div class="footer">
+        <div class="row" id="social-links"></div> <!-- Links de redes sociais serão inseridos aqui -->
+        <div class="row">
+            <ul id="navigation-links"></ul> <!-- Links de navegação serão inseridos aqui -->
+        </div>
+        <div class="row">
+            <ul>
+                <li id="message"></li> <!-- Mensagem será inserida aqui -->
+            </ul>
+        </div> 
+    </div>
+  </footer>
+</div></div>
+<script src="../../alex-java/cookies-07z-fr.js" defer></script>
+    <script src="../../alex-java/footer-07z-fr.js" defer></script>
+    <script src="../../alex-java/graphcomments-07z.js" defer></script>
+    <script src="../../alex-java/share-global-fr.js" defer></script>
+    <script src="../../alex-java/translate07-fr.js" defer></script>
+    <script src="../../alex-java/author-fr.js" defer></script>
+</body></html>

@@ -2,37 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
   <loc>https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-en.html</loc>
-  <lastmod>2026-12-06T08:07:55-03:00</lastmod>
+  <lastmod>2026-12-07T06:19:17-03:00</lastmod>
   <changefreq>daily</changefreq><!--Hero Wars Alliance - Daily   -->
   <priority>1.00</priority>
 </url>
 <url>
   <loc>https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-de.html</loc>
-  <lastmod>2026-12-06T08:07:55-03:00</lastmod>
+  <lastmod>2026-12-07T06:19:17-03:00</lastmod>
   <changefreq>daily</changefreq><!--Hero Wars Alliance - Daily   -->
   <priority>1.00</priority>
 </url>
 <url>
   <loc>https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-es.html</loc>
-  <lastmod>2026-12-06T08:07:55-03:00</lastmod>
+  <lastmod>2026-12-07T06:19:17-03:00</lastmod>
   <changefreq>daily</changefreq><!--Hero Wars Alliance - Daily   -->
   <priority>1.00</priority>
 </url>
 <url>
   <loc>https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-fr.html</loc>
-  <lastmod>2026-12-06T08:07:55-03:00</lastmod>
+  <lastmod>2026-12-07T06:19:17-03:00</lastmod>
   <changefreq>daily</changefreq><!--Hero Wars Alliance - Daily   -->
   <priority>1.00</priority>
 </url>
 <url>
   <loc>https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-ja.html</loc>
-  <lastmod>2026-12-06T08:07:55-03:00</lastmod>
+  <lastmod>2026-12-07T06:19:17-03:00</lastmod>
   <changefreq>daily</changefreq><!--Hero Wars Alliance - Daily   -->
   <priority>1.00</priority>
 </url>
 <url>
   <loc>https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-pt.html</loc>
-  <lastmod>2026-12-06T08:07:55-03:00</lastmod>
+  <lastmod>2026-12-07T06:19:17-03:00</lastmod>
   <changefreq>daily</changefreq><!--Hero Wars Alliance - Daily   -->
   <priority>1.00</priority>
 </url>
@@ -2144,7 +2144,36 @@
   <lastmod>2026-10-03T15:23:46-03:00</lastmod>
   <priority>0.80</priority>
 </url>
-
+<url>
+  <loc>https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-en.html</loc>
+  <lastmod>2026-12-07T06:38:54-03:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-de.html</loc>
+  <lastmod>2026-12-07T06:38:54-03:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-fr.html</loc>
+  <lastmod>2026-12-07T06:38:54-03:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-es.html</loc>
+  <lastmod>2026-12-07T06:38:54-03:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-ja.html</loc>
+  <lastmod>2026-12-07T06:38:54-03:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-pt.html</loc>
+  <lastmod>2026-12-07T06:38:54-03:00</lastmod>
+  <priority>0.80</priority>
+</url>
 
 <url>
   <loc>https://alexandregames.com/hero-wars-alliance/guide/7-best-warriors-hwa-en.html</loc>

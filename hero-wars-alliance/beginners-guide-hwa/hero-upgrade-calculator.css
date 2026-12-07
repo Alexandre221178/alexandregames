@@ -1,0 +1,91 @@
+body { background: #f2f4f7; }
+.container-principal { max-width: 1480px; }
+.container-principal > .container { min-width: 0; flex: 1; }
+.container-principal > .container > #menu-container { width: 100%; }
+@media (768px < width <= 900px) {
+  #menu-container nav > ul,
+  #menu-container nav > ul > .dropdown { min-width: 0; }
+  #menu-container .dropbtn { width: 100%; margin-inline: 0; padding-inline: 5px; }
+}
+@media (max-width: 768px) {
+  body { width: auto; margin: 0; }
+  .container-principal > .container > #menu-container { width: auto; margin-inline: -16px; }
+  .container-principal > .container > #ad-mobile { max-width: 100%; }
+}
+.upgrade { --ink: #192937; --muted: #586877; --green: #006b59; display: block; margin: 18px auto; text-align: left; color: var(--ink); }
+.upgrade [hidden] { display: none !important; }
+.upgrade h1, .upgrade h2, .upgrade h3, .upgrade p, .upgrade dl, .upgrade dd { margin: 0; padding: 0; text-indent: 0; }
+.upgrade h1, .upgrade h2, .upgrade h3 { color: inherit; text-align: left; line-height: 1.15; }
+.upgrade p { font-size: 15px; line-height: 1.55; color: var(--muted); }
+.upgrade .intro { position: relative; isolation: isolate; overflow: hidden; container-type: inline-size; display: flex; flex-wrap: nowrap; justify-content: space-between; align-items: center; gap: 6px; padding: clamp(24px,4vw,48px); border-radius: 18px; background: radial-gradient(ellipse at 100% 80%,#31675d,transparent 66%),#172835; color: white; }
+.upgrade .intro-copy { flex: 1; min-width: 0; }
+.upgrade .intro .game { text-transform: uppercase; font-weight: 700; font-size: 12px; letter-spacing: .14em; color: #b7edcc; }
+.upgrade h1 { margin: 10px 0; font-size: clamp(32px,4.5vw,60px); letter-spacing: -.045em; }
+.upgrade .intro-description { color: #e1eceb; max-width: 46ch; }
+.upgrade .intro-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.upgrade .intro-actions .intro-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 5px 10px;
+  border: 1px solid #ffffff45;
+  border-radius: 8px;
+  background: #ffffff12;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.upgrade .intro-actions .intro-action:hover { background: #ffffff26; color: #fff; }
+.upgrade .intro-actions .intro-action:focus-visible { outline-color: #fff; }
+.resources { position: relative; width: 160px; height: 120px; flex: 0 0 auto; }
+.resources img { position: absolute; object-fit: contain; filter: drop-shadow(0 8px 8px #0c20288c); }
+.resources img:nth-child(1) { left: 0; bottom: 0; z-index: 1; transform: rotate(-10deg); }
+.resources img:nth-child(2) { left: 42px; top: 0; transform: rotate(10deg); }
+.resources img:nth-child(3) { right: 0; bottom: -2px; }
+@container (max-width: 580px) {
+  .resources { width: 58px; height: 72px; }
+  .resources img:nth-child(2) { width: 58px; height: auto; left: 0; }
+  .resources img:not(:nth-child(2)) { display: none; }
+}
+.upgrade fieldset { border: 0; min-width: 0; margin: 18px 0 0; padding: 0; }
+.upgrade .modes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; border-radius: 14px; border: 1px solid #d9e1e4; background: #fff; padding: 5px; margin-bottom: 14px; }
+.modes button { flex: 1; cursor: pointer; border: none; border-radius: 10px; background: transparent; color: #354756; font: 700 15px/1.2 Arial,sans-serif; padding: 10px 5px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.modes button[aria-pressed="true"] { background: #dfefe8; color: #075944; }
+.modes button:hover { background: #eff5f2; }
+.upgrade :focus-visible { outline: 3px solid #000102; outline-offset: 2px; }
+.workspace { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 14px; align-items: start; }
+.settings, .estimate { min-width: 0; border-radius: 16px; padding: clamp(18px,2.3vw,32px); }
+.settings { background: white; border: 1px solid #d9e1e4; }
+.settings section, .upgrade .estimate { margin: 0; }
+.upgrade h2 { font-size: 25px; margin-bottom: 8px; }
+.upgrade h3 { font-size: 18px; margin: 0 0 5px; }
+.fields, .potions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.potions .potion-label { display: flex; align-items: center; gap: 6px; }
+.potions .potion-label img { flex: none; border-radius: 4px; }
+.upgrade label { display: block; color: #384d5a; font-size: 14px; font-weight: 600; margin-top: 14px; }
+.upgrade input, .upgrade select { display: block; background: #f8fafb; border: 1px solid #bccbd1; border-radius: 8px; color: var(--ink); font-size: 17px; padding: 9px 10px; margin-top: 6px; min-width: 0; width: 100%; }
+.upgrade .inventory { border-top: 1px solid #d9e1e4; padding-top: 20px; margin-top: 22px; }
+.upgrade .estimate { background: #193a38; color: #fff; }
+.upgrade .result-label { color: #c4e7d6; margin-top: 24px; }
+.amount { display: flex; gap: 10px; align-items: center; margin: 5px 0 18px; }
+.amount strong { font: 700 clamp(26px,3.2vw,44px)/1.15 Georgia,serif; color: #ffdf9f; font-variant-numeric: lining-nums tabular-nums; }
+.estimate dl > div { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid #ffffff30; padding: 11px 0; }
+.estimate dt, .estimate dd { font-size: 14px; }
+.estimate dd { font-weight: bold; font-variant-numeric: tabular-nums; }
+.upgrade .note { margin-top: 15px; color: #000f09; font-size: 13px; }
+.upgrade .related { margin: 20px 0; }
+.upgrade .relic-source, .estimate .cost-breakdown { margin-top: 14px; }
+.estimate .cost-breakdown summary { cursor: pointer; }
+.estimate .cost-breakdown summary:focus-visible { outline-color: currentColor; }
+.estimate .cost-breakdown dl { margin-top: 10px; }
+.upgrade .related a { color: var(--green); font-weight: 600; }
+.upgrade .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 1050px) { .workspace { grid-template-columns: 1fr; } }
+@media (max-width: 620px) { .upgrade .modes { grid-template-columns: repeat(2,minmax(0,1fr)); } .upgrade .modes button { flex-direction: row; justify-content: flex-start; text-align: left; } }
+@media (max-width: 620px) { .upgrade .intro { padding: 22px 16px; } .modes button { flex-direction: column; font-size: 14px; } .upgrade .potions { gap: 0 10px; } }
