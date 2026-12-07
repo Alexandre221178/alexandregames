@@ -1,6 +1,15 @@
 (function(){
   // Carousel multi-language injector ( npm run update-hwa-index-hwa )
   const slides = [
+    {
+      link: "/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-en.html",
+      src500: "/hero-wars-alliance/images/beginners-guide-hwa/heroes-calculator-cost-hwa/heroes-calculator-cost-hwa-500px.webp",
+      src400: "/hero-wars-alliance/images/beginners-guide-hwa/heroes-calculator-cost-hwa/heroes-calculator-cost-hwa-400px.webp",
+      alt: "Hero Upgrade Cost Calculator - Hero Wars Alliance",
+      title: "Hero Upgrade Cost Calculator - Hero Wars Alliance",
+      strong: "Hero Upgrade Cost Calculator - Hero Wars Alliance",
+      updated: "Updated: December, 2026."
+    },    
      {
       link: "../../hero-wars-alliance/titans-guide/valdur-en.html",
       src500: "../../hero-wars-alliance/images/titans/valdur/valdur-500px.webp",
@@ -89,7 +98,7 @@
       src500: "/hero-wars-alliance/images/guides/meta-teams-and-combos/meta-teams-and-combos-500px.webp",
       src400: "/hero-wars-alliance/images/guides/meta-teams-and-combos/meta-teams-and-combos-400px.webp",
       alt: "Are you Building the Wrong Team? F2P Tips - Hero Wars Alliance",
-      title: "Top 17 Meta Heroes - Hero Wars Alliance",
+      title: "Are you Building the Wrong Team? F2P Tips - Hero Wars Alliance",
       strong: "Guide: Are you Building the Wrong Team? F2P Tips - Hero Wars Alliance",
       updated: "Updated: October, 2026."
     },    
