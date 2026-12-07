@@ -155,6 +155,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/heroes-guide-hwa-de.html">📖 Helden-Guide</a>
         <a href="https://alexandregames.com/hero-wars-alliance/guide/talisman-guide-hwa-de.html">📿 Guide aller Talismane</a>
         <a href="https://alexandregames.com/hero-wars-alliance/menu-tactics-secrets-hwa-en.html">📚 Einsteiger-Guides & Geheimnisse</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-de.html">🧮 Rechner für Helden-Ausbaukosten</a>
         <a href="hero-wars-alliance/tier-list-hwa/hero-wars-alliance-tier-list-de.html">🏆 Beste Tier-Liste</a>
         <a href="https://alexandregames.com/hero-wars-alliance/menu-best-teams-en-hwa.html">👥 Beste Teams Guide</a>
         <a href="https://alexandregames.com/hero-wars-alliance/guide/counter-en-herowarsalliance.html">🎯 Counter-Guide</a>
