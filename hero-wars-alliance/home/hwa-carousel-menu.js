@@ -299,6 +299,8 @@
     pt: {
       updatedPrefix: 'Atualizado:',
       map: {
+        'Hero Upgrade Cost Calculator': 'Calculadora de custos de melhorias de heróis',
+        'Titan Upgrade Cost Calculator': 'Calculadora de custos de melhorias de titãs',
       strong: "Lian Astral Reflections Skin+ Event Guide - What to Buy? (English) for Hero Wars Alliance",
         'Sanctum of Balance Shop Guide for Hero Wars Alliance': 'Guia da Loja do Sanctum of Balance para Hero Wars Alliance',
       'Balance of Power Event Group Guide': 'Guia do Evento "Equilíbrio de Poder"',
@@ -331,6 +333,8 @@
     es: {
       updatedPrefix: 'Actualizado:',
       map: {
+        'Hero Upgrade Cost Calculator': 'Calculadora de costes de mejoras de héroes',
+        'Titan Upgrade Cost Calculator': 'Calculadora de costes de mejoras de titanes',
         'Lian Astral Reflections Skin+ Event Guide - What to Buy? (English) for Hero Wars Alliance': 'Guía del Evento Lian Astral Reflections Skin+ - ¿Qué Comprar? (Inglés) para Hero Wars Alliance',
           'Sanctum of Balance Shop Guide for Hero Wars Alliance': 'Guía de la Loja del Sanctum of Balance para Hero Wars Alliance',
       'Balance of Power Event Group Guide': 'Guía del evento «Equilibrio de poder» para grupos',
@@ -362,6 +366,8 @@
     fr: {
       updatedPrefix: 'Mis à jour:',
       map: {
+        'Hero Upgrade Cost Calculator': 'Calculateur du coût des améliorations de héros',
+        'Titan Upgrade Cost Calculator': 'Calculateur du coût des améliorations de titans',
          'Most Players Don’t Know These SECRET FARMS': 'La plupart des joueurs ne connaissent pas ces FERMES SECRÈTES', 
 
         'Lian Astral Reflections Skin+ Event Guide - What to Buy? (English) for Hero Wars Alliance': 'Guide de l’événement Skin+ Reflets Astraux de Lian - Que acheter ? (Anglais) pour Hero Wars Alliance',
@@ -395,6 +401,8 @@
  de: {
       updatedPrefix: 'Aktualisiert:',
       map: {
+        'Hero Upgrade Cost Calculator': 'Rechner für Helden-Ausbaukosten',
+        'Titan Upgrade Cost Calculator': 'Rechner für Titanen-Ausbaukosten',
                  'Most Players Don’t Know These SECRET FARMS': 'Die meisten Spieler kennen diese GEHEIMEN FARMEN nicht', 
         'Lian Astral Reflections Skin+ Event Guide - What to Buy? (English) for Hero Wars Alliance': 'Leitfaden zum Event „Lian Astral Reflections Skin+“ - Was kaufen? (Englisch) für Hero Wars Alliance',
         'Sanctum of Balance Shop Guide for Hero Wars Alliance': 'Leitfaden zur Loja do Sanctum of Balance für Hero Wars Alliance',
@@ -427,6 +435,8 @@
     ja: {
       updatedPrefix: '更新:',
       map: {
+        'Hero Upgrade Cost Calculator': 'ヒーロー育成コスト計算ツール',
+        'Titan Upgrade Cost Calculator': 'タイタン育成コスト計算ツール',
 'Most Players Don’t Know These SECRET FARMS': 'ほとんどのプレイヤーが知らない秘密の農場', 
   
        'Lian Astral Reflections Skin+ Event Guide - What to Buy? (English) for Hero Wars Alliance': 'リアン 星界の反射スキン+イベントガイド - 何を買うべき？（英語）Hero Wars Alliance向け',
