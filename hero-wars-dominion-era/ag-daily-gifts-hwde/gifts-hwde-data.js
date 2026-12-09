@@ -8,8 +8,11 @@
 // ── 2 Link Exclusivo Web/FB ──────────────────────────────
 { date:'2026-12-##', type:'link', giftLinkWeb:'https://herowars.me/##', giftLinkFb:'https://herowars.me/##', note:'until|2026-12-##T02:00:00Z',
   rewards:['energy x500'] },
-https://www.hero-wars.com/?nx_source=group_posting_boxweb&gift_id=
+https://www.hero-wars.com/?nx_source=group_posting_boxweb&gift_id=wqGPO4MgCu
 */window.HWDE_GIFTS = [
+{ date:'2026-12-09', type:'link', giftId:'wqGPO4MgCu', note:'until|2026-12-09T02:00:00Z',
+  rewards:['winterfest-bauble x8000', 'gingerbread-cookie x20'] },
+
 { date:'2026-12-08', type:'link', giftId:'7e8532ed036e300b78c9152204fbaa59', note:'level',
   rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
   
@@ -63,7 +66,7 @@ https://www.hero-wars.com/?nx_source=group_posting_boxweb&gift_id=
   { date:'2026-09-##', type:'link', giftId:'#####', note:'level',
   rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }, 'titan-artifact-sphere x5'] }, 
 
-// ── daily web energy for web/fb ──────────────────────────────
+// ── daily web energy for web/fb com id para os 2 ──────────────────────────────
 { date:'2026-08-##', type:'link', giftId:'#####', note:'until|2026-##-##T02:00:00Z',
   rewards:['energy x500'] },
 
