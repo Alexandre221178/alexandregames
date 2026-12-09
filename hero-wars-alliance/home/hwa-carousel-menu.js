@@ -10,6 +10,15 @@
       strong: "Hero Upgrade Cost Calculator - Hero Wars Alliance",
       updated: "Updated: December, 2026."
     },    
+    {
+      link: "/hero-wars-alliance/beginners-guide-hwa/titans-calculator-cost-hwa-en.html",
+      src500: "/hero-wars-alliance/images/beginners-guide-hwa/titan-calculator-cost-hwa/titan-calculator-cost-hwa-500px.webp",
+      src400: "/hero-wars-alliance/images/beginners-guide-hwa/titan-calculator-cost-hwa/titan-calculator-cost-hwa-400px.webp",
+      alt: "Titan Upgrade Cost Calculator - Hero Wars Alliance",
+      title: "Titan Upgrade Cost Calculator - Hero Wars Alliance",
+      strong: "Titan Upgrade Cost Calculator - Hero Wars Alliance",
+      updated: "Updated: December, 2026."
+    },    
      {
       link: "../../hero-wars-alliance/titans-guide/valdur-en.html",
       src500: "../../hero-wars-alliance/images/titans/valdur/valdur-500px.webp",
