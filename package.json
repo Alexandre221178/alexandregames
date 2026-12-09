@@ -62,6 +62,7 @@
 
 "update-stats-guide-hwa-hwa": "node hero-wars-alliance/update-data-menu-hwa.js beginners-guide-hwa stats-guide-hwa",
 "update-heroes-calculator-cost-hwa-hwa": "node hero-wars-alliance/update-data-menu-hwa.js beginners-guide-hwa heroes-calculator-cost-hwa",
+"update-titan-upgrade-calculator-hwa": "node hero-wars-alliance/update-data-menu-hwa.js beginners-guide-hwa titan-upgrade-calculator",
 
     
 "update-aidan-hwa": "node hero-wars-alliance/update-data-menu-hwa.js characters-guide aidan",

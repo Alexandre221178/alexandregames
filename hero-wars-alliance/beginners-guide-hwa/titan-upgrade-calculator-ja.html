@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta property="article:published_time" content="2026-12-08" />
+    <meta property="article:modified_time" content="2026-12-08T23:16:30-03:00" />
+  <title>ヒーローウォーズ・アライアンスのタイタン育成コスト計算ツール | アレクサンドレ・ゲームズ</title>
+  <meta name="description" content="ヒーローウォーズ・アライアンスで、タイタンのレベルアップ、星の進化、アーティファクトやスキンの強化を計画できます。手持ちのリソースを入力すると、各強化にあとどれだけ必要かがわかります。">
+  
+  <link rel="canonical" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-ja.html">
+<link rel="alternate" hreflang="en" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-en.html">
+<link rel="alternate" hreflang="x-default" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-en.html">
+<link rel="alternate" hreflang="pt" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-pt.html">
+<link rel="alternate" hreflang="es" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-es.html">
+<link rel="alternate" hreflang="de" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-de.html">
+<link rel="alternate" hreflang="ja" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-ja.html">
+<link rel="alternate" hreflang="fr" href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-fr.html">
+
+<meta property="og:title" content="タイタン育成コスト計算ツール | アレクサンドレ・ゲームズ">
+  <meta property="og:url" content="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titan-upgrade-calculator-ja.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://alexandregames.com/hero-wars-alliance/images/beginners-guide-hwa/titan-calculator-cost-hwa/titan-calculator-cost-hwa-1200px.webp">
+  <link rel="stylesheet" href="../../css/estilo13al07.css">
+  <link rel="stylesheet" href="hero-upgrade-calculator.css">
+  <script src="titan-upgrade-calculator.js" defer></script>
+<link rel="apple-touch-icon" sizes="180x180" href="../../imagens/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../imagens/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../imagens/favicon-16x16.png">
+<link rel="manifest" href="../../imagens/site.webmanifest">
+
+         <!-- Google タグ（gtag.js） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P90XK71HW9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-P90XK71HW9');
+</script>
+
+<!-- Google アドセンス --> 
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7838775403194689"
+     crossorigin="anonymous"></script>
+
+</head>
+<body>
+<div class="container-principal">
+<div class="container-fixo">
+    
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        function inserirAnuncio(id) {
+            var adContainer = document.getElementById(id);
+            if (adContainer) {
+                adContainer.style.display = "block";
+                var adDiv = document.createElement("ins");
+                adDiv.className = "adsbygoogle";
+                adDiv.style.display = "block";
+                adDiv.setAttribute("data-ad-client", "ca-pub-7838775403194689");
+                adDiv.setAttribute("data-ad-slot", "3843707081");
+                adDiv.setAttribute("data-ad-format", "auto");
+                adDiv.setAttribute("data-full-width-responsive", "true");
+                adContainer.appendChild(adDiv);
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            }
+        }
+
+        if (window.innerWidth > 768) {
+            inserirAnuncio("ad-desktop"); // デスクトップで表示
+        } else {
+            inserirAnuncio("ad-mobile"); // モバイルで表示
+        }
+    });
+</script>
+        
+<div class="menu-fixo">
+    <!-- メニューの内容はJavaScriptでここに挿入されます。 -->
+
+</div>
+<!-- デスクトップ用広告 -->
+<div id="ad-desktop" style="display: block;"> </div>
+</div> 
+
+<div class="container">
+<div id="menu-container"></div><!-- メニューのコンテナ -->
+<script src="../../alex-java/nav13-global-ja.js" defer></script>
+
+<!-- モバイル端末だけに広告を表示するため、モバイル用広告はヘッダーの後に配置します。 -->
+<div id="ad-mobile" style="display: none;"></div>
+<!-- 後半部分の削除による改善を確認する PageSpeed テスト</div> -->        
+
+
+<main class="upgrade">
+  <div class="intro">
+    <div class="intro-copy"><p class="game">アレクサンドレ・ゲームズ · ヒーローウォーズ・アライアンス</p>
+      <h1>タイタン育成計算ツール</h1>
+      <p class="intro-description">強化の種類と目標を選び、手持ちのリソースを入力すると、あとどれだけ必要かがわかります。</p>
+      <div id="google_translate_element"></div>
+      <div class="intro-actions" role="group" aria-label="共有または翻訳">
+        <button type="button" onclick="translatePage()" class="intro-action">🌍 翻訳</button>
+        <a id="whatsapp-share" class="intro-action" href="#" target="_blank" rel="noopener">ワッツアップ</a>
+        <a id="facebook-share" class="intro-action" href="#" target="_blank" rel="noopener">フェイスブック</a>
+        <a id="reddit-share" class="intro-action" href="#" target="_blank" rel="noopener">レディット</a>
+        <button type="button" id="link-share" class="intro-action">リンクをコピー</button>
+      </div>
+    </div>
+    <div class="resources" aria-hidden="true"><img src="../images/events/shared/gold.webp" width="82" height="82" alt=""><img src="../images/events/shared/titan-potion.webp" width="108" height="108" alt=""><img src="../images/events/shared/titan-soul-stones.webp" width="68" height="68" alt=""></div>
+  </div>
+
+  <noscript>強化にかかる費用を計算するには、JavaScriptを有効にしてください。</noscript>
+  <p id="load-status" role="status">育成データを読み込み中…</p>
+  <label id="local-data" hidden>titan-upgrade-costs.json を開く <input type="file" accept=".json"></label>
+  <fieldset id="planner" disabled>
+    <legend class="sr">タイタン育成プランナー</legend>
+    <div class="modes" role="group" aria-label="強化の種類">
+      <button type="button" data-mode="level" aria-pressed="true"><img src="../images/events/shared/titan-potion.webp" width="32" height="32" alt="">タイタンのレベル</button>
+      <button type="button" data-mode="evolution" aria-pressed="false"><img src="../images/events/shared/titan-soul-stones.webp" width="32" height="32" alt="">星の進化</button>
+      <button type="button" data-mode="artifactLevel" aria-pressed="false"><img src="../images/events/shared/fairy-dust.webp" width="32" height="32" alt="">アーティファクトのレベル</button>
+      <button type="button" data-mode="artifactStars" aria-pressed="false"><img src="../images/events/shared/titan-weapon-artifact.webp" width="32" height="32" alt="">タイタンのアーティファクトの星</button>
+      <button type="button" data-mode="skin" aria-pressed="false"><img src="../images/events/shared/titan-skin-stone.webp" width="32" height="32" alt="">スキンのレベル</button>
+    </div>
+    <div class="workspace">
+      <div class="settings">
+        <h2 id="mode-title">タイタンのレベル</h2>
+        <p id="mode-help"></p>
+        <label id="type-field" hidden>タイタンの種類
+          <select id="titan-type"><option value="evolution">タイタン</option><option value="superEvolution">スーパータイタン</option></select>
+        </label>
+        <div class="fields">
+          <label><span id="from-label">現在のレベル</span><select id="from"></select></label>
+          <label><span id="to-label">目標レベル</span><select id="to"></select></label>
+        </div>
+        <div class="inventory"><h3>手持ちのリソース</h3>
+          <p>今回の強化に使う予定のリソースの量を入力します。</p>
+          <div class="fields" id="inventory"></div>
+        </div>
+      </div>
+      <section class="estimate" aria-live="polite" aria-atomic="true">
+        <h2 id="result-title">強化にかかる費用の見積もり</h2>
+        <div id="result"></div>
+      </section>
+    </div>
+  </fieldset>
+  <p class="related"><a href="heroes-calculator-cost-hwa-ja.html">ヒーロー育成計算ツールを開く →</a></p>
+</main>
+<div id="author-alexandre-games"></div>
+<section>
+    <h2>ご意見をお聞かせください！</h2>
+    <p id="commentParagraph">タイタンの強化にかかる費用についての質問や、計算ツールへの提案はありますか？ 下のコメント欄に書き込んでください。</p>
+    <button id="loadScript">コメントを読み込む</button>
+    <!-- ボタンの処理はフッターのJavaScriptにあります。 -->
+    <div id="loadingMessage" style="display: none;">コメントを読み込んでいます。しばらくお待ちください。</div>
+    <div id="graphcomment"></div>
+
+</section>
+
+<footer>
+    <div class="footer">
+        <div class="row" id="social-links"></div> <!-- SNSリンクがここに挿入されます。 -->
+        <div class="row">
+            <ul id="navigation-links"></ul> <!-- ナビゲーションリンクがここに挿入されます。 -->
+        </div>
+        <div class="row">
+            <ul>
+                <li id="message"></li> <!-- メッセージがここに挿入されます。 -->
+            </ul>
+        </div> 
+    </div>
+  </footer>
+</div></div>
+<script src="../../alex-java/cookies-07z-ja.js" defer></script>
+    <script src="../../alex-java/footer-07z-ja.js" defer></script>
+    <script src="../../alex-java/graphcomments-07z.js" defer></script>
+    <script src="../../alex-java/share-global-ja.js" defer></script>
+    <script src="../../alex-java/translate07-ja.js" defer></script>
+    <script src="../../alex-java/author-ja.js" defer></script>
+</body></html>

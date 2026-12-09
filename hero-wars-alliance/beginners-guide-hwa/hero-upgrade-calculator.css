@@ -68,6 +68,9 @@ body { background: #f2f4f7; }
 .fields, .potions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
 .potions .potion-label { display: flex; align-items: center; gap: 6px; }
 .potions .potion-label img { flex: none; border-radius: 4px; }
+.titan-resource-label { display: inline-flex; align-items: center; gap: 8px; }
+.titan-resource-label img { flex: none; object-fit: contain; }
+.estimate dl > div:has(.titan-resource-label) { align-items: center; }
 .upgrade label { display: block; color: #384d5a; font-size: 14px; font-weight: 600; margin-top: 14px; }
 .upgrade input, .upgrade select { display: block; background: #f8fafb; border: 1px solid #bccbd1; border-radius: 8px; color: var(--ink); font-size: 17px; padding: 9px 10px; margin-top: 6px; min-width: 0; width: 100%; }
 .upgrade .inventory { border-top: 1px solid #d9e1e4; padding-top: 20px; margin-top: 22px; }
