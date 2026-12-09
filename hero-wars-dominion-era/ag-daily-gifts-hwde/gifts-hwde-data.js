@@ -10,6 +10,9 @@
   rewards:['energy x500'] },
 https://www.hero-wars.com/?nx_source=group_posting_boxweb&gift_id=wqGPO4MgCu
 */window.HWDE_GIFTS = [
+{ date:'2026-12-09', type:'link', giftId:'21b3bd657d0ad966df8b797c9a1da0a7', note:'level',
+  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
+  
 { date:'2026-12-09', type:'link', giftId:'wqGPO4MgCu', note:'until|2026-12-09T02:00:00Z',
   rewards:['winterfest-bauble x8000', 'gingerbread-cookie x20'] },
 
