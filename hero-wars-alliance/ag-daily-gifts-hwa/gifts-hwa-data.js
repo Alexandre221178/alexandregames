@@ -3,10 +3,12 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 nao esquecer zap*/
 window.HWA_GIFTS = [  
+{ date:'2026-12-12', type:'daily', mission:'3-9', note:'daily|80',
+    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+
    { date:'2026-12-11', type:'hub', code:'AIDANRELIC', note:'until|2026-12-20T01:00:00Z',
      rewards:['energy x20', 'rune-stone x1500', 'artifact-chest-key x5'] },   
- 
-    
+     
 { date:'2026-12-11', type:'daily', mission:'2-3', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
