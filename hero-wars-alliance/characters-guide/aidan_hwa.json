@@ -364,6 +364,36 @@
         ]
       },
       "legendary_relic_level": 30,
+      "relic_progression": [
+        {
+          "level": 1,
+          "health": 21329,
+          "magic_attack": 6390,
+          "relic_shards_for_this_tier": 50,
+          "relic_shards_total_cumulative": 50
+        },
+        {
+          "level": 10,
+          "health": 39459,
+          "magic_attack": 11822,
+          "relic_shards_for_this_tier": 280,
+          "relic_shards_total_cumulative": 330
+        },
+        {
+          "level": 20,
+          "health": 108779,
+          "magic_attack": 32592,
+          "relic_shards_for_this_tier": 800,
+          "relic_shards_total_cumulative": 1130
+        },
+        {
+          "level": 30,
+          "health": 215429,
+          "magic_attack": 64542,
+          "relic_shards_for_this_tier": 1750,
+          "relic_shards_total_cumulative": 2880
+        }
+      ],
       "relic_total_stats_gain": {
         "health": 215429,
         "magic_attack": 64542
@@ -373,6 +403,70 @@
         "magic_attack_power_factor": 0.5,
         "power_gain_before_rounding": 43042.45,
         "rounding": "Total Power is rounded to the nearest integer after adding the relic stat contribution."
+      },
+      "relic_team_tests": {
+        "source": "Player observations using the heroes on this account.",
+        "talisman_notation": "T1 and T2 identify the talismans reported for each lineup. An unmarked hero has unspecified talisman status.",
+        "defense_teams": {
+          "eternity": ["Electra T2", "Byrna T2", "Tempus T2", "Iris T2", "Phobos T2"],
+          "progress": ["Julius T2", "Judge T2", "Nebula T2", "Isaac T2", "Eva T1"],
+          "leonel": ["Leonel T1", "Byrna", "Guus T2", "Polaris T1", "Aidan T2"]
+        },
+        "attack_teams": {
+          "kendle_guus": ["Aidan", "Kendle T1", "Guus", "Kayla T2", "Julius"],
+          "kendle_peech": ["Aidan", "Kendle", "Peech T2", "Kayla", "Julius"],
+          "peech_guus": ["Aidan", "Peech", "Guus", "Kayla", "Julius"],
+          "peech_xesha": ["Aidan", "Peech", "Xe'Sha T2", "Kayla", "Julius"],
+          "kendle_dorian": ["Aidan", "Kendle", "Dorian T2", "Kayla", "Julius"],
+          "kendle_byrna": ["Aidan", "Kendle", "Guus", "Byrna", "Kayla"],
+          "byrna_mushy": ["Aidan", "Peech", "Guus", "Byrna", "Mushy and Shroom T2"],
+          "leonel": ["Leonel T1", "Byrna", "Guus T2", "Polaris T1", "Aidan T2"],
+          "byrna_julius": ["Aidan", "Peech", "Guus", "Byrna", "Julius"]
+        },
+        "stages": [
+          {
+            "legendary_relic_level": 0,
+            "attack_teams": ["kendle_guus", "kendle_peech", "peech_guus", "peech_xesha", "kendle_dorian"],
+            "observations": [
+              "With no legendary relic on Aidan, the Kendle and Dorian lineup had the weakest results overall. It also struggled with Cleaver, the Chaos tank, so I used Julius to give the team more protection."
+            ]
+          },
+          {
+            "legendary_relic_level": 1,
+            "attack_teams": ["kendle_guus", "kendle_peech", "peech_guus", "peech_xesha", "kendle_dorian"],
+            "observations": [
+              "The Kayla teams improved. The improvement was slight in the lineups with Kendle.",
+              "My Kendle teams were generally weak. Dorian and Cleaver work well with Kendle, but both had relatively low power on my account. Xe'Sha had low power too and had no relic equipped, yet her lineup performed better."
+            ]
+          },
+          {
+            "legendary_relic_level": 10,
+            "attack_teams": ["kendle_guus", "kendle_peech", "peech_guus", "peech_xesha", "kendle_dorian", "kendle_byrna"],
+            "observations": [
+              "Against the Eternity and Leonel defenses, most lineups came close to 10 wins in 10 fights. Against Progress, no lineup won all 10. Aidan, Peech, Guus, Kayla, and Julius had the best result against that defense.",
+              "I added the Kendle, Guus, Byrna, and Kayla lineup at this stage. It was my best Aidan team with Kendle, though it did not win every fight."
+            ]
+          },
+          {
+            "legendary_relic_level": 20,
+            "attack_teams": ["kendle_guus", "kendle_peech", "peech_guus", "peech_xesha", "kendle_dorian", "kendle_byrna", "byrna_mushy", "leonel"],
+            "progress_defense_comparisons": [
+              {"lineups": "Previously tested attack teams", "best_wins": 9, "fights": 10},
+              {"attack_team": "byrna_mushy", "wins": 10, "fights": 10},
+              {"attack_team": "byrna_julius", "observation": "In a follow-up test, replacing Mushy and Shroom with Julius gave a much worse result. I attributed the difference to how well Mushy and Shroom performed against the defending Julius."}
+            ],
+            "observations": [
+              "Results improved overall. I also tried the Leonel defense lineup on attack because I thought Aidan fit the team well. It performed well on attack."
+            ]
+          },
+          {
+            "legendary_relic_level": 30,
+            "attack_teams": ["kendle_guus", "kendle_peech", "peech_guus", "peech_xesha", "kendle_dorian", "kendle_byrna", "byrna_mushy", "leonel"],
+            "observations": [
+              "My Chaos teams felt stronger at this level, and I noticed much better synergy between the heroes. I also tried my lower-power Chaos heroes and they performed very well."
+            ]
+          }
+        ]
       },
       "best_teams": [
         {
