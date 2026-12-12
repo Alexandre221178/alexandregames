@@ -1,6 +1,16 @@
 (function(){
   // Carousel multi-language injector  npm run update-hwde-hwde 
   const slides = [
+{
+      link: "../../hero-wars-dominion-era/pet/garnet-en.html",
+      src500: "../../hero-wars-dominion-era/images/pets/garnet/garnet-wallpaper-500px.webp",
+      src400: "../../hero-wars-dominion-era/images/pets/garnet/garnet-wallpaper-400px.webp",
+      alt: "Garnet for Hero Wars: Dominion Era",
+      title: "Garnet for Hero Wars: Dominion Era.",
+      strong: "Guide(NEW PET): Garnet - Hero Wars: Dominion Era",
+      updated: "Updated: September, 2026."
+    },
+
      {
   link: "../../hero-wars-dominion-era/titans/pallant-en.html",
   src500: "../../hero-wars-dominion-era/images/titans-hwde/pallant/pallant-500px.webp",
