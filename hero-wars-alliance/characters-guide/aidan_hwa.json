@@ -191,7 +191,8 @@
             "legendary_relic_level": 20,
             "description": "When Flame Shield is removed, the protected ally receives healing. Chaos heroes receive more healing.",
             "healing": "30% Magic Attack",
-            "healing_for_chaos_heroes": "60% Magic Attack"
+            "healing_for_chaos_heroes": "60% Magic Attack",
+            "observacao do alexandre": "a skill flame shield já tornava aidan um meta hero mesmo sem reliquias, imagina agora!"
           }
         },
         {
@@ -222,7 +223,16 @@
           "allied_skill_damage_threshold": "100% Health",
           "intelligence_increase_per_stack": "5% Magic Attack",
           "maximum_stacks": 5,
-          "duration": "Until the end of battle"
+          "duration": "Until the end of battle",
+          "synergy": "Chaos faction: Xe'Sha, Kendle, Kayla, Dorian, Lilith, and Cleaver",
+          "synergy_details": {
+            "Xe'Sha": "When Aidan drains an ally's Health, the loss counts toward Price of Wisdom and Soaring Might grants Xe'Sha permanent Magic Attack equal to 25% of the Health that ally lost. Spiritual Power also damages eligible allies, contributing to Aidan's next stack. Both interactions work without Xe'Sha's relic.",
+            "Kendle": "Friendly Fire burns an ally for 5% of their Health per second until they fall below 40% Health. Each loss counts toward Price of Wisdom. If Aidan heals the ally in time, the burn can last longer and Kendle can keep dealing pure damage when that ally attacks. Healing Kendle can also keep her above the 30% Health threshold for repeated sacrifices during Lava Kiss.",
+            "Kayla": "After Acrobatics, Inner Flame damages Kayla and nearby enemies every 0.5 seconds. Kayla's own Health loss counts toward Price of Wisdom. Healing her before she drops below 25% Health can keep the flame active longer.",
+            "Dorian": "Ancestors' Amulet sacrifices 20% of Dorian's current Health. If Aidan heals him before the cast, the sacrifice can contribute more Health toward the next stack. With Dorian's own relic at level 1 or higher, Blood Pact also damages allies with Vampirism for 5% of their current Health every 14 seconds.",
+            "Lilith": "While above 25% Health, Lilith sacrifices 5% of her maximum Health before each skill. The same loss counts toward Price of Wisdom and increases Lilith's Magic Attack by the amount sacrificed for 10 seconds. Aidan's healing can keep her above the threshold for her next cast.",
+            "Cleaver": "Putrefaction damages Cleaver every 0.5 seconds for 7 seconds, repeatedly contributing to Price of Wisdom. With Cleaver's own relic at level 20 or higher, Heavyweight also removes negative effects from a hero damaged by their own or an allied skill while Cleaver is alive. Aidan draining an ally can therefore both advance his next stack and cleanse that ally."
+          }
         }
       ],
       "realm_skills": [
