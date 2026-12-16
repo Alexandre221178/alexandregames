@@ -9,6 +9,9 @@
   rewards:['energy x500'] },
 https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=
 */window.HWDE_GIFTS = [
+{ date:'2026-12-16', type:'link', giftLinkWeb:'https://herowars.me/4D7HUDa', giftLinkFb:'https://herowars.me/4jHj2KM', note:'until|2026-12-21T02:00:00Z',
+ rewards:['energy-crystal x12', 'valor-coin x12500', 'sapphire-medallion x3'] },
+
 { date:'2026-12-15', type:'link', giftId:'13e6446161c911d64d9717ef52d4deea', note:'level', rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
   
   { date:'2026-12-14', type:'link', giftId:'4d1e6d7d463446194047dfed57a1cc29', note:'level', rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
@@ -36,43 +39,7 @@ https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=
 { date:'2026-12-10', type:'link', giftLinkWeb:'https://herowars.me/4fV2bSe', giftLinkFb:'https://herowars.me/3VE8zpZ', note:'until|2026-12-12T02:00:00Z',
   rewards:['energy x500'] },
 
-{ date:'2026-12-09', type:'link', giftId:'21b3bd657d0ad966df8b797c9a1da0a7', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
-  
-{ date:'2026-12-09', type:'link', giftId:'wqGPO4MgCu', note:'until|2026-12-09T02:00:00Z',
-  rewards:['winterfest-bauble x8000', 'gingerbread-cookie x20'] },
-
-{ date:'2026-12-08', type:'link', giftId:'7e8532ed036e300b78c9152204fbaa59', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
-  
-{ date:'2026-12-07', type:'link', giftId:'1a04ead740ee188df36926b9108badbd', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
-  
-{ date:'2026-12-07', type:'link', giftLinkWeb:'https://herowars.me/4Abil1g', giftLinkFb:'https://herowars.me/49DU0Gn', note:'until|2026-12-14T02:00:00Z',
-  rewards:['winterfest-bauble x8000', 'gingerbread-cookie x20'] },
-
-{ date:'2026-12-06', type:'link', giftId:'d893c5e8f2fadfb97c339d9ba7fe1cb4', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }, 'titan-artifact-sphere x5'] }, 
-
-{ date:'2026-12-05', type:'link', giftId:'b2d08049ea8220a1d7862cd473491263', note:'level',
-  rewards:[{ web:'platinum-box x6', fb:'fb-platinum-box x3' }, 'titan-artifact-sphere x5'] }, 
-
-
-  { date:'2026-12-05', type:'link', giftLinkWeb:'https://herowars.me/4Axb64Q', giftLinkFb:'https://herowars.me/4fe5YK9', note:'until|2026-12-09T02:00:00Z',
-  rewards:['energy x500'] },
-  { date:'2026-12-04', type:'link', giftId:'edacf42f5dd5d7aec6e1ad7f12b19e09', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
-{ date:'2026-12-04', type:'link', giftLinkWeb:'https://herowars.me/4tBZZ7P', giftLinkFb:'https://herowars.me/4jTXMRR', note:'until|2026-12-06T02:00:00Z',
-  rewards:['energy x500'] },
-  { date:'2026-12-03', type:'link', giftId:'bcd7e317c56d65f3e85fb299f03bc7a3', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
-  { date:'2026-12-03', type:'link', giftLinkWeb:'https://herowars.me/4AioRUE', giftLinkFb:'https://herowars.me/4jrn7RT', note:'until|2026-12-07T02:00:00Z',
-  rewards:['energy x500'] },
-  { date:'2026-12-02', type:'link', giftId:'2b4ad39cbe7fba47583da3f43f71f215', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
-  { date:'2026-12-01', type:'link', giftId:'99348d1599ef76c4c3d16210f56cf597', note:'level',
-  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
-
+ 
      
 ];
 
