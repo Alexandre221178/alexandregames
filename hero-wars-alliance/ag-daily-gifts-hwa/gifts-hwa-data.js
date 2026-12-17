@@ -3,7 +3,8 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 nao esquecer zap*/
 window.HWA_GIFTS = [ 
-
+{ date:'2026-12-17', type:'special', mission:'2-2', note:'until|2026-12-20T01:00:00Z',
+    rewards:['adventure-coin x1000', 'energy x100'] },
   { date:'2026-12-17', type:'daily', mission:'2-5', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 { date:'2026-12-16', type:'daily', mission:'3-7', note:'daily|80',
