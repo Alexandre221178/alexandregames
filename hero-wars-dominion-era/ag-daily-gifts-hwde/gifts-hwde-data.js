@@ -9,9 +9,10 @@
   rewards:['energy x500'] },
 https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=
 */window.HWDE_GIFTS = [
-{ date:'2026-12-16', type:'link', giftId:'24cda6458bc15bcb846a00de9c74608e', note:'level', rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
 
-  
+  { date:'2026-12-17', type:'link', giftLinkWeb:'https://herowars.me/4ALSgH2', giftLinkFb:'https://herowars.me/4u4x6Bp', note:'until|2026-12-20T02:00:00Z',
+  rewards:['energy x500'] },
+{ date:'2026-12-16', type:'link', giftId:'24cda6458bc15bcb846a00de9c74608e', note:'level', rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
 { date:'2026-12-16', type:'link', giftLinkWeb:'https://herowars.me/4D7HUDa', giftLinkFb:'https://herowars.me/4jHj2KM', note:'until|2026-12-21T02:00:00Z',
  rewards:['energy-crystal x12', 'valor-coin x12500', 'sapphire-medallion x3'] },
 
