@@ -1,0 +1,232 @@
+{
+  "game": "Hero Wars Alliance",
+  "heroes": [
+    {
+      "id": "agama",
+      "name": "Agama",
+      "gender": "female",
+      "description": "Agama is the new Mystery mage and guardian of the floating island! Enemy Healers are first in her sights. She harnesses the ancient power of basilisks to turn enemies to stone. When she hits a Petrified enemy with magic, the blast damages nearby enemies too.",
+      "role": ["Mage"],
+      "main_class": "Mage",
+      "position": "Middle Line",
+      "level": 120,
+      "main_stat": "Intelligence",
+      "equipment_rank": 16,
+      "way": "Way of Mystery",
+      "best_synergy": "Folio, Satori, Somna, Martha",
+      "synergy_notes": {
+        "Folio": "Folio pulls enemies together so Agama can petrify several at once. His copy protects the team and gives Agama energy for Basilisk Gaze.",
+        "Satori": "Satori's basic attacks deal magic damage, so they hit harder while Agama's target is Petrified.",
+        "Somna": "Somna puts enemies to sleep. When they wake up, they deal less physical damage, helping Agama stay in the fight.",
+        "Martha": "Martha heals Agama and speeds up her attacks and skill casts."
+      },
+      "strong_against": ["Healers"],
+      "strong_against_note": "Scale Shards targets enemy Healers. Once Petrified, a Healer cannot heal its allies until the effect wears off.",
+      "stats": {
+        "max_with_talisman_of_petrification": {
+          "total_power": 272881,
+          "global_attack_percent": 130,
+          "global_defense_percent": 30,
+          "intelligence": 17823,
+          "agility": 3401,
+          "strength": 4160,
+          "health": 982204,
+          "physical_attack": 36728,
+          "magic_attack": 168220,
+          "armor": 24800,
+          "magic_defense": 46462,
+          "dodge": 0,
+          "vampirism": 0,
+          "armor_penetration": 0,
+          "magic_penetration": 13486,
+          "crit_hit_chance": 0,
+          "magic_crit_hit_chance": 14784,
+          "toughness": 1860,
+          "crushing": 0,
+          "magic_reflection": 0
+        }
+      },
+      "talisman_details": {
+        "talisman_of_petrification": {
+          "display_name": "Talisman of Petrification",
+          "level": 50,
+          "main_stat": "Intelligence",
+          "main_stat_bonus": 2000,
+          "reroll_slots": [
+            {"stat": "Magic Crit Hit Chance", "value": 2200},
+            {"stat": "Magic Crit Hit Chance", "value": 2200},
+            {"stat": "Magic Crit Hit Chance", "value": 2200}
+          ]
+        }
+      },
+      "skills": [
+        {
+          "id": 1,
+          "variant": "base",
+          "level": 120,
+          "name": "Basilisk Gaze",
+          "type": ["Magical Damage", "Control"],
+          "description": "Deals damage to enemies in front of her. If a target was damaged 4 times by this skill, Petrification is applied to it.",
+          "full_description": "For 6 seconds, deals damage to enemies in front of her every 1 sec. Can be interrupted by control effects.\nIf a target is damaged 4 times during one skill activation, Petrification is applied to it. Enemies affected by Petrification can't move, dodge, or attack. They also receive more magic damage but less physical damage and damage over time.\nRepeated application of Petrification prolongs it for 3 sec.",
+          "damage_per_attack": 90110,
+          "damage_per_attack_formula": "50% Mag. atk. + 6000",
+          "overall_damage": 540660,
+          "attacks": 6,
+          "incoming_magic_damage_increase_percent": 80,
+          "incoming_physical_damage_and_damage_over_time_decrease_percent": 75,
+          "duration_seconds": 6,
+          "tip": "Basilisk Gaze can turn nearly the entire enemy team to stone. Follow up with magic attacks while the targets are Petrified to take advantage of the extra damage.",
+          "hit_interval_seconds": 1,
+          "hits_to_petrify": 4
+        },
+        {
+          "id": 2,
+          "variant": "base",
+          "level": 120,
+          "name": "Scale Shards",
+          "type": ["Magical Damage", "Control"],
+          "description": "Shoots projectiles at Healer enemies, damaging them. If there are no such enemies, attacks random opponents. After several hits on the same target, Petrification is applied to it.",
+          "full_description": "Every 0.25 sec., Agama shoots 8 projectiles at Healer enemies, damaging them. If there are no such enemies, projectiles target random opponents.\nEvery 4 hit on the same target applies Petrification for 3 seconds.",
+          "damage_per_shot": 87110,
+          "damage_per_shot_formula": "50% Mag. atk. + 3000",
+          "overall_damage": 696880,
+          "initial_cooldown_seconds": 4,
+          "cooldown_seconds": 12,
+          "projectiles": 8,
+          "tip": "Agama targets Healers early in the battle. Watch for the fourth shard to hit the same Healer. That hit petrifies them and interrupts their ability to heal.",
+          "petrification_duration_seconds": 3
+        },
+        {
+          "id": 3,
+          "variant": "base",
+          "level": 100,
+          "name": "Breath of Stone",
+          "type": ["Magical Damage", "Control"],
+          "description": "Damages the farthest Healer enemy. If there are no such enemies, attacks the farthest opponent. If Petrification is already applied to the target, it expands to enemies around it for the remaining duration. If not, Petrification is applied to the target for 6 seconds.",
+          "damage": 177220,
+          "damage_formula": "100% Mag. atk. + 9000",
+          "initial_cooldown_seconds": 10,
+          "tip": "Pull enemies close to the farthest Healer. If Scale Shards has already petrified that Healer, Breath of Stone spreads the effect to the enemies gathered around them.",
+          "cooldown_seconds": 12,
+          "petrification_duration_seconds": 6
+        },
+        {
+          "id": 4,
+          "variant": "base",
+          "level": 80,
+          "name": "Tail Sweep",
+          "type": ["Passive", "Magical Damage"],
+          "description": "Now, Agama's basic attacks deal magic damage.\nWhen Agama deals magic damage to a Petrified enemy, she also deals area damage around the target. This damage does not trigger the effect again.",
+          "area_damage": 34844,
+          "area_damage_formula": "20% Mag. atk. + 1200",
+          "tip": "Any of Agama's other three base skills can set up Tail Sweep. Once one of them petrifies a target, even a basic attack against it can damage the enemies nearby."
+        },
+        {
+          "id": 5,
+          "variant": "legendary",
+          "relic_level": 1,
+          "name": "Sudden Lunge",
+          "type": ["Magical Damage", "Control"],
+          "description": "Every 9 sec., deals damage to all enemies and applies Petrification for 5 seconds to the farthest opponent without this effect.",
+          "damage": 252331,
+          "damage_formula": "150% Mag. atk.",
+          "cooldown_seconds": 9,
+          "tip": "Sudden Lunge hits the whole team and petrifies the farthest available target. If Breath of Stone targets that same enemy next, it can spread Petrification across the back line.",
+          "petrification_duration_seconds": 5
+        },
+        {
+          "id": 1,
+          "variant": "legendary",
+          "relic_level": 10,
+          "name": "Basilisk Gaze (enhancement)",
+          "type": ["Control"],
+          "description": "Now, Petrification can't be removed before it expires.",
+          "tip": "Use the full Petrification window to focus magic attacks on the target. Even an enemy cleanse cannot bring it back into the fight early."
+        },
+        {
+          "id": 2,
+          "variant": "legendary",
+          "relic_level": 20,
+          "name": "Scale Shards (enhancement)",
+          "type": ["Magical Damage", "Control"],
+          "description": "Now, Agama shoots 16 projectiles.",
+          "projectiles": 16,
+          "tip": "Twice as many shots give Scale Shards double the potential damage of its base version."
+        },
+        {
+          "id": 6,
+          "variant": "legendary",
+          "relic_level": 30,
+          "name": "Eternal Rest",
+          "type": ["Control"],
+          "description": "The duration of all Petrification effects is extended by 4 seconds.",
+          "duration_increase_seconds": 4,
+          "tip": "The longer duration gives Agama more time to use skills that benefit from Petrification. Use Breath of Stone early to spread the effect while more time remains. Nearby enemies stay Petrified for exactly as long as the original target has left."
+        }
+      ],
+      "relic_max_level": {
+        "health": 215429,
+        "magic_attack": 64542
+      },
+      "skins": [
+        {"name": "Default", "stat": "Intelligence", "level": 60, "bonus": 1365},
+        {"name": "Hexbreaker", "stat": "Health", "level": 60, "bonus": 106645},
+        {"name": "Winter", "stat": "Magic defense", "level": 60, "bonus": 10650},
+        {"name": "Pearl", "stat": "Magic penetration", "level": 60, "bonus": 10650}
+      ],
+      "artifacts": [
+        {
+          "name": "Basilisk Eye",
+          "slot": "Weapon",
+          "level": 100,
+          "evolve": 6,
+          "bigStar": true,
+          "activation_chance": "100%",
+          "effect": "Magic penetration +32040"
+        },
+        {
+          "name": "Scaled Tome",
+          "slot": "Book",
+          "level": 100,
+          "evolve": 6,
+          "bigStar": true,
+          "effect": "Health +106788, Magic defense +5340"
+        },
+        {
+          "name": "Ring of Intelligence",
+          "slot": "Ring",
+          "level": 100,
+          "evolve": 6,
+          "bigStar": true,
+          "intelligence": 3990,
+          "derived": {"magic_attack": 11970, "magic_defense": 3990, "physical_attack": 3990}
+        }
+      ],
+      "glyphs": {
+        "class": "Mage",
+        "glyphs_level": 80,
+        "list": [
+          {"name": "Magic attack", "level": 80, "bonus": 12850},
+          {"name": "Armor", "level": 80, "bonus": 12850},
+          {"name": "Health", "level": 80, "bonus": 122800},
+          {"name": "Magic crit hit chance", "level": 80, "bonus": 4170},
+          {"name": "Intelligence", "level": 80, "bonus": 2110}
+        ]
+      },
+      "gift_of_the_elements": {
+        "level": 30,
+        "bonuses": {"strength": 360, "agility": 360, "intelligence": 720}
+      },
+      "best_teams": [
+        ["Agama(talisman1)", "Folio(talisman2)", "Byrna(talisman2)", "Somna(talisman1)", "Julius(talisman2)"],
+        ["Agama(talisman1)", "Folio(talisman2)", "Martha(talisman1)", "Somna(talisman1)", "Rufus(talisman1)"],
+        ["Agama(talisman1)", "Satori(talisman2)", "Byrna(talisman2)", "Somna(talisman1)", "Julius(talisman2)"]
+      ],
+      "team_notes": [
+        "Under Julius's shields, Agama attacks and casts skills faster. Byrna heals Agama and gives her energy when Agama has the lowest percentage of Health remaining on the team.",
+        "Bring Rufus against teams that deal heavy magic or pure damage. His barrier converts some of the damage it absorbs into healing. His Silence prevents the enemy with the highest Magic Attack from using skills.",
+        "Use these lineups as starting points and swap allies to try other combinations with Agama."
+      ]
+    }
+  ]
+}
