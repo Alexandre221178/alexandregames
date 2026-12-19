@@ -164,6 +164,37 @@
           "tip": "The longer duration gives Agama more time to use skills that benefit from Petrification. Use Breath of Stone early to spread the effect while more time remains. Nearby enemies stay Petrified for exactly as long as the original target has left."
         }
       ],
+      "legendary_relic_level": 30,
+      "relic_progression": [
+        {
+          "level": 1,
+          "health": 21329,
+          "magic_attack": 6390,
+          "relic_shards_for_this_tier": 50,
+          "relic_shards_total_cumulative": 50
+        },
+        {
+          "level": 10,
+          "health": 39459,
+          "magic_attack": 11822,
+          "relic_shards_for_this_tier": 280,
+          "relic_shards_total_cumulative": 330
+        },
+        {
+          "level": 20,
+          "health": 108779,
+          "magic_attack": 32592,
+          "relic_shards_for_this_tier": 800,
+          "relic_shards_total_cumulative": 1130
+        },
+        {
+          "level": 30,
+          "health": 215429,
+          "magic_attack": 64542,
+          "relic_shards_for_this_tier": 1750,
+          "relic_shards_total_cumulative": 2880
+        }
+      ],
       "relic_max_level": {
         "health": 215429,
         "magic_attack": 64542
@@ -220,7 +251,9 @@
       "best_teams": [
         ["Agama(talisman1)", "Folio(talisman2)", "Byrna(talisman2)", "Somna(talisman1)", "Julius(talisman2)"],
         ["Agama(talisman1)", "Folio(talisman2)", "Martha(talisman1)", "Somna(talisman1)", "Rufus(talisman1)"],
-        ["Agama(talisman1)", "Satori(talisman2)", "Byrna(talisman2)", "Somna(talisman1)", "Julius(talisman2)"]
+        ["Agama(talisman1)", "Satori(talisman2)", "Byrna(talisman2)", "Somna(talisman1)", "Julius(talisman2)"],
+        ["Julius(talisman2)", "Mushy & Shroom(talisman2)", "Judge(talisman2)", "Guus(talisman2)", "Agama(talisman1)"],
+        ["Julius(talisman2)", "Judge(talisman2)", "Nebula(talisman2)", "Agama(talisman1)", "Eva(talisman1)"]
       ],
       "team_notes": [
         "Under Julius's shields, Agama attacks and casts skills faster. Byrna heals Agama and gives her energy when Agama has the lowest percentage of Health remaining on the team.",
