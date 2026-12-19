@@ -1,4 +1,19 @@
 {
+  "Agama": {
+    "image": "../../imagens/image-shared/agama-150px.webp",
+    "guide": "../characters-guide/agama-{lang}.html",
+    "languages": [
+      "en",
+      "pt",
+      "es",
+      "de",
+      "fr",
+      "ja"
+    ],
+    "names": {
+      "ja": "アガマ"
+    }
+  },
   "Crow": {
     "image": "../../imagens/image-shared/crow.webp",
     "guide": "../characters-guide/crow-{lang}.html",

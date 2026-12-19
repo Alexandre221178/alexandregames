@@ -2,13 +2,22 @@
   // Carousel multi-language injector ( npm run update-hwa-index-hwa )
   const slides = [
     {
+      link: "/hero-wars-alliance/characters-guide/agama-en.html",
+      src500: "/hero-wars-alliance/images/hero/agama/agama-500px.webp",
+      src400: "/hero-wars-alliance/images/hero/agama/agama-400px.webp",
+      alt: "Agama Guide for Hero Wars Alliance",
+      title: "Agama Guide for Hero Wars Alliance",
+      strong: "Relic Guide: Agama - Hero Wars Alliance",
+      updated: "Updated: December, 2026."
+    },   
+    {
       link: "/hero-wars-alliance/characters-guide/aidan-en.html",
       src500: "/hero-wars-alliance/images/hero/aidan/aidan-500px.webp",
       src400: "/hero-wars-alliance/images/hero/aidan/aidan-400px.webp",
       alt: "Aidan Guide for Hero Wars Alliance",
       title: "Aidan Guide for Hero Wars Alliance",
       strong: "Relic Guide: Aidan - Hero Wars Alliance",
-      updated: "Updated: November, 2026."
+      updated: "Updated: December, 2026."
     },   
     {
       link: "/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-en.html",
