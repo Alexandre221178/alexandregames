@@ -1,0 +1,721 @@
+1
+00:00:00,000 --> 00:00:03,600
+Agama is already surprising me in PvP!
+
+2
+00:00:03,600 --> 00:00:05,400
+But...
+
+3
+00:00:05,400 --> 00:00:09,400
+Which stats should you upgrade first?
+
+4
+00:00:09,400 --> 00:00:15,710
+Watch until the end to see how I would build
+her and which
+
+5
+00:00:15,710 --> 00:00:17,600
+teams I like.
+
+6
+00:00:17,600 --> 00:00:21,900
+Hey guys, Alexandre here from Alexandre
+Games.
+
+7
+00:00:21,900 --> 00:00:28,900
+Agama is a new Mystery mage in the middle
+line.
+
+8
+00:00:29,100 --> 00:00:32,000
+She turns enemies to stone.
+
+9
+00:00:32,000 --> 00:00:36,030
+And what I really like is how she goes after
+enemy
+
+10
+00:00:36,030 --> 00:00:37,100
+healers.
+
+11
+00:00:37,100 --> 00:00:47,230
+My Agama is level 120, with all three
+artifacts maxed out. I only have her
+
+12
+00:00:47,230 --> 00:00:49,100
+Default Skin.
+
+13
+00:00:49,300 --> 00:01:00,420
+My glyphs are at level 40 out of 80, and she
+is at gear rank 16, with
+
+14
+00:01:00,420 --> 00:01:01,900
+only one of the six
+
+15
+00:01:01,900 --> 00:01:06,000
+red items. I don't have her
+
+16
+00:01:06,000 --> 00:01:11,400
+Talisman or Relic yet.
+
+17
+00:01:11,400 --> 00:01:15,300
+So, I'm using only her base skills.
+
+18
+00:01:15,700 --> 00:01:22,700
+Even like this, she helped me beat strong
+teams with Satori,
+
+19
+00:01:22,700 --> 00:01:28,700
+Kayla, Yasmine, and Iris.
+
+20
+00:01:28,700 --> 00:01:34,200
+Let's start by talking about her skins.
+
+21
+00:01:34,200 --> 00:01:43,620
+My first choice is Pearl Skin, which gives
+10,650 Magic
+
+22
+00:01:43,620 --> 00:01:45,600
+Penetration.
+
+23
+00:01:45,600 --> 00:01:49,830
+This helps her deal more damage against
+heroes with Magic
+
+24
+00:01:49,830 --> 00:01:53,200
+Defense, even with her basic attacks.
+
+25
+00:01:53,200 --> 00:01:57,300
+Next, I would upgrade her Default Skin for
+
+26
+00:01:57,300 --> 00:01:58,600
+Intelligence,
+
+27
+00:01:58,600 --> 00:02:02,400
+which gives her more Magic Attack and Magic
+Defense.
+
+28
+00:02:02,400 --> 00:02:10,840
+Then, Hexbreaker Skin for Health, followed
+by Winter Skin for
+
+29
+00:02:10,840 --> 00:02:12,600
+Magic Defense.
+
+30
+00:02:12,800 --> 00:02:18,120
+If you're free-to-play, start with her
+Default
+
+31
+00:02:18,120 --> 00:02:18,800
+Skin.
+
+32
+00:02:18,800 --> 00:02:28,200
+If Agama dies too early, give Hexbreaker
+Skin a higher priority.
+
+33
+00:02:28,200 --> 00:02:32,000
+For artifacts, my order is Weapon,
+
+34
+00:02:32,000 --> 00:02:34,200
+Ring, and Book.
+
+35
+00:02:34,400 --> 00:02:44,800
+Her Weapon gives the whole team 32,040 Magic
+Penetration
+
+36
+00:02:44,800 --> 00:02:48,960
+when she uses her ultimate. This is a big
+benefit
+
+37
+00:02:48,960 --> 00:02:50,400
+for magic teams.
+
+38
+00:02:50,400 --> 00:02:57,200
+Her Ring gives 3,990 Intelligence,
+
+39
+00:02:57,400 --> 00:03:02,710
+adding almost 12,000 Magic Attack. Her Book
+gives Health and
+
+40
+00:03:02,710 --> 00:03:04,400
+Magic Defense.
+
+41
+00:03:04,400 --> 00:03:08,200
+Upgrade the Book earlier if she needs more
+protection.
+
+42
+00:03:08,200 --> 00:03:15,460
+For glyphs, I would focus on Magic Attack,
+Magic Crit Hit
+
+43
+00:03:15,460 --> 00:03:19,000
+Chance, and Intelligence.
+
+44
+00:03:19,200 --> 00:03:24,000
+Then, Health and Armor.
+
+45
+00:03:24,000 --> 00:03:27,310
+If physical attackers kill her before she
+can use her
+
+46
+00:03:27,310 --> 00:03:28,200
+skills,
+
+47
+00:03:28,200 --> 00:03:30,400
+upgrade Health and Armor earlier.
+
+48
+00:03:30,400 --> 00:03:37,800
+Her Talisman of Petrification gives 2,000
+Intelligence
+
+49
+00:03:37,800 --> 00:03:45,200
+and up to 6,600 Magic Crit Hit Chance from
+its extra stats.
+
+50
+00:03:45,400 --> 00:03:49,400
+I like this combination because she attacks
+so often.
+
+51
+00:03:49,400 --> 00:03:53,280
+Now, let's see why her skills work
+
+52
+00:03:53,280 --> 00:03:54,200
+so well together.
+
+53
+00:03:54,200 --> 00:04:01,440
+Her first skill, Basilisk Gaze, deals damage
+
+54
+00:04:01,440 --> 00:04:02,800
+to enemies in front of her
+
+55
+00:04:02,800 --> 00:04:07,200
+every second for six seconds.
+
+56
+00:04:07,400 --> 00:04:11,670
+After four hits from the same use of this
+
+57
+00:04:11,670 --> 00:04:17,200
+skill, the enemy turns to stone.
+
+58
+00:04:17,200 --> 00:04:18,400
+Look at this.
+
+59
+00:04:18,400 --> 00:04:23,200
+Enemies under Petrification cannot move,
+dodge, or attack.
+
+60
+00:04:23,200 --> 00:04:26,400
+They take 80% more magic damage,
+
+61
+00:04:26,400 --> 00:04:30,400
+but 75% less physical damage
+
+62
+00:04:30,600 --> 00:04:36,290
+and damage over time. Applying Petrification
+again
+
+63
+00:04:36,290 --> 00:04:37,600
+adds three seconds.
+
+64
+00:04:37,600 --> 00:04:39,400
+This is important.
+
+65
+00:04:39,400 --> 00:04:44,070
+I would build Agama with other magic heroes,
+not
+
+66
+00:04:44,070 --> 00:04:45,600
+physical damage dealers.
+
+67
+00:04:45,600 --> 00:04:49,960
+Also, enemy control can stop her ultimate
+
+68
+00:04:49,960 --> 00:04:50,600
+early,
+
+69
+00:04:50,600 --> 00:04:52,200
+so try to protect her.
+
+70
+00:04:52,200 --> 00:04:55,600
+If you enjoy simple Hero Wars guides based
+on real battles,
+
+71
+00:04:55,800 --> 00:04:59,800
+consider subscribing to Alexandre Games.
+
+72
+00:04:59,800 --> 00:05:01,600
+Her second skill,
+
+73
+00:05:01,600 --> 00:05:07,600
+Scale Shards, fires eight shots
+
+74
+00:05:07,600 --> 00:05:14,860
+at enemy healers. Every four hits on the
+same target turn it
+
+75
+00:05:14,860 --> 00:05:15,800
+to stone
+
+76
+00:05:15,800 --> 00:05:21,800
+for three seconds. Without healers, she
+attacks random enemies.
+
+77
+00:05:22,000 --> 00:05:28,000
+This can stop a healer from saving the rest
+of the enemy team.
+
+78
+00:05:28,000 --> 00:05:36,200
+Her third skill, Breath of Stone, hits the
+farthest enemy healer.
+
+79
+00:05:36,200 --> 00:05:41,200
+If there is no healer, she targets the
+farthest enemy.
+
+80
+00:05:41,200 --> 00:05:48,020
+If the target is already turned to stone,
+she spreads the effect to
+
+81
+00:05:48,020 --> 00:05:50,000
+nearby enemies for the time left.
+
+82
+00:05:50,200 --> 00:05:55,200
+If not, she turns that target to stone for
+six seconds.
+
+83
+00:05:55,200 --> 00:06:01,200
+This is one reason I like Folio with Agama.
+
+84
+00:06:01,200 --> 00:06:04,200
+He brings enemies close together.
+
+85
+00:06:04,200 --> 00:06:06,200
+Her fourth skill,
+
+86
+00:06:06,200 --> 00:06:11,200
+Tail Sweep, changes her basic attacks to
+magic damage.
+
+87
+00:06:11,200 --> 00:06:16,800
+When Agama deals magic damage to an enemy
+turned
+
+88
+00:06:16,800 --> 00:06:18,200
+to stone,
+
+89
+00:06:18,400 --> 00:06:23,380
+she also damages nearby enemies, even with
+
+90
+00:06:23,380 --> 00:06:24,400
+a basic attack.
+
+91
+00:06:24,400 --> 00:06:28,600
+Now, a quick look at her Relic skills.
+
+92
+00:06:28,600 --> 00:06:30,800
+At level one,
+
+93
+00:06:30,800 --> 00:06:36,400
+Sudden Lunge hits all enemies every nine
+seconds.
+
+94
+00:06:36,400 --> 00:06:40,400
+It turns the farthest enemy
+
+95
+00:06:40,400 --> 00:06:43,800
+without Petrification to stone
+
+96
+00:06:44,000 --> 00:06:46,000
+for five seconds.
+
+97
+00:06:46,000 --> 00:06:48,200
+At level ten,
+
+98
+00:06:48,200 --> 00:06:51,200
+Basilisk Gaze,
+
+99
+00:06:51,200 --> 00:06:55,000
+her first skill, gets an upgrade.
+
+100
+00:06:55,000 --> 00:07:01,000
+Petrification cannot be removed before it
+ends.
+
+101
+00:07:01,000 --> 00:07:04,700
+That could be very useful against heroes
+that remove
+
+102
+00:07:04,700 --> 00:07:07,200
+control effects, like Nebula.
+
+103
+00:07:07,200 --> 00:07:09,400
+At level twenty,
+
+104
+00:07:09,600 --> 00:07:11,600
+her second skill,
+
+105
+00:07:11,600 --> 00:07:13,300
+Scale Shards,
+
+106
+00:07:13,300 --> 00:07:16,500
+fires 16 shots
+
+107
+00:07:16,500 --> 00:07:18,700
+instead of eight.
+
+108
+00:07:18,700 --> 00:07:19,700
+That's double,
+
+109
+00:07:19,700 --> 00:07:24,200
+and that can mean more damage and more
+chances to turn
+
+110
+00:07:24,200 --> 00:07:27,400
+healers to stone.
+
+111
+00:07:27,400 --> 00:07:29,900
+At level thirty,
+
+112
+00:07:29,900 --> 00:07:32,100
+Eternal Rest
+
+113
+00:07:32,100 --> 00:07:36,300
+adds four seconds to all Petrification
+effects.
+
+114
+00:07:36,500 --> 00:07:39,000
+I haven't tested these upgrades yet.
+
+115
+00:07:39,000 --> 00:07:43,200
+I'd aim for level twenty on my account.
+
+116
+00:07:43,200 --> 00:07:47,400
+Free-to-play players could start at level
+one,
+
+117
+00:07:47,400 --> 00:07:49,600
+low spenders at ten,
+
+118
+00:07:49,600 --> 00:07:53,800
+and big spenders could consider thirty.
+
+119
+00:07:53,800 --> 00:07:58,800
+But I want to test it before going that far.
+
+120
+00:07:58,800 --> 00:08:01,500
+Now, let's talk about teams.
+
+121
+00:08:01,500 --> 00:08:04,600
+I'd start with Agama, Folio,
+
+122
+00:08:04,800 --> 00:08:05,900
+Byrna,
+
+123
+00:08:05,900 --> 00:08:07,300
+Somna,
+
+124
+00:08:07,300 --> 00:08:09,300
+and Julius.
+
+125
+00:08:09,300 --> 00:08:11,100
+Another option
+
+126
+00:08:11,100 --> 00:08:15,300
+I like is Satori instead of Folio.
+
+127
+00:08:15,300 --> 00:08:19,700
+Julius protects Agama and helps her attack
+faster
+
+128
+00:08:19,700 --> 00:08:21,900
+while his shields
+
+129
+00:08:21,900 --> 00:08:23,500
+are active.
+
+130
+00:08:23,500 --> 00:08:27,700
+Byrna can heal her and give her energy
+
+131
+00:08:27,700 --> 00:08:30,300
+when she's low on Health.
+
+132
+00:08:30,500 --> 00:08:34,400
+Somna helps control enemies and reduces
+their physical damage
+
+133
+00:08:34,400 --> 00:08:36,600
+after they wake up.
+
+134
+00:08:36,600 --> 00:08:42,400
+Satori and Byrna benefit from the extra
+magic damage
+
+135
+00:08:42,400 --> 00:08:45,100
+against enemies turned to stone.
+
+136
+00:08:45,100 --> 00:08:46,400
+Another team:
+
+137
+00:08:46,400 --> 00:08:49,600
+Agama, Folio, Martha,
+
+138
+00:08:49,600 --> 00:08:50,800
+Somna, and Rufus.
+
+139
+00:08:50,800 --> 00:08:53,200
+Rufus protects against magic damage,
+
+140
+00:08:53,200 --> 00:08:56,200
+and Martha heals and speeds up the team.
+
+141
+00:08:56,200 --> 00:08:58,000
+You can also try her with
+
+142
+00:08:58,000 --> 00:08:59,400
+Julius, Mushy and Shroom,
+
+143
+00:08:59,600 --> 00:09:00,600
+Judge,
+
+144
+00:09:00,600 --> 00:09:02,300
+and Guus, or with
+
+145
+00:09:02,300 --> 00:09:05,500
+Julius, Judge, Nebula, and Eva.
+
+146
+00:09:05,500 --> 00:09:06,700
+So,
+
+147
+00:09:06,700 --> 00:09:08,400
+would I build Agama?
+
+148
+00:09:08,400 --> 00:09:09,400
+Yes!
+
+149
+00:09:09,400 --> 00:09:11,000
+Even as a free-to-play player,
+
+150
+00:09:11,000 --> 00:09:12,500
+I would build her
+
+151
+00:09:12,500 --> 00:09:15,500
+if I already had a good magic
+
+152
+00:09:15,500 --> 00:09:16,200
+team.
+
+153
+00:09:16,200 --> 00:09:19,410
+Beginners should start with her damage stats
+and
+
+154
+00:09:19,410 --> 00:09:20,300
+Weapon,
+
+155
+00:09:20,300 --> 00:09:22,200
+then improve her protection.
+
+156
+00:09:22,200 --> 00:09:25,390
+With a stronger account, I'd push her damage
+stats
+
+157
+00:09:25,400 --> 00:09:26,700
+toward max.
+
+158
+00:09:26,700 --> 00:09:28,500
+If this guide helped you,
+
+159
+00:09:28,700 --> 00:09:31,400
+you can support my work with Creator Code
+
+160
+00:09:31,400 --> 00:09:34,800
+ALEXANDREGAMES in the Hero Wars Alliance Web
+Shop.
+
+161
+00:09:34,800 --> 00:09:37,200
+It costs you nothing extra,
+
+162
+00:09:37,200 --> 00:09:40,400
+and helps me keep making guides like this
+one.
+
+163
+00:09:40,400 --> 00:09:43,700
+Would you replace one hero in your main
+magic team
+
+164
+00:09:43,700 --> 00:09:45,000
+with Agama?
+
+165
+00:09:45,000 --> 00:09:47,400
+And if so, which hero?
+
+166
+00:09:47,400 --> 00:09:49,100
+Let me know in the comments!
+
+167
+00:09:49,100 --> 00:09:50,200
+Leave a like,
+
+168
+00:09:50,200 --> 00:09:53,100
+subscribe, and I'll see you in the next
+video.

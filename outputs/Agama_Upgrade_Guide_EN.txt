@@ -1,0 +1,81 @@
+Agama is already surprising me in PvP! But which stats should you upgrade first? Watch until the end to see how I would build her and which teams I like.
+
+Hey guys, Alexandre here from Alexandre Games.
+
+Agama is a new Mystery mage in the middle line. She turns enemies to stone, and what I really like is how she goes after enemy healers.
+
+My Agama is level 120, with all three artifacts maxed out. I only have her Default Skin, my glyphs are at level 40 out of 80, and she is at gear rank 16 with only one of the six red items. I don't have her Talisman or Relic yet, so I'm using only her base skills.
+
+Even like this, she helped me beat strong teams with Satori, Kayla, Yasmine, and Iris.
+
+Let's start with her skins.
+
+My first choice is Pearl Skin, which gives 10,650 Magic Penetration. This helps her deal more damage against heroes with high Magic Defense, even with her basic attacks.
+
+Next, I would upgrade her Default Skin for Intelligence, which gives her more Magic Attack and Magic Defense.
+
+Then, Hexbreaker Skin for Health, followed by Winter Skin for Magic Defense.
+
+If you're free-to-play and don't have Pearl Skin yet, start with Default Skin. If Agama dies too early in your battles, move the Health skin up your list.
+
+For artifacts, my order is Weapon, Ring, and Book.
+
+Her Weapon gives the whole team 32,040 Magic Penetration when she uses her ultimate. That is a big benefit for magic teams.
+
+The Ring gives 3,990 Intelligence, adding almost 12,000 Magic Attack. The Book gives Health and Magic Defense. Upgrade it earlier if she needs more protection.
+
+For glyphs, I would focus on Magic Attack, Magic Crit Hit Chance, and Intelligence. Then, Health and Armor. If physical attackers kill her before she can use her skills, upgrade Health and Armor earlier.
+
+Her Talisman of Petrification gives 2,000 Intelligence and up to 6,600 Magic Crit Hit Chance from its three extra stats. I like this combination because she attacks so often.
+
+Now, let's see why her skills work so well together.
+
+Her first skill, Basilisk Gaze, deals damage to enemies in front of her every second for six seconds. After four hits from the same use of this skill, the enemy turns to stone.
+
+Enemies under Petrification cannot move, dodge, or attack. They take 80 percent more magic damage but 75 percent less physical damage and damage over time. Applying Petrification again adds three seconds.
+
+This is important. I would build Agama with other magic heroes, not physical damage dealers. Also, enemy control can stop her ultimate early, so try to protect her.
+
+If you enjoy simple Hero Wars guides based on real battles, consider subscribing to Alexandre Games.
+
+Her second skill, Scale Shards, fires eight shots at enemy healers. Every four hits on the same target turn it to stone for three seconds. Without healers, she attacks random enemies.
+
+This can stop a healer from saving the rest of the enemy team.
+
+Her third skill, Breath of Stone, hits the farthest enemy healer. If there is no healer, she targets the farthest enemy. If the target is already turned to stone, she spreads the effect to nearby enemies for the time left. If not, she turns that target to stone for six seconds.
+
+This is one reason I like Folio with Agama. He brings enemies close together.
+
+Her fourth skill, Tail Sweep, changes her basic attacks to magic damage. When Agama deals magic damage to an enemy turned to stone, she also damages nearby enemies, even with a basic attack.
+
+Now, a quick look at her Relic skills.
+
+At level one, Sudden Lunge hits all enemies every nine seconds and turns the farthest enemy without Petrification to stone for five seconds.
+
+At level ten, Basilisk Gaze gets an upgrade. Petrification cannot be removed before it ends. That could be very useful against heroes that remove control effects.
+
+At level twenty, Scale Shards fires sixteen shots instead of eight. That can mean more damage and more chances to turn healers to stone.
+
+At level thirty, Eternal Rest adds four seconds to all Petrification effects.
+
+I haven't tested these upgrades yet. I'd aim for level twenty on my account. Free-to-play players could start at level one, low spenders at ten, and big spenders could consider thirty. But I want to test it before going that far.
+
+Now, let's talk about teams.
+
+I'd start with Agama, Folio, Byrna, Somna, and Julius. Another option I like is Satori instead of Folio.
+
+Julius protects Agama and helps her attack faster while his shields are active. Byrna can heal her and give her energy when she's low on Health. Somna helps control enemies and reduces their physical damage after they wake up.
+
+Satori benefits from the extra magic damage against enemies turned to stone.
+
+Against strong magic teams, try Agama, Folio, Martha, Somna, and Rufus. Rufus protects against magic damage, and Martha heals and speeds up the team.
+
+You can also try her with Julius, Mushy and Shroom, Judge, and Guus, or with Julius, Judge, Nebula, and Eva.
+
+So, would I build Agama? Yes! Even as a free-to-play player, I would build her if I already had a good magic team. Beginners should start with her damage stats and Weapon, then improve her protection. With a stronger account, I'd push her damage stats toward max.
+
+If this guide helped you, you can support my work with Creator Code ALEXANDREGAMES in the Hero Wars Alliance Web Shop. It costs you nothing extra and helps me keep making guides.
+
+Would you replace one hero in your main magic team with Agama, and if so, which hero? Let me know in the comments!
+
+Leave a like, subscribe, and I'll see you in the next video.
