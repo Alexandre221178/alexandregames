@@ -325,7 +325,9 @@
 
     function wasOfferDismissed() {
         try {
-            return window.sessionStorage.getItem(getDismissalKey()) === 'true';
+            var key = getDismissalKey();
+            return window.localStorage.getItem(key) === 'true' ||
+                window.sessionStorage.getItem(key) === 'true';
         } catch (error) {
             return false;
         }
@@ -333,7 +335,7 @@
 
     function dismissOffer() {
         try {
-            window.sessionStorage.setItem(getDismissalKey(), 'true');
+            window.localStorage.setItem(getDismissalKey(), 'true');
         } catch (error) {
             // The prompt can still be closed when storage is unavailable.
         }
@@ -402,12 +404,17 @@
         var accept = document.getElementById('translateBtn');
         if (!accept || accept.dataset.languageRoutingReady === 'true') return;
 
-        var action = getLanguageAction();
-        if (action.type === 'none') return;
-
         var controls = accept.parentElement;
         var panel = controls && controls.parentElement;
         if (!panel) return;
+
+        if (wasOfferDismissed()) {
+            removePrompt(panel);
+            return;
+        }
+
+        var action = getLanguageAction();
+        if (action.type === 'none') return;
 
         var content = getPromptContent(action);
         var message = panel.querySelector('span');
