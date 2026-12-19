@@ -3,6 +3,8 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 nao esquecer zap*/
 window.HWA_GIFTS = [ 
+  { date:'2026-12-19', type:'daily', mission:'2-13', note:'daily|80',
+    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 { date:'2026-12-18', type:'hub', code:'AGAMATRAILER', expires:'2027-01-18',
  rewards:['boxys-gift x3', 'realm-gift x3','energy x100' ] },
     
