@@ -149,7 +149,7 @@
     "update-cascade-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js cascade",
     "update-dante-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js dante",
  "update-eva-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js eva",
-
+"update-faceless-hwde-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js faceless-hwde",
     "update-fluffy-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js fluffy",
     "update-galahad-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js galahad",
   "update-karkh-hwde": "node hero-wars-dominion-era/update-data-menu-hwde.js karkh",

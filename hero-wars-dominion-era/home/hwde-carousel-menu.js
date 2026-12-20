@@ -2,6 +2,15 @@
   // Carousel multi-language injector  npm run update-hwde-hwde 
   const slides = [
     {
+      link: "../../hero-wars-dominion-era/characters/faceless-hwde-en.html",
+      src500: "../../hero-wars-dominion-era/images/hero/faceless/faceless-500px.webp",
+      src400: "../../hero-wars-dominion-era/images/hero/faceless/faceless-400px.webp",
+      alt: "Faceless for Hero Wars: Dominion Era",
+      title: "Faceless for Hero Wars: Dominion Era.",
+      strong: "Guide: Faceless - Hero Wars: Dominion Era",
+      updated: "Updated: December, 2026."
+    },
+    {
   link: "../../hero-wars-dominion-era/titans/pallant-en.html",
   src500: "../../hero-wars-dominion-era/images/titans-hwde/pallant/pallant-500px.webp",
   src400: "../../hero-wars-dominion-era/images/titans-hwde/pallant/pallant-400px.webp",

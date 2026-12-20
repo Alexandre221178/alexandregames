@@ -586,7 +586,14 @@
       "pt": "Faceless",
       "ja": "フェイスレス"
     },
-    "guides": {}
+    "guides": {
+      "en": "../characters/faceless-hwde-en.html",
+      "pt": "../characters/faceless-hwde-pt.html",
+      "de": "../characters/faceless-hwde-de.html",
+      "es": "../characters/faceless-hwde-es.html",
+      "fr": "../characters/faceless-hwde-fr.html",
+      "ja": "../characters/faceless-hwde-ja.html"
+    }
   },
   "Fafnir": {
     "image": "../../hero-wars-dominion-era/images/hero/fafnir/fafnir.webp",
