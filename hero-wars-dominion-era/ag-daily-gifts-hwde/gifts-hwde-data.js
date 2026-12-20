@@ -7,8 +7,10 @@
 // ── 2 Link Exclusivo Web/FB ──────────────────────────────
 { date:'2026-12-##', type:'link', giftLinkWeb:'https://herowars.me/##', giftLinkFb:'https://herowars.me/##', note:'until|2026-12-##T02:00:00Z',
   rewards:['energy x500'] },
-https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=c499c937beda62f6a55ae75ae548ac12
+https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=8f3442ec4be7a4e06fb27c5c9fb28726
 */window.HWDE_GIFTS = [
+   { date:'2026-12-20', type:'link', giftId:'8f3442ec4be7a4e06fb27c5c9fb28726', note:'level',
+  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }, 'titan-artifact-sphere x5'] }, 
     { date:'2026-12-19', type:'link', giftId:'c499c937beda62f6a55ae75ae548ac12', note:'level',
   rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }, 'titan-artifact-sphere x5'] }, 
 
