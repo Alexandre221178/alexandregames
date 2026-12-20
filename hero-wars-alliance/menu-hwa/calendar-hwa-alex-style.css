@@ -55,6 +55,40 @@ div.calendar > a.calendar-shop-button:focus-visible {
   outline-offset: 3px;
 }
 
+.calendar > .season-relics {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 20px;
+  margin: 0;
+  padding: 12px;
+  background: #452481;
+  color: white;
+  border-radius: 8px;
+}
+
+.calendar > .season-relics .relic-art img {
+  display: block;
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.calendar > .season-relics > div {
+  display: grid;
+  gap: 12px;
+  text-align: center;
+}
+
+.calendar > .season-relics a {
+  color: #ffeb72;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
 .calendar-week {
   grid-column: 1 / -1;
   min-width: 0;
