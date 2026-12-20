@@ -1,0 +1,371 @@
+// nav09-global-fr.js
+const nav09Flags = new URL('../imagens/', document.currentScript.src).href;
+document.addEventListener('DOMContentLoaded', () => {
+    const navHTML = `
+<style>
+    .dropdown-content {
+        max-height: 381px;
+        overflow-y: auto;
+    }
+    
+    .dropdown-content::-webkit-scrollbar {
+        width: 20px;
+    }
+    
+    .dropdown-content::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+    
+    .dropdown-content::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 10px;
+        min-height: 20px;
+    }
+    
+    .dropdown-content::-webkit-scrollbar-thumb:hover {
+        background: #555;
+    }
+
+    /* Menu expansível */
+    .expandable-menu {
+        cursor: pointer;
+        position: relative;
+    }
+
+    .expandable-menu::after {
+        content: " ▼";
+        font-size: 10px;
+        margin-left: 5px;
+    }
+
+    .expandable-menu.expanded::after {
+        content: " ▲";
+    }
+
+    .submenu-items {
+        display: none;
+        margin-left: 20px;
+    }
+
+    .submenu-items.show {
+        display: block;
+    }
+
+    .submenu-items a {
+        padding-left: 30px !important;
+        font-size: 14px;
+    }
+
+    /* Language dropdown styles */
+    .language-dropdown {
+        position: relative;
+        display: inline-block;
+    }
+
+    .language-switch {
+        font-size: 15px !important;
+        background-color: #040404ff;
+        color: white;
+        padding: 10px;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .language-switch:hover {
+        background-color: #040404ff;
+    }
+
+    .language-dropdown-content {
+        max-height: 70vh;
+        overflow-y: auto;
+        display: none;
+        position: absolute;
+        background-color: #040404ff;
+        min-width: 180px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1000;
+        border-radius: 5px;
+        right: 0;
+        left: auto;
+        top: 100%;
+        margin-top: 0;
+        padding-top: 5px;
+    }
+
+    .language-dropdown-content a {
+        color: white;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .language-dropdown-content a:first-child {
+        padding-top: 15px;
+    }
+
+    .language-dropdown-content a:hover {
+        background-color: #333333ff;
+    }
+
+    .language-dropdown:hover .language-dropdown-content {
+        display: block;
+    }
+
+    .language-dropdown::before {
+        content: '';
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        height: 5px;
+        display: none;
+    }
+
+    .language-dropdown:hover::before {
+        display: block;
+    }
+</style>
+
+<div class="logo">
+    <a href="https://alexandregames.com/index-fr.html"><img src="https://alexandregames.com/imagens/exandregames318x318-removebg.webp" alt="Alexandre Games Mobile Logo" title="Alexandre Games Mobile Logo" width="50" height="50"></a>
+</div>
+
+<ul> 
+<!-- Link oculto para troca de idioma 
+<div class="dropdown">
+    <button class="dropbtn"><span class="notranslate">Critiques</span></button>
+    <div class="dropdown-content"><br>
+        <a href="https://alexandregames.com/gaming-guide/review/appgallery-review-en.html">Comment installer AppGallery pour obtenir des réductions dans Hero Wars</a>   
+        <a href="https://alexandregames.com/hero-wars-alliance/guide/how-to-play-hero-wars-on-pc-and-mac-en.html">Comment jouer à Hero Wars Alliance sur PC et Mac</a> 
+        <br><br><br>
+        <br><br><br>
+    </div>
+</div>    
+-->
+<div class="dropdown">
+   <button class="dropbtn"><span class="notranslate">Hero Wars Alliance <br>(Mobile)</span></button>
+    <div class="dropdown-content"> <br>                
+        <a href="https://alexandregames.com/hero-wars-alliance/home/hwa-index-fr.html">🏠 Accueil - Hero Wars Alliance</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-fr.html">🎁 Cadeaux Quotidiens</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/calendar-hwa-fr.html">📅 Calendrier : Événements et Astuces</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/heroes-guide-hwa-fr.html">📖 Guide des Personnages</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/guide/talisman-guide-hwa-fr.html">📿 Guide de Tous les Talismans</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/menu-tactics-secrets-hwa-en.html">📚 Guides pour Débutants et Secrets</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/heroes-calculator-cost-hwa-fr.html">🧮 Calculateur : amélioration des héros</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/beginners-guide-hwa/titans-calculator-cost-hwa-fr.html">🧮 Calculateur : amélioration des titans</a>
+        <a href="hero-wars-alliance/tier-list-hwa/hero-wars-alliance-tier-list-fr.html">🏆 Meilleure Tier List</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/menu-best-teams-en-hwa.html">👥 Guide des Meilleures Équipes</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/guide/counter-en-herowarsalliance.html">🎯 Guide des Counters</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/realm-tips-and-guides-fr.html">🏰Astuces et Guides Complets du Royaume</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/menu-review-en-hwa.html">🎨 Astuces d'Événements et Avis</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/guide/relic-guide-fr.html">✨ Guide des Reliques</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/event-hwa/season-adventure-shop-en.html">🧭 Guide de la boutique d’aventure de Valdur</a>
+        <a href="https://alexandregames.com/hero-wars-alliance/menu-hwa/titans-guide-hwa-fr.html">⚔️ Guide des Titans</a>
+        <br><br><br><br>
+    </div>
+</div>  
+
+<div class="dropdown">
+    <button class="dropbtn"><span class="notranslate">Hero Wars: Dominion Era <br>(Web/Facebook)</span></button>
+    <div class="dropdown-content"> <br>  
+        <a href="https://alexandregames.com/hero-wars-dominion-era/home/hwde-fr.html">🏠 Accueil - Hero Wars: Dominion Era</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-fr.html">🎁 Cadeaux Quotidiens</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/menu/calendar-hwde-fr.html">📅 Calendrier : Événements et Astuces</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/guide/best-war-flag-en.html">⚔️ Meilleurs Drapeaux de Guerre</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/menu/heroes-guide-hwde-en.html">📖 Guide des Héros</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/guide/heroes-rank-tier-list-fr.html">🏆 Tier List des Héros</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/guide/mysterious-island-fr.html">🏝️ Île Mystérieuse 12/2026</a>
+        <a class="expandable-menu" onclick="toggleSubmenu(event, 'pet-maps')">Cartes d'Aventure des Familiers</a>
+        <div id="pet-maps" class="submenu-items">
+            <a href="https://alexandregames.com/hero-wars-dominion-era/menu/adventure-map-guide-en.html">Guide de Toutes les Cartes</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-02-en.html">Carte 02</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-03-en.html">Carte 03</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-04-en.html">Carte 04</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-05-en.html">Carte 05</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-06-en.html">Carte 06</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-07-en.html">Carte 07</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-08-en.html">Carte 08</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/siege-of-strongford-en.html">Carte 09</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-10-en.html">Carte 10</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-11-en.html">Carte 11</a>
+            <a href="https://alexandregames.com/hero-wars-dominion-era/adventure-maps/map-12-en.html">Carte 12</a>
+        </div>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/menu/pet-guide-menu-en.html">🐾 Guide des Familiers</a>   
+        <a href="https://alexandregames.com/hero-wars-dominion-era/guide/pets-tier-list-en.html">🏆 Tier List des Familiers</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/guide/promo-code-hwde-en.html">🎟️ Codes Promo</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/menu/titans-menu-hwde-en.html">⚔️ Guide des Titans</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/guide/totem-fusion-skills-fr.html">⚡ Compétences de Fusion Totem</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/guide/totems-guide-en.html">🗿 Guide des Totems</a>
+        <br><br><br><br>
+    </div>
+</div>  
+
+    <div class="dropdown">
+        <button class="dropbtn">Plus de Jeux</button>
+        <div class="dropdown-content"><br>
+            <a href="https://alexandregames.com/MobileLegends-English.html">Mobile Legends</a>
+            <a href="https://alexandregames.com/roblox-us.html">Roblox PC/Mobile</a>
+            <a href="https://alexandregames.com/top-troops/top-troops-en-home.html"><span class="notranslate">Top Troops</span></a>
+            <a href="https://alexandregames.com/throne-and-liberty/menu-throne-and-liberty/menu-throne-and-liberty-en.html"><span class="notranslate">Throne and Liberty</span></a>
+            <a href="https://alexandregames.com/ragnarok-origin/codes-ragnarok-us.html"><span class="notranslate">Ragnarok ROO</span></a>
+            <a href="https://alexandregames.com/gaming-guide/review/tales-of-wind-review-en.html"><span class="notranslate">Tales of Wind: RR</span></a>
+            <a href="https://alexandregames.com/gaming-guide/review/the-dragon-odyssey-gameplay-en.html"><span class="notranslate">The Dragon Odyssey</span></a>                    
+            <a href="https://alexandregames.com/gaming-guide/review/echoes-of-eternity-game-review-en.html"><span class="notranslate">Echoes of Eternity</span></a>
+            <a href="https://alexandregames.com/gaming-guide/review/path-of-exile-2-en.html"><span class="notranslate">Path of Exile 2 - Tier List</span></a>
+            <a>_____________</a>
+            <a href="https://alexandregames.com/Documentos/Contact.html">Contact</a>            
+            <a href="https://alexandregames.com/Documentos/about.html">À Propos</a>
+            <br><br><br><br><br>
+        </div>
+    </div>
+    <div class="language-dropdown">
+        <button class="language-switch">
+            <strong>🌎Global</strong>
+        </button>
+        <div class="language-dropdown-content">
+            <a href="#" class="lang-option" data-lang="pt">
+                <img src="${nav09Flags}flag-brazil-32x32.png" alt="Brazil flag" title="Brazil flag" style="width:24px;height:16px">
+                <strong>PT</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="en">
+                <img src="${nav09Flags}flag-usa-32x32.png" alt="USA flag" title="USA flag" style="width:24px;height:16px">
+                <strong>EN</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="es">
+                <img src="${nav09Flags}flag-spain-32x32.png" alt="Spain flag" title="Spain flag" style="width:24px;height:16px">
+                <strong>ES</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="de">
+                <img src="${nav09Flags}flag-germany-32x32.png" alt="Germany flag" title="Germany flag" style="width:24px;height:16px">
+                <strong>DE</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="fr">
+                <img src="${nav09Flags}flag-france-32x32.png" alt="France flag" title="France flag" style="width:24px;height:16px">
+                <strong>FR</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="ja">
+                <img src="${nav09Flags}flag-japan-32x32.png" alt="Japan flag" title="Japan flag" style="width:24px;height:16px">
+                <strong>JA</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="ru" lang="ru" title="Русский">
+                <img src="${nav09Flags}flag-russia.svg" alt="Русский" width="24" height="16">
+                <strong>RU</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="ko" lang="ko" title="한국어">
+                <img src="${nav09Flags}flag-korea.svg" alt="한국어" width="24" height="16">
+                <strong>KO</strong>
+            </a>
+            <a href="#" class="lang-option" data-lang="pl" lang="pl" title="Polski">
+                <img src="${nav09Flags}flag-poland.svg" alt="Polski" width="24" height="16">
+                <strong>PL</strong>
+            </a>
+            <br>
+        </div>
+    </div>
+    </ul>
+    <div class="menu-icon">
+        <img src="https://alexandregames.com/imagens/menu.png" alt="Menu" style="width:48px;height:48px;">
+    </div>
+    `;
+
+    const navElement = document.createElement('nav');
+    navElement.innerHTML = navHTML;
+    const menuContainer = document.querySelector('#menu-container');
+    if (menuContainer) {
+        menuContainer.prepend(navElement);
+    }
+
+    // Marcar links que apontam para páginas em inglês com " (EN)"
+    try {
+        navElement.querySelectorAll('a').forEach(a => {
+            const href = a.getAttribute('href') || '';
+            if (href.includes('-en.html') || href.includes('Hero%20Wars%20English') || href.includes('MobileLegends-English') || href.includes('herowars-alliance-en.html')) {
+                if (!a.textContent.includes('(EN)')) a.textContent = a.textContent + ' (EN)';
+            }
+        });
+    } catch (e) {}
+
+    // Função para expandir/colapsar submenu
+    window.toggleSubmenu = function(event, id) {
+        event.preventDefault();
+        event.stopPropagation();
+        const submenu = document.getElementById(id);
+        const menuItem = event.target;
+        
+        if (submenu && submenu.classList.contains('show')) {
+            submenu.classList.remove('show');
+            menuItem.classList.remove('expanded');
+        } else if (submenu) {
+            submenu.classList.add('show');
+            menuItem.classList.add('expanded');
+        }
+    };
+
+    // Language switcher functionality
+    const langOptions = document.querySelectorAll('.lang-option');
+    
+    langOptions.forEach(option => {
+        option.addEventListener('click', (e) => {
+            e.preventDefault();
+            const selectedLang = e.currentTarget.getAttribute('data-lang');
+            const url = new URL(window.location.href);
+            const path = url.pathname.endsWith('/') ? url.pathname + 'index.html' : url.pathname;
+            const suffix = /-(pt|en|es|de|fr|ja|ru|ko|pl)(?=-(?:hwa|herowarsalliance|home)\.html$|\.html$)/;
+            url.pathname = suffix.test(path)
+                ? path.replace(suffix, '-' + selectedLang)
+                : path.replace(/\.html$/, '-' + selectedLang + '.html');
+            if (url.pathname === '/index-en.html') url.pathname = '/index.html';
+            window.location.href = url.href;
+        });
+    });
+
+    const menu = document.querySelector('nav ul');
+    const menuBar = document.querySelector('nav .menu-icon');
+    const iconMenu = document.querySelector('nav .menu-icon img');
+
+    if (menuBar && iconMenu && menu) {
+        menuBar.addEventListener('click', function() {
+            if (iconMenu.getAttribute("src") === 'https://alexandregames.com/imagens/close.webp') {
+                iconMenu.setAttribute("src", "https://alexandregames.com/imagens/menu.png");
+            } else {
+                iconMenu.setAttribute("src", "https://alexandregames.com/imagens/close.webp");
+            }
+            menu.classList.toggle('active');
+        });
+    }
+});
+
+// Fonction pour afficher la date de modification (FR)
+function displayModificationDate() {
+    var metaTags = document.getElementsByTagName('meta');
+    var modificationDate;
+    var months = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin",
+        "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
+
+    for (var i = 0; i < metaTags.length; i++) {
+        if (metaTags[i].getAttribute('property') === 'article:modified_time') {
+            modificationDate = metaTags[i].getAttribute('content');
+            break;
+        }
+    }
+
+    if (modificationDate) {
+        var formattedDate = new Date(modificationDate);
+        var day = formattedDate.getDate();
+        var month = months[formattedDate.getMonth()];
+        var year = formattedDate.getFullYear();
+        var dateElement = document.getElementById('data-modificacao');
+        if (dateElement) {
+            dateElement.textContent = 'Dernière mise à jour: ' + day + ' ' + month + ' ' + year;
+        }
+    }
+}
+
+window.onload = displayModificationDate;

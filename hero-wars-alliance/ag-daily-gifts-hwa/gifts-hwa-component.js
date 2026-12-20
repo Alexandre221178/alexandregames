@@ -19,88 +19,89 @@
   var PRESETS = {
     'large-skin-stone-chest': {
       img: 'large-skin-stone-chest.webp', alt: 'Large Skin Stone Chest',
-      titles: { en:'Large Skin Stone Chest', pt:'Ba\u00fa Grande de Pedras de Skin', de:'Gro\u00dfe Skin-Stein-Truhe', es:'Cofre Grande de Piedras de Apariencia', fr:"Grand Coffre de Pierres d'Apparence", ja:'\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3\u5927\u30c1\u30a7\u30b9\u30c8' }
+      titles: { ru: "Большой сундук камней облика", ko: "대형 스킨 스톤 상자", pl: "Duża skrzynia kamieni skórek", en:'Large Skin Stone Chest', pt:'Ba\u00fa Grande de Pedras de Skin', de:'Gro\u00dfe Skin-Stein-Truhe', es:'Cofre Grande de Piedras de Apariencia', fr:"Grand Coffre de Pierres d'Apparence", ja:'\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3\u5927\u30c1\u30a7\u30b9\u30c8' }
     },
     energy: {
       img: 'energy.webp', alt: 'Energy',
-      titles: { en:'Energy', pt:'Energia', de:'Energie', es:'Energ\u00eda', fr:'\u00c9nergie', ja:'\u30a8\u30cd\u30eb\u30ae\u30fc' }
+      titles: { ru: "Энергия", ko: "에너지", pl: "Energia", en:'Energy', pt:'Energia', de:'Energie', es:'Energ\u00eda', fr:'\u00c9nergie', ja:'\u30a8\u30cd\u30eb\u30ae\u30fc' }
     },
     'adventure-coin': {
       img: 'adventure-coin.webp', alt: 'Adventure Coin',
-      titles: { en:'Adventure Coin', pt:'Moeda de Aventura', de:'Abenteuer\u00admünze', es:'Moneda de Aventura', fr:"Pi\u00e8ce d'Aventure", ja:'\u30a2\u30c9\u30d9\u30f3\u30c1\u30e3\u30fc\u30b3\u30a4\u30f3' }
+      titles: { ru: "Монета приключения", ko: "모험 코인", pl: "Moneta przygody", en:'Adventure Coin', pt:'Moeda de Aventura', de:'Abenteuer\u00admünze', es:'Moneda de Aventura', fr:"Pi\u00e8ce d'Aventure", ja:'\u30a2\u30c9\u30d9\u30f3\u30c1\u30e3\u30fc\u30b3\u30a4\u30f3' }
     },
     'adventure-energy': {
       img: 'adventure-energy.webp', alt: 'Adventure Energy',
-      titles: { en:'Adventure Energy', pt:'Energia de Aventura', de:'Abenteuerenergie', es:'Energ\u00eda de Aventura', fr:"\u00c9nergie d'Aventure", ja:'\u30a2\u30c9\u30d9\u30f3\u30c1\u30e3\u30fc\u30a8\u30cd\u30eb\u30ae\u30fc' }
+      titles: { ru: "Энергия приключения", ko: "모험 에너지", pl: "Energia przygody", en:'Adventure Energy', pt:'Energia de Aventura', de:'Abenteuerenergie', es:'Energ\u00eda de Aventura', fr:"\u00c9nergie d'Aventure", ja:'\u30a2\u30c9\u30d9\u30f3\u30c1\u30e3\u30fc\u30a8\u30cd\u30eb\u30ae\u30fc' }
     },
     'silver-casket': {
       img: 'silver-casket.webp', alt: 'Silver Casket',
-      titles: { en:'Silver Casket', pt:'Caix\u00e3o de Prata', de:'Silbertruhe', es:'Cofre de Plata', fr:"Coffret d'Argent", ja:'\u30b7\u30eb\u30d0\u30fc\u30ab\u30b9\u30b1\u30c3\u30c8' }
+      titles: { ru: "Серебряный ларец", ko: "은 상자", pl: "Srebrna szkatułka", en:'Silver Casket', pt:'Caix\u00e3o de Prata', de:'Silbertruhe', es:'Cofre de Plata', fr:"Coffret d'Argent", ja:'\u30b7\u30eb\u30d0\u30fc\u30ab\u30b9\u30b1\u30c3\u30c8' }
     },
     'realm-casket': {
       img: 'realm-casket.webp', alt: 'Realm Casket',
-      titles: { en:'Realm Casket', pt:'Caix\u00e3o do Reino', de:'Reichtruhe', es:'Cofre del Reino', fr:'Coffret du Royaume', ja:'\u30ec\u30eb\u30e0\u30ab\u30b9\u30b1\u30c3\u30c8' }
+      titles: { ru: "Ларец королевства", ko: "왕국 상자", pl: "Szkatułka królestwa", en:'Realm Casket', pt:'Caix\u00e3o do Reino', de:'Reichtruhe', es:'Cofre del Reino', fr:'Coffret du Royaume', ja:'\u30ec\u30eb\u30e0\u30ab\u30b9\u30b1\u30c3\u30c8' }
     },
     'artifact-chest-key': {
       img: 'artifact-chest-key.webp', alt: 'Artifact Chest Key',
-      titles: { en:'Artifact Chest Key', pt:'Chave do Ba\u00fa de Artefato', de:'Artefakttruhen-Schl\u00fcssel', es:'Llave del Cofre de Artefacto', fr:"Cl\u00e9 du Coffre d'Artefact", ja:'\u30a2\u30fc\u30c6\u30a3\u30d5\u30a1\u30af\u30c8\u30c1\u30a7\u30b9\u30c8\u30ad\u30fc' }
+      titles: { ru: "Ключ от сундука артефактов", ko: "아티팩트 상자 열쇠", pl: "Klucz do skrzyni artefaktów", en:'Artifact Chest Key', pt:'Chave do Ba\u00fa de Artefato', de:'Artefakttruhen-Schl\u00fcssel', es:'Llave del Cofre de Artefacto', fr:"Cl\u00e9 du Coffre d'Artefact", ja:'\u30a2\u30fc\u30c6\u30a3\u30d5\u30a1\u30af\u30c8\u30c1\u30a7\u30b9\u30c8\u30ad\u30fc' }
     },
     'rune-stone': {
       img: 'rune-stone.webp', alt: 'Rune Stone',
-      titles: { en:'Rune Stone', pt:'Pedra R\u00fanica', de:'Runenstein', es:'Piedra R\u00fanica', fr:'Pierre Runique', ja:'\u30eb\u30fc\u30f3\u30b9\u30c8\u30fc\u30f3' }
+      titles: { ru: "Рунный камень", ko: "룬석", pl: "Kamień runiczny", en:'Rune Stone', pt:'Pedra R\u00fanica', de:'Runenstein', es:'Piedra R\u00fanica', fr:'Pierre Runique', ja:'\u30eb\u30fc\u30f3\u30b9\u30c8\u30fc\u30f3' }
     },
     'random-resources-chest-1k': {
       img: 'random-resources-chest-100k.webp', alt: '1k Random Resources Chest',
-      titles: { en:'1k Random Resources Chest', pt:'Ba\u00fa de Recursos Aleat\u00f3rios 1k', de:'1k Zuf\u00e4llige Ressourcen-Truhe', es:'Cofre de Recursos Aleatorios 1k', fr:'Coffre de Ressources Al\u00e9atoires 1k', ja:'1k\u30e9\u30f3\u30c0\u30e0\u30ea\u30bd\u30fc\u30b9\u30c1\u30a7\u30b9\u30c8' }
+      titles: { ru: "Сундук случайных ресурсов (1000)", ko: "무작위 자원 상자 1천", pl: "Skrzynia losowych zasobów (1000)", en:'1k Random Resources Chest', pt:'Ba\u00fa de Recursos Aleat\u00f3rios 1k', de:'1k Zuf\u00e4llige Ressourcen-Truhe', es:'Cofre de Recursos Aleatorios 1k', fr:'Coffre de Ressources Al\u00e9atoires 1k', ja:'1k\u30e9\u30f3\u30c0\u30e0\u30ea\u30bd\u30fc\u30b9\u30c1\u30a7\u30b9\u30c8' }
     },
     '1h-general-speedup': {
       img: '1h-general-speedup.webp', alt: '1h General Speedup',
-      titles: { en:'1h General Speedup', pt:'Acelera\u00e7\u00e3o Geral de 1h', de:'1h Allgemeine Beschleunigung', es:'Aceleraci\u00f3n General de 1h', fr:'Acc\u00e9l\u00e9ration G\u00e9n\u00e9rale de 1h', ja:'1\u6642\u9593\u6c4e\u7528\u52a0\u901f' }
+      titles: { ru: "Универсальное ускорение (1 ч)", ko: "일반 가속 1시간", pl: "Uniwersalne przyspieszenie (1 godz.)", en:'1h General Speedup', pt:'Acelera\u00e7\u00e3o Geral de 1h', de:'1h Allgemeine Beschleunigung', es:'Aceleraci\u00f3n General de 1h', fr:'Acc\u00e9l\u00e9ration G\u00e9n\u00e9rale de 1h', ja:'1\u6642\u9593\u6c4e\u7528\u52a0\u901f' }
     },
     'world-energy': {
       img: 'world-energy.webp', alt: 'World Energy',
-      titles: { en:'World Energy', pt:'Energia Mundial', de:'Weltenergie', es:'Energ\u00eda Mundial', fr:'\u00c9nergie du Monde', ja:'\u30ef\u30fc\u30eb\u30c9\u30a8\u30cd\u30eb\u30ae\u30fc' }
+      titles: { ru: "Энергия мира", ko: "월드 에너지", pl: "Energia świata", en:'World Energy', pt:'Energia Mundial', de:'Weltenergie', es:'Energ\u00eda Mundial', fr:'\u00c9nergie du Monde', ja:'\u30ef\u30fc\u30eb\u30c9\u30a8\u30cd\u30eb\u30ae\u30fc' }
     },
     'strength-skin-stone': {
       img: 'strength-skin-stone.webp', alt: 'Strength Skin Stone',
-      titles: { en:'Strength Skin Stone', pt:'Pedra de Skin de For\u00e7a', de:'St\u00e4rke-Skin-Stein', es:'Piedra de Apariencia de Fuerza', fr:"Pierre d'Apparence de Force", ja:'\u30b9\u30c8\u30ec\u30f3\u30b0\u30b9\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3' }
+      titles: { ru: "Камень облика силы", ko: "힘 스킨 스톤", pl: "Kamień skórki siły", en:'Strength Skin Stone', pt:'Pedra de Skin de For\u00e7a', de:'St\u00e4rke-Skin-Stein', es:'Piedra de Apariencia de Fuerza', fr:"Pierre d'Apparence de Force", ja:'\u30b9\u30c8\u30ec\u30f3\u30b0\u30b9\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3' }
     },
     'intelligence-skin-stone': {
       img: 'intelligence-skin-stones.webp', alt: 'Intelligence Skin Stone',
-      titles: { en:'Intelligence Skin Stone', pt:'Pedra de Skin de Intelig\u00eancia', de:'Intelligenz-Skin-Stein', es:'Piedra de Apariencia de Inteligencia', fr:"Pierre d'Apparence d'Intelligence", ja:'\u30a4\u30f3\u30c6\u30ea\u30b8\u30a7\u30f3\u30b9\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3' }
+      titles: { ru: "Камень облика интеллекта", ko: "지능 스킨 스톤", pl: "Kamień skórki inteligencji", en:'Intelligence Skin Stone', pt:'Pedra de Skin de Intelig\u00eancia', de:'Intelligenz-Skin-Stein', es:'Piedra de Apariencia de Inteligencia', fr:"Pierre d'Apparence d'Intelligence", ja:'\u30a4\u30f3\u30c6\u30ea\u30b8\u30a7\u30f3\u30b9\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3' }
     },
     'agility-skin-stone': {
       img: 'agility-skin-stone.webp', alt: 'Agility Skin Stone',
-      titles: { en:'Agility Skin Stone', pt:'Pedra de Skin de Agilidade', de:'Agilit\u00e4t-Skin-Stein', es:'Piedra de Apariencia de Agilidad', fr:"Pierre d'Apparence d'Agilit\u00e9", ja:'\u30a2\u30b8\u30ea\u30c6\u30a3\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3' }
+      titles: { ru: "Камень облика ловкости", ko: "민첩 스킨 스톤", pl: "Kamień skórki zręczności", en:'Agility Skin Stone', pt:'Pedra de Skin de Agilidade', de:'Agilit\u00e4t-Skin-Stein', es:'Piedra de Apariencia de Agilidad', fr:"Pierre d'Apparence d'Agilit\u00e9", ja:'\u30a2\u30b8\u30ea\u30c6\u30a3\u30b9\u30ad\u30f3\u30b9\u30c8\u30fc\u30f3' }
     },
     'seers-orb': {
       img: 'seers-orb.webp', alt: "Seer's Orb",
-      titles: { en:"Seer's Orb", pt:'Orbe do Vidente', de:'Seher-Kugel', es:'Orbe del Vidente', fr:'Orbe du Voyant', ja:'\u5360\u3044\u5e2b\u306e\u30aa\u30fc\u30d6' }
+      titles: { ru: "Сфера провидца", ko: "예언자의 구슬", pl: "Kula wieszcza", en:"Seer's Orb", pt:'Orbe do Vidente', de:'Seher-Kugel', es:'Orbe del Vidente', fr:'Orbe du Voyant', ja:'\u5360\u3044\u5e2b\u306e\u30aa\u30fc\u30d6' }
     },
     'boxys-gift': {
       img: 'boxys-gift.webp', alt: "Boxy's Gift",
-      titles: { en:"Boxy's Gift", pt:'Presente do Boxy', de:'Boxys Geschenk', es:'Regalo de Boxy', fr:'Cadeau de Boxy', ja:'\u30dc\u30af\u30b7\u30fc\u306e\u30ae\u30d5\u30c8' }
+      titles: { ru: "Подарок Бокси", ko: "복시의 선물", pl: "Prezent od Boxy", en:"Boxy's Gift", pt:'Presente do Boxy', de:'Boxys Geschenk', es:'Regalo de Boxy', fr:'Cadeau de Boxy', ja:'\u30dc\u30af\u30b7\u30fc\u306e\u30ae\u30d5\u30c8' }
     },
     'realm-gift': {
       img: 'realm-gift.webp', alt: 'Realm Gift',
-      titles: { en:'Realm Gift', pt:'Presente do Reino', de:'Reich-Geschenk', es:'Regalo del Reino', fr:'Cadeau du Royaume', ja:'\u30ec\u30eb\u30e0\u30ae\u30d5\u30c8' }
+      titles: { ru: "Подарок королевства", ko: "왕국 선물", pl: "Prezent królestwa", en:'Realm Gift', pt:'Presente do Reino', de:'Reich-Geschenk', es:'Regalo del Reino', fr:'Cadeau du Royaume', ja:'\u30ec\u30eb\u30e0\u30ae\u30d5\u30c8' }
     },
     'summoning-sphere': {
       img: 'summoning-sphere.webp', alt: 'Summoning Sphere',
-      titles: { en:'Summoning Sphere', pt:'Esfera de Invoca\u00e7\u00e3o', de:'Beschw\u00f6rungssph\u00e4re', es:'Esfera de Invocaci\u00f3n', fr:"Sph\u00e8re d\u2019Invocation", ja:'\u53ec\u559a\u306e\u7403' }
+      titles: { ru: "Сфера призыва", ko: "소환 구체", pl: "Sfera przywołania", en:'Summoning Sphere', pt:'Esfera de Invoca\u00e7\u00e3o', de:'Beschw\u00f6rungssph\u00e4re', es:'Esfera de Invocaci\u00f3n', fr:"Sph\u00e8re d\u2019Invocation", ja:'\u53ec\u559a\u306e\u7403' }
     },
     gold: {
       img: 'gold.webp', alt: 'Gold',
-      titles: { en:'Gold', pt:'Ouro', de:'Gold', es:'Oro', fr:'Or', ja:'\u30b4\u30fc\u30eb\u30c9' }
+      titles: { ru: "Золото", ko: "골드", pl: "Złoto", en:'Gold', pt:'Ouro', de:'Gold', es:'Oro', fr:'Or', ja:'\u30b4\u30fc\u30eb\u30c9' }
     },
     'coin-of-luck': {
       img: 'coin-of-luck.webp', alt: 'Coin of Luck',
-      titles: { en:'Coin of Luck', pt:'Moeda da Sorte', de:'Glücksmünze', es:'Moneda de la Suerte', fr:'Pièce de Chance', ja:'運のコイン' }
+      titles: { ru: "Монета удачи", ko: "행운의 코인", pl: "Moneta szczęścia", en:'Coin of Luck', pt:'Moeda da Sorte', de:'Glücksmünze', es:'Moneda de la Suerte', fr:'Pièce de Chance', ja:'運のコイン' }
     }
   };
 
   // ─── PAGE TITLE ──────────────────────────────────────────
   var PAGE_TITLE = {
+    ru: "Ежедневные подарки в Hero Wars Alliance 2026 – Алешандре Геймс", ko: "Hero Wars Alliance 일일 무료 선물 2026 – 알렉산드리 게임즈", pl: "Darmowe codzienne prezenty w Hero Wars Alliance 2026 – Alexandre Games",
     en: 'Daily Gifts for Hero Wars Alliance 2026 - Alexandre Games',
     pt: 'Presentes Di\u00e1rios para Hero Wars Alliance 2026 - Alexandre Games',
     de: 'T\u00e4gliche Geschenke f\u00fcr Hero Wars Alliance 2026 - Alexandre Games',
@@ -110,6 +111,7 @@
   };
 
   var GAME_NAME = {
+    ru: "Hero Wars Alliance", ko: "Hero Wars Alliance", pl: "Hero Wars Alliance",
     en: 'Hero Wars Alliance',
     pt: 'Hero Wars Alliance',
     de: 'Hero Wars Alliance',
@@ -120,6 +122,108 @@
 
   // ─── UI TRANSLATIONS ────────────────────────────────────
   var UI = {
+    ru: {
+      date: "Дата",
+      gift: "Подарок",
+      copyCode: "Скопировать код",
+      copyDialogTitle: "Код скопирован!",
+      copyDialogPrompt: "Открыть магазин Hub, чтобы вставить код?",
+      openHubStore: "Открыть магазин Hub",
+      closeCopyDialog: "Закрыть",
+      codeCopied: "Код скопирован! Вставьте его в магазине Hub.",
+      copyFailed: "Не удалось скопировать. Выделите код и скопируйте вручную.",
+      hubCode: "Подарочный код Hub:",
+      specialMission: "Особая миссия",
+      specialTaskMission: "Миссия особого задания",
+      dailyMission: "Ежедневная миссия",
+      hubCaption: "Подарки Hero Wars Alliance Hub",
+      specialCaption: "Особые подарки",
+      dailyCaption: "Ежедневные подарки",
+      archiveCaption: "Архив истёкших кодов Hero Wars Alliance Hub",
+      archiveCode: "Код Hub",
+      archiveExpiry: "Срок действия",
+      archiveGifts: "Подарки",
+      archiveUndefined: "Не указан / 24 ч",
+      archiveToggle: "Показать или скрыть истёкшие коды",
+      expired: "(срок истёк)",
+      hubHow: "Как активировать код в HWA Hub",
+      hubStep1: "Перейдите по ссылке:",
+      hubStep2: "Откройте раздел <strong>Бонусы</strong>",
+      hubStep3: "Введите промокод и заберите награды",
+      hubExpiry24h: "Срок получения неизвестен или составляет 24 ч.",
+      hubExpiryUntil: "Подарок доступен до {date}.",
+      noteUntil: "Награда доступна до {date}.",
+      noteUntilLevel: "Награда доступна до {date}.\nДля игроков уровня {level} и выше.",
+      noteDaily: "Для игроков уровня {level} и выше. Подарок доступен 24 часа с момента официальной публикации!"
+    },
+    ko: {
+      date: "날짜",
+      gift: "선물",
+      copyCode: "코드 복사",
+      copyDialogTitle: "코드를 복사했습니다!",
+      copyDialogPrompt: "코드를 붙여넣을 허브 상점을 열까요?",
+      openHubStore: "허브 상점 열기",
+      closeCopyDialog: "닫기",
+      codeCopied: "코드를 복사했습니다. 허브 상점에 붙여넣으세요.",
+      copyFailed: "복사에 실패했습니다. 코드를 직접 선택해 복사하세요.",
+      hubCode: "허브 특별 선물 코드:",
+      specialMission: "특별 임무",
+      specialTaskMission: "특별 과제 임무",
+      dailyMission: "일일 임무",
+      hubCaption: "Hero Wars Alliance 허브 선물",
+      specialCaption: "특별 선물",
+      dailyCaption: "일일 선물",
+      archiveCaption: "Hero Wars Alliance 허브 만료 코드 목록",
+      archiveCode: "허브 코드",
+      archiveExpiry: "만료일",
+      archiveGifts: "선물",
+      archiveUndefined: "미정 / 24시간",
+      archiveToggle: "만료 코드 목록 펼치기 또는 접기",
+      expired: "(만료됨)",
+      hubHow: "HWA 허브 코드 사용법",
+      hubStep1: "링크를 여세요:",
+      hubStep2: "<strong>보너스</strong> 메뉴로 이동하세요",
+      hubStep3: "코드를 입력하고 보상을 받으세요",
+      hubExpiry24h: "수령 기한 미정 또는 24시간입니다.",
+      hubExpiryUntil: "선물 수령 기한: {date}.",
+      noteUntil: "보상 수령 기한: {date}.",
+      noteUntilLevel: "보상 수령 기한: {date}.\n레벨 {level} 이상부터 받을 수 있습니다.",
+      noteDaily: "레벨 {level} 이상부터 공식 공지 후 24시간 동안 받을 수 있습니다!"
+    },
+    pl: {
+      date: "Data",
+      gift: "Prezent",
+      copyCode: "Kopiuj kod",
+      copyDialogTitle: "Kod skopiowany!",
+      copyDialogPrompt: "Otworzyć sklep Hub, aby wkleić kod?",
+      openHubStore: "Otwórz sklep Hub",
+      closeCopyDialog: "Zamknij",
+      codeCopied: "Kod skopiowany! Wklej go w sklepie Hub.",
+      copyFailed: "Nie udało się skopiować. Zaznacz i skopiuj kod ręcznie.",
+      hubCode: "Kod specjalny Hub:",
+      specialMission: "Misja specjalna",
+      specialTaskMission: "Misja zadania specjalnego",
+      dailyMission: "Misja dnia",
+      hubCaption: "Prezenty w Hero Wars Alliance Hub",
+      specialCaption: "Prezenty specjalne",
+      dailyCaption: "Codzienne prezenty",
+      archiveCaption: "Wygasłe kody Hero Wars Alliance Hub",
+      archiveCode: "Kod Hub",
+      archiveExpiry: "Data ważności",
+      archiveGifts: "Prezenty",
+      archiveUndefined: "Nie podano / 24 godz.",
+      archiveToggle: "Pokaż lub ukryj wygasłe kody",
+      expired: "(wygasł)",
+      hubHow: "Jak użyć kodu w HWA Hub",
+      hubStep1: "Otwórz link:",
+      hubStep2: "Przejdź do sekcji <strong>Bonusy</strong>",
+      hubStep3: "Wpisz kod i odbierz nagrody",
+      hubExpiry24h: "Termin nieznany lub 24 godziny.",
+      hubExpiryUntil: "Prezent dostępny do {date}.",
+      noteUntil: "Nagroda dostępna do {date}.",
+      noteUntilLevel: "Nagroda dostępna do {date}.\nOd poziomu {level}.",
+      noteDaily: "Od poziomu {level}. Prezent jest dostępny przez 24 godziny od oficjalnej publikacji!"
+    },
     en: {
       date: 'Date', gift: 'Gift',
       copyCode: 'Copy code',
@@ -308,7 +412,7 @@
     }
   };
 
-  var LOCALES = { en:'en-US', pt:'pt-BR', de:'de-DE', es:'es-ES', fr:'fr-FR', ja:'ja-JP' };
+  var LOCALES = { en:'en-US', pt:'pt-BR', de:'de-DE', es:'es-ES', fr:'fr-FR', ja:'ja-JP', ru:'ru-RU', ko:'ko-KR', pl:'pl-PL' };
 
   // ─── UTILITY FUNCTIONS ───────────────────────────────────
 
@@ -386,6 +490,25 @@
 
   // ─── RENDER HELPERS ──────────────────────────────────────
 
+  var EXTRA_REWARD_NAMES = {
+    '1h-research-speedup': { ru: 'Ускорение исследований (1 ч)', ko: '연구 가속 1시간', pl: 'Przyspieszenie badań (1 godz.)' },
+    '1h-training-speedup': { ru: 'Ускорение обучения (1 ч)', ko: '훈련 가속 1시간', pl: 'Przyspieszenie szkolenia (1 godz.)' },
+    '1h-construction-speedup': { ru: 'Ускорение строительства (1 ч)', ko: '건설 가속 1시간', pl: 'Przyspieszenie budowy (1 godz.)' },
+    'random-resources-chest-100k': { ru: 'Сундук случайных ресурсов (100 000)', ko: '무작위 자원 상자 10만', pl: 'Skrzynia losowych zasobów (100 000)' },
+    'birthday-coin': { ru: 'Монета дня рождения', ko: '생일 코인', pl: 'Moneta urodzinowa' },
+    'sweet-treat': { ru: 'Сладкое угощение', ko: '달콤한 간식', pl: 'Słodki przysmak' },
+    'holiday-coin': { ru: 'Праздничная монета', ko: '축제 코인', pl: 'Moneta świąteczna' },
+    'titan-potion': { ru: 'Зелье титана', ko: '타이탄 물약', pl: 'Mikstura tytana' },
+    'elemental-sphere': { ru: 'Сфера стихий', ko: '원소 구체', pl: 'Sfera żywiołów' },
+    'haunted-coin': { ru: 'Призрачная монета', ko: '유령 코인', pl: 'Widmowa moneta' },
+    'artifact-coin': { ru: 'Монета артефакта', ko: '아티팩트 코인', pl: 'Moneta artefaktów' },
+    'small-skin-stone-chest': { ru: 'Малый сундук камней облика', ko: '소형 스킨 스톤 상자', pl: 'Mała skrzynia kamieni skórek' },
+    'big-exp-potion': { ru: 'Большое зелье опыта', ko: '대형 경험치 물약', pl: 'Duża mikstura doświadczenia' },
+    'titan-skin-stone': { ru: 'Камень облика титана', ko: '타이탄 스킨 스톤', pl: 'Kamień skórki tytana' },
+    'Hub lucky ball': { ru: 'Шар удачи Hub', ko: '허브 행운의 공', pl: 'Kula szczęścia Hub' },
+    'avatar': { ru: 'Аватар', ko: '아바타', pl: 'Awatar' }
+  };
+
   function resolveReward(raw) {
     var r = parseReward(raw);
     if (r.preset && PRESETS[r.preset]) {
@@ -398,7 +521,7 @@
         return {
           image: ALEXANDREGAMES_LOGO,
           alt: 'Alexandre Games',
-          titles: { en: alexandreGamesLabel },
+          titles: Object.assign({ en: alexandreGamesLabel }, EXTRA_REWARD_NAMES[alexandreGamesLabel]),
           qty: r.qty,
           qtyText: r.qtyText
         };
@@ -409,7 +532,7 @@
       return {
         image: IMG + r.preset + '.webp',
         alt: fallbackTitle,
-        titles: { en: fallbackTitle },
+        titles: Object.assign({ en: fallbackTitle }, EXTRA_REWARD_NAMES[r.preset]),
         qty: r.qty,
         qtyText: r.qtyText
       };
@@ -466,7 +589,7 @@
   function renderEntry(entry, txt, lang) {
     var captionKey = getCaptionKey(entry.type);
     var headerKey = getHeaderKey(entry.type);
-    var codeOrMission = entry.type === 'hub' ? entry.code : entry.mission;
+    var codeOrMission = entry.type === 'hub' ? (entry.codeLabels && entry.codeLabels[lang] || entry.code) : entry.mission;
     var rewardHeaders = '';
     var rewardCells = '';
     var i;
@@ -478,7 +601,7 @@
 
     var displayCode;
     if (entry.type === 'hub' && entry.expired) {
-      displayCode = escapeHtml(entry.code) + '<br>' + escapeHtml(txt.expired);
+      displayCode = escapeHtml(codeOrMission) + '<br>' + escapeHtml(txt.expired);
     } else {
       displayCode = escapeHtml(codeOrMission);
     }

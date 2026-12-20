@@ -154,7 +154,8 @@ window.HWA_GIFTS = [
     rewards:['energy x10', 'intelligence-skin-stone x350', 'strength-skin-stone x350', 'agility-skin-stone x350'] },
 
   
-  { date:'2026-10-31', type:'hub', code:'HALLOWEEN - Collect Haunted Coins and summon rare rewards at hub shop!', copyCode:'HALLOWEEN', note:'until|2026-11-05T01:00:00Z',
+  { date:'2026-10-31', type:'hub', code:'HALLOWEEN - Collect Haunted Coins and summon rare rewards at hub shop!', copyCode:'HALLOWEEN',
+    codeLabels:{ru:'HALLOWEEN — собирайте призрачные монеты и получайте редкие награды в магазине Hub!', ko:'HALLOWEEN — 유령 코인을 모아 허브 상점에서 희귀 보상을 소환하세요!', pl:'HALLOWEEN — zbieraj widmowe monety i zdobywaj rzadkie nagrody w sklepie Hub!'}, note:'until|2026-11-05T01:00:00Z',
     rewards:['haunted-coin x100'] },
  { date:'2026-10-31', type:'hub', code:'SPOOKYGIFT', note:'until|2026-11-23T01:00:00Z',
     rewards:['gold 1M', 'energy x300', 'large-skin-stone-chest x15'] },
