@@ -1,0 +1,524 @@
+{
+  "id": "faceless",
+  "name": "Faceless",
+  "gender": "male",
+  "role": ["mage", "control"],
+  "main_role": "Mage",
+  "position": "62",
+  "main_stat": "Intelligence",
+  "how_to_get_soul_stones": "Soul Chests, Soul Atrium, Friendship Shop, Guild Shop",
+  "pet_patronage": "Merlin, Mara, Axel, Biscuit, Khorus, Robin",
+  "sinergy": "K'arkh",
+  "basic_attack_formula": "(100% physical attack)",
+  "basic_attack": 31704,
+  "basic_attack_cooldown": "4.95s",
+  "stats": {
+    "intelligence": 17874,
+    "agility": 2882,
+    "strength": 2887,
+    "health": 741107,
+    "physical_attack": 31704,
+    "magic_attack": 129621,
+    "armor": 21330,
+    "magic_defense": 47713,
+    "dodge": 0,
+    "crit_hit_chance": 0,
+    "accuracy": 17874,
+    "crit_resistance": 17874,
+    "vampirism": 0,
+    "magic_penetration": 40801,
+    "armor_penetration": 0,
+    "power": 218440
+  },
+  "skills": [
+    {
+      "id": 1,
+      "variant": "base",
+      "level": 130,
+      "name": "Doppelganger",
+      "type": ["ultimate", "white"],
+      "damage_formula": "Copied skill level: 260 (2 * level)",
+      "scales_with": [],
+      "copied_skill_level": 260,
+      "description": "Faceless takes the form of the last ally or enemy to cast an ultimate and casts that hero's ultimate himself.",
+      "ascension": {
+        "rank": "II",
+        "name": "Imprint of Power",
+        "description": "Enemy ultimates grant Faceless bonus energy.",
+        "initial": {
+          "bonus_energy": 50
+        },
+        "upgrades": [
+          {
+            "level": 1,
+            "bonus_energy": 70,
+            "costs": {
+              "ascension_dust": 200,
+              "gold": 1450000
+            }
+          },
+          {
+            "level": 2,
+            "bonus_energy": 100,
+            "costs": {
+              "ascension_dust": 300,
+              "gold": 2900000
+            }
+          },
+          {
+            "level": 3,
+            "bonus_energy": 100,
+            "description": "During Doppelganger, Faceless gains Physical Attack equal to his Magic Attack and Armor Penetration equal to his Magic Penetration.",
+            "costs": {
+              "ascension_dust": 750,
+              "gold": 4350000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "variant": "base",
+      "level": 130,
+      "name": "Power Throw",
+      "type": ["periodic", "green"],
+      "damage_formula": "Damage: 40,836 (30% magic attack + 15 * level)",
+      "scales_with": ["Magic Attack"],
+      "damage": 40836,
+      "cooldown_seconds": 13,
+      "cooldown_with_merlin_seconds": 8.67,
+      "stun_duration_seconds": 2,
+      "description": "Faceless lifts the closest opponent and drops them in the middle of their team. The impact damages nearby enemies and stuns them for 2 seconds. Opponents above level 130 are less likely to be stunned."
+    },
+    {
+      "id": 3,
+      "variant": "base",
+      "level": 130,
+      "name": "Arc Lightning",
+      "type": ["periodic", "blue"],
+      "damage_formula": "Damage: 44,036 (30% magic attack + 45 * level - 700). Physical Attack reduction: 15,045 (9.2% magic attack + 24 * level)",
+      "scales_with": ["Magic Attack"],
+      "damage": 44036,
+      "targets": 3,
+      "physical_attack_reduction": 15045,
+      "duration_seconds": 4,
+      "cooldown_seconds": 12,
+      "cooldown_with_merlin_seconds": 8,
+      "description": "A magic projectile bounces between enemies, damaging up to three targets and reducing their Physical Attack for 4 seconds.",
+      "ascension": {
+        "rank": "V",
+        "name": "Infinite Arc",
+        "description": "Arc Lightning gains extra bounces that each target a random opponent.",
+        "initial": {
+          "additional_bounces": 3
+        },
+        "upgrades": [
+          {
+            "level": 1,
+            "additional_bounces": 5,
+            "costs": {
+              "ascension_shard": 200,
+              "gold": 1750000
+            }
+          },
+          {
+            "level": 2,
+            "additional_bounces": 7,
+            "costs": {
+              "ascension_shard": 300,
+              "gold": 3500000
+            }
+          },
+          {
+            "level": 3,
+            "additional_bounces": 7,
+            "additional_magic_damage_per_bounce": 12055,
+            "damage_formula": "Damage increase per bounce: 12,055 (9.3% magic attack)",
+            "costs": {
+              "ascension_shard": 750,
+              "gold": 5250000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "variant": "base",
+      "level": 130,
+      "name": "Spell Expert",
+      "type": ["passive", "violet"],
+      "damage_formula": "Magic Defense bonus: 14,915 (9.2% magic attack + 23 * level)",
+      "scales_with": ["Magic Attack"],
+      "magic_defense_bonus": 14915,
+      "description": "Faceless passively grants additional Magic Defense to his team."
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Hermit's Shroud",
+      "stats": {
+        "magic_penetration": 50190,
+        "power": 12547
+      },
+      "costs": {
+        "absolute_artifact_essence": 1635,
+        "flawless_artifact_essence": 1199,
+        "chaos_core": 121
+      }
+    },
+    {
+      "name": "Manuscript of the Void",
+      "stats": {
+        "magic_attack": 8364,
+        "magic_penetration": 16731,
+        "power": 12547
+      },
+      "costs": {
+        "absolute_artifact_scroll": 1635,
+        "flawless_artifact_scroll": 1199,
+        "chaos_core": 121
+      }
+    },
+    {
+      "name": "Ring of Intelligence",
+      "stats": {
+        "intelligence": 6249,
+        "power": 17184
+      },
+      "costs": {
+        "absolute_artifact_metal": 1635,
+        "flawless_artifact_metal": 1199,
+        "chaos_core": 121
+      }
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default Skin",
+      "stats": {
+        "intelligence": 1365,
+        "power": 3753
+      },
+      "costs": {
+        "intelligence_skin_stone": 30825
+      }
+    },
+    {
+      "name": "Stellar Skin",
+      "stats": {
+        "magic_attack": 10650,
+        "power": 5325
+      },
+      "costs": {
+        "intelligence_skin_stone": 55410
+      }
+    },
+    {
+      "name": "Masquerade Skin",
+      "stats": {
+        "health": 106645,
+        "power": 5332
+      },
+      "costs": {
+        "intelligence_skin_stone": 55410
+      }
+    },
+    {
+      "name": "Solar Skin",
+      "stats": {
+        "magic_attack": 10650,
+        "power": 5325
+      },
+      "costs": {
+        "intelligence_skin_stone": 55410
+      }
+    },
+    {
+      "name": "Demonic Skin",
+      "stats": {
+        "armor": 10650,
+        "power": 5325
+      },
+      "costs": {
+        "intelligence_skin_stone": 55410
+      }
+    },
+    {
+      "name": "Spring Skin",
+      "stats": {
+        "health": 213290,
+        "power": 10664
+      }
+    }
+  ],
+  "glyphs": [
+    {
+      "name": "Health Glyph",
+      "stats": {
+        "health": 62200,
+        "power": 3110
+      },
+      "costs": {
+        "great_enchantment_rune": 438,
+        "gold": 4190900,
+        "emeralds": 43750
+      }
+    },
+    {
+      "name": "Intelligence Glyph",
+      "stats": {
+        "intelligence": 1135,
+        "power": 3121
+      },
+      "costs": {
+        "great_enchantment_rune": 438,
+        "gold": 4190900,
+        "emeralds": 43750
+      }
+    },
+    {
+      "name": "Physical attack Glyph",
+      "stats": {
+        "physical_attack": 4340,
+        "power": 3255
+      },
+      "costs": {
+        "great_enchantment_rune": 438,
+        "gold": 4190900,
+        "emeralds": 43750
+      }
+    },
+    {
+      "name": "Magic attack Glyph",
+      "stats": {
+        "magic_attack": 6500,
+        "power": 3250
+      },
+      "costs": {
+        "great_enchantment_rune": 438,
+        "gold": 4190900,
+        "emeralds": 43750
+      }
+    },
+    {
+      "name": "Magic penetration Glyph",
+      "stats": {
+        "magic_penetration": 6500,
+        "power": 3250
+      },
+      "costs": {
+        "great_enchantment_rune": 438,
+        "gold": 4190900,
+        "emeralds": 43750
+      }
+    }
+  ],
+  "ascension": {
+    "I": {
+      "stats": {
+        "health": 7000,
+        "intelligence": 230,
+        "magic_attack": 540,
+        "magic_defense": 690,
+        "magic_penetration": 1090,
+        "armor": 200,
+        "power": 2242
+      },
+      "costs": {
+        "intelligence_crystal": 2275,
+        "star_mana": 5420,
+        "gold": 1650000
+      }
+    },
+    "II": {
+      "stats": {
+        "health": 12250,
+        "intelligence": 315,
+        "magic_attack": 1070,
+        "magic_defense": 490,
+        "magic_penetration": 1570,
+        "armor": 910,
+        "power": 3498
+      },
+      "costs": {
+        "intelligence_crystal": 1950,
+        "vibrant_intelligence_crystal": 1150,
+        "star_mana": 9160,
+        "ascension_dust": 1250,
+        "gold": 14475000
+      }
+    },
+    "III": {
+      "stats": {
+        "health": 19500,
+        "intelligence": 495,
+        "magic_attack": 1690,
+        "magic_defense": 1420,
+        "magic_penetration": 2450,
+        "armor": 780,
+        "power": 5506
+      },
+      "costs": {
+        "vibrant_intelligence_crystal": 2375,
+        "wisdom_insignia": 1175,
+        "star_mana": 20200,
+        "gold": 12400000
+      }
+    },
+    "IV": {
+      "stats": {
+        "health": 23750,
+        "intelligence": 560,
+        "magic_attack": 2160,
+        "magic_defense": 1000,
+        "magic_penetration": 2800,
+        "armor": 1570,
+        "power": 6492
+      },
+      "costs": {
+        "vibrant_intelligence_crystal": 475,
+        "radiant_intelligence_crystal": 1460,
+        "wisdom_insignia": 1220,
+        "greater_wisdom_insignia": 235,
+        "star_mana": 42540,
+        "gold": 21600000
+      }
+    },
+    "V": {
+      "stats": {
+        "health": 26750,
+        "intelligence": 610,
+        "magic_attack": 2450,
+        "magic_defense": 1730,
+        "magic_penetration": 3130,
+        "armor": 1170,
+        "power": 7255
+      },
+      "costs": {
+        "radiant_intelligence_crystal": 1925,
+        "greater_wisdom_insignia": 1925,
+        "star_mana": 80180,
+        "ascension_shard": 1250,
+        "gold": 48800000
+      }
+    },
+    "I-V": {
+      "stats": {
+        "health": 89250,
+        "intelligence": 2210,
+        "magic_attack": 7910,
+        "magic_defense": 5330,
+        "magic_penetration": 11040,
+        "armor": 4630,
+        "power": 24995
+      },
+      "costs": {
+        "intelligence_crystal": 4225,
+        "vibrant_intelligence_crystal": 4000,
+        "radiant_intelligence_crystal": 3385,
+        "wisdom_insignia": 2395,
+        "greater_wisdom_insignia": 2160,
+        "star_mana": 157500,
+        "ascension_dust": 1250,
+        "ascension_shard": 1250,
+        "gold": 98925000
+      }
+    }
+  },
+  "equipment": {
+    "stats": {
+      "health": 114742,
+      "intelligence": 3281,
+      "agility": 658,
+      "strength": 658,
+      "physical_attack": 3676,
+      "magic_attack": 21391,
+      "magic_defense": 5580,
+      "magic_penetration": 3040,
+      "power": 36141
+    }
+  },
+  "tree_of_wisdom": {
+    "stats": {
+      "health": 39000,
+      "magic_attack": 10534,
+      "magic_defense": 4014,
+      "magic_penetration": 3490,
+      "armor": 3168,
+      "power": 12553
+    },
+    "costs": {
+      "eternal_seed": 586,
+      "ancient_wisdom_crystal": 47400
+    }
+  },
+  "miscellaneous": {
+    "levels": {
+      "stats": {
+        "intelligence": 2860,
+        "agility": 1820,
+        "strength": 1820,
+        "power": 17875
+      },
+      "costs": {
+        "huge_exp_potion": 483,
+        "faceless_soul_stone": 630
+      }
+    },
+    "gift_of_the_elements": {
+      "stats": {
+        "intelligence": 720,
+        "agility": 360,
+        "strength": 360,
+        "power": 3960
+      },
+      "costs": {
+        "spark_of_power": 65150,
+        "gold": 7927500
+      }
+    }
+  },
+  "arena_defense": {
+    "hero_popularity_rank": 60,
+    "hero_usage_percent": 0.18,
+    "most_used_teams": [
+      {
+        "popularity_rank": "100+",
+        "usage_percent": 0.01,
+        "team_count": 2,
+        "team_pet": "Axel",
+        "heroes": ["Martha", "Faceless", "Jorgen", "K'arkh", "Astaroth"]
+      },
+      {
+        "popularity_rank": "100+",
+        "usage_percent": 0.01,
+        "team_count": 2,
+        "team_pet": "Axel",
+        "heroes": ["Faceless", "Folio", "Jorgen", "Celeste", "Astaroth"]
+      },
+      {
+        "popularity_rank": "100+",
+        "usage_percent": 0.01,
+        "team_count": 2,
+        "team_pet": "Axel",
+        "heroes": ["Thea", "Faceless", "Dante", "Yasmine", "Astaroth"]
+      },
+      {
+        "popularity_rank": "100+",
+        "usage_percent": 0.01,
+        "team_count": 2,
+        "team_pet": "Axel",
+        "heroes": ["Phobos", "Faceless", "Iris", "Morrigan", "Corvus"]
+      },
+      {
+        "popularity_rank": "100+",
+        "usage_percent": 0.01,
+        "team_count": 1,
+        "team_pet": "Khorus",
+        "heroes": ["Faceless", "Jorgen", "Arachne", "Maya", "Corvus"]
+      }
+    ]
+  }
+}
