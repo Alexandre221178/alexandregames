@@ -223,27 +223,27 @@ document.addEventListener('DOMContentLoaded', () => {
         </button>
         <div class="language-dropdown-content">
             <a href="#" class="lang-option" data-lang="pt">
-                <img src="${nav09Flags}flag-brazil-32x32.png" alt="Brazil flag" title="Brazil flag" style="width:24px;height:16px">
+                <img src="${nav09Flags}flag-brazil-32x32.png" alt="브라질 국기" title="브라질 국기" style="width:24px;height:16px">
                 <strong>PT</strong>
             </a>
             <a href="#" class="lang-option" data-lang="en">
-                <img src="${nav09Flags}flag-usa-32x32.png" alt="USA flag" title="USA flag" style="width:24px;height:16px">
+                <img src="${nav09Flags}flag-usa-32x32.png" alt="미국 국기" title="미국 국기" style="width:24px;height:16px">
                 <strong>EN</strong>
             </a>
             <a href="#" class="lang-option" data-lang="es">
-                <img src="${nav09Flags}flag-spain-32x32.png" alt="Spain flag" title="Spain flag" style="width:24px;height:16px">
+                <img src="${nav09Flags}flag-spain-32x32.png" alt="스페인 국기" title="스페인 국기" style="width:24px;height:16px">
                 <strong>ES</strong>
             </a>
             <a href="#" class="lang-option" data-lang="de">
-                <img src="${nav09Flags}flag-germany-32x32.png" alt="Germany flag" title="Germany flag" style="width:24px;height:16px">
+                <img src="${nav09Flags}flag-germany-32x32.png" alt="독일 국기" title="독일 국기" style="width:24px;height:16px">
                 <strong>DE</strong>
             </a>
             <a href="#" class="lang-option" data-lang="fr">
-                <img src="${nav09Flags}flag-france-32x32.png" alt="France flag" title="France flag" style="width:24px;height:16px">
+                <img src="${nav09Flags}flag-france-32x32.png" alt="프랑스 국기" title="프랑스 국기" style="width:24px;height:16px">
                 <strong>FR</strong>
             </a>
             <a href="#" class="lang-option" data-lang="ja">
-                <img src="${nav09Flags}flag-japan-32x32.png" alt="Japan flag" title="Japan flag" style="width:24px;height:16px">
+                <img src="${nav09Flags}flag-japan-32x32.png" alt="일본 국기" title="일본 국기" style="width:24px;height:16px">
                 <strong>JA</strong>
             </a>
             <a href="#" class="lang-option" data-lang="ru" lang="ru" title="Русский">

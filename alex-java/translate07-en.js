@@ -1,12 +1,25 @@
 (function (window, document) {
     'use strict';
 
-    var LOCAL_PAGE_LANGUAGES = ['de', 'fr', 'pt', 'es', 'ja'];
+    var LOCAL_PAGE_LANGUAGES = ['de', 'fr', 'pt', 'es', 'ja', 'ru', 'ko', 'pl', 'en'];
     var googleTranslateLoading = false;
     var googleTranslateTargetLanguage = '';
     var googleTranslateRequest = 0;
 
+    var notices = {
+        ru: ['Не удалось загрузить переводчик. Попробуйте ещё раз.', 'Эта страница уже на вашем языке.'],
+        ko: ['번역기를 불러오지 못했습니다. 다시 시도해 주세요.', '이미 사용 중인 언어로 표시된 페이지입니다.'],
+        pl: ['Nie udało się załadować tłumacza. Spróbuj ponownie.', 'Ta strona jest już w Twoim języku.']
+    }[getPageLanguage()] || ['The translator could not be loaded. Please try again.', 'This page is already in your language.'];
+
     var languageMessages = {
+        en: {
+            local: 'This page is available in English. Open the English version?',
+            google: 'Translate this page into English?',
+            open: 'Open',
+            translate: 'Translate',
+            close: 'Not now'
+        },
         de: {
             local: 'Diese Seite ist auf Deutsch verfügbar. Möchten Sie die deutsche Version öffnen?',
             google: 'Möchten Sie diese Seite ins Deutsche übersetzen?',
@@ -173,7 +186,7 @@
                 applyTranslation(language, attemptsLeft - 1);
             }, 250);
         } else {
-            showNotice('The translator could not be loaded. Please try again.');
+            showNotice(notices[0]);
         }
     }
 
@@ -199,7 +212,7 @@
             applyTranslation(language, 60);
         } catch (error) {
             googleTranslateLoading = false;
-            showNotice('The translator could not be loaded. Please try again.');
+            showNotice(notices[0]);
         }
     }
 
@@ -224,7 +237,7 @@
         if (staleScript && staleScript.parentNode) {
             staleScript.parentNode.removeChild(staleScript);
         }
-        showNotice('The translator could not be loaded. Please try again.');
+        showNotice(notices[0]);
     }
 
     function startGoogleTranslation(language) {
@@ -266,7 +279,7 @@
             script.onerror = function () {
                 googleTranslateLoading = false;
                 if (script.parentNode) script.parentNode.removeChild(script);
-                showNotice('The translator could not be loaded. Please try again.');
+                showNotice(notices[0]);
             };
             document.body.appendChild(script);
             return;
@@ -294,7 +307,7 @@
         var action = getLanguageAction(requestedLanguage);
 
         if (action.type === 'none') {
-            showNotice('This page is already in your language.');
+            showNotice(notices[1]);
             return;
         }
 
