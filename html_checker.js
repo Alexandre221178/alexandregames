@@ -6,8 +6,21 @@ const ROOT_DIR = __dirname;
 const EXPECTED_LANGS_GLOBAL = new Set(['en', 'pt', 'ja', 'es', 'fr', 'de', 'x-default']);
 const EXPECTED_LANGS_BILINGUAL = new Set(['en', 'pt', 'x-default']);
 const EXPECTED_LANGS_ENGLISH_ONLY = new Set(['en', 'x-default']);
-const VALID_LANGUAGE_CODES = ['en', 'pt', 'de', 'es', 'fr', 'ja'];
+const VALID_LANGUAGE_CODES = [...EXPECTED_LANGS_GLOBAL].filter(code => code !== 'x-default').concat('ru', 'ko', 'pl');
 const VALID_HREFLANGS = [...VALID_LANGUAGE_CODES, 'x-default'];
+const EXPECTED_LANGS_NAV09 = new Set(VALID_HREFLANGS);
+
+// Faixas editoriais, não limites do Google. O corte depende da largura exibida.
+const defaultSeo = { titleMax: 70, minDesc: 120, maxDesc: 160 };
+const seoByLang = {
+    ru: defaultSeo,
+    pl: defaultSeo,
+    de: { ...defaultSeo, titleMax: 75, maxDesc: 165 },
+    fr: { ...defaultSeo, titleMax: 75, maxDesc: 165 },
+    ja: { titleMax: 40, minDesc: 65, maxDesc: 120 },
+    ko: { titleMax: 45, minDesc: 60, maxDesc: 105 }
+};
+
 const HERO_WARS_LANG_URL_EXCEPTIONS = new Set([
     'hero-wars-alliance/events-tips-hwa/dorian-skin-plus-charisma-shop.html',
     'hero-wars-alliance/events-tips-hwa/electra-skin-plus-charisma-shop.html',
@@ -79,14 +92,8 @@ function hrefMatchesLanguagePage(href, lang) {
 }
 
 function expectedCanonicalLanguageForHtmlLang(lang) {
-    const normalizedLang = (lang || '').toLowerCase().replace('_', '-');
-    if (normalizedLang === 'pt' || normalizedLang === 'pt-br') {
-        return 'pt';
-    }
-    if (VALID_LANGUAGE_CODES.includes(normalizedLang)) {
-        return normalizedLang;
-    }
-    return '';
+    const code = (lang || '').trim().toLowerCase().split(/[-_]/)[0];
+    return VALID_LANGUAGE_CODES.includes(code) ? code : '';
 }
 
 function hasMultilingualAlternates(hreflangs) {
@@ -151,6 +158,8 @@ function checkFile(filePath) {
                             );
 
         // Verificar <title>
+        const pageLang = expectedCanonicalLanguageForHtmlLang($('html').attr('lang')) || getTrailingLanguageCode(path.basename(filePath));
+        const { titleMax, minDesc, maxDesc } = seoByLang[pageLang] || defaultSeo;
         const titleElements = $('title');
         if (titleElements.length === 0) {
             issues.push('Faltando: <title>');
@@ -159,13 +168,6 @@ function checkFile(filePath) {
         } else if (!titleText) {
             issues.push('Vazio: <title>');
         } else {
-            const lang = $('html').attr('lang') || 'en';
-            let titleMax = 70; // default for EN, PT, ES
-            if (['de', 'fr'].includes(lang)) {
-                titleMax = 75;
-            } else if (lang === 'ja') {
-                titleMax = 40;
-            }
             if (titleText.length > titleMax) {
                 issues.push(`Title muito longo: ${titleText.length} caracteres (máximo ${titleMax})`);
             }
@@ -197,15 +199,6 @@ function checkFile(filePath) {
         const descMeta = $('meta[name="description"]');
         if (descMeta.length > 0) {
             const descContent = descMeta.attr('content') || '';
-            const lang = $('html').attr('lang') || 'en';
-            let minDesc = 120;
-            let maxDesc = 160;
-            if (['de', 'fr'].includes(lang)) {
-                maxDesc = 165;
-            } else if (lang === 'ja') {
-                minDesc = 65;
-                maxDesc = 120;
-            }
             if (descContent.length < minDesc) {
                 issues.push(`Descrição muito curta: ${descContent.length} caracteres (mínimo ${minDesc})`);
             } else if (descContent.length > maxDesc) {
@@ -225,7 +218,11 @@ function checkFile(filePath) {
             }
         });
         const hasNav = navScripts.length > 0;
-        if (hasNav && navScripts.some(src => src.includes('nav13-global'))) {
+        const hasNav09 = navScripts.some(src => src.includes('nav09-global'));
+        const hasNav13 = navScripts.some(src => src.includes('nav13-global'));
+        if (hasNav09) {
+            expectedLangs = EXPECTED_LANGS_NAV09;
+        } else if (hasNav13) {
             expectedLangs = EXPECTED_LANGS_GLOBAL;
         } else if (hasNav && (navScripts.some(src => src.includes('nav13-en-v2.js') || src.includes('nav13-pt-v2.js')))) {
             expectedLangs = EXPECTED_LANGS_BILINGUAL;
@@ -299,8 +296,8 @@ function checkFile(filePath) {
             }
         }
 
-        // Verificar canonical e hreflangs apenas para páginas com nav13-global
-        if (hasNav && navScripts.some(src => src.includes('nav13-global'))) {
+        // Verificar canonical e hreflangs nos dois menus globais
+        if (hasNav09 || hasNav13) {
             // Verificar canonical
             const canonical = $('link[rel="canonical"]');
             if (canonical.length === 0) {
@@ -586,7 +583,7 @@ function checkJsFile(filePath) {
         
         // Procurar por padrões de links nos arquivos de dados JS
         // Padrão: en: "../../caminho/arquivo.html"
-        const linkPattern = /(en|pt|de|es|fr|ja):\s*"([^"]+)"/g;
+        const linkPattern = /\b(en|pt|de|es|fr|ja|ru|ko|pl):\s*"([^"]+)"/g;
         let match;
         
         while ((match = linkPattern.exec(content)) !== null) {
