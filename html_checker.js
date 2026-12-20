@@ -393,7 +393,7 @@ function checkFile(filePath) {
         $('link[href]').each((i, elem) => {
             const href = $(elem).attr('href');
             if (href && !href.startsWith('http') && !href.startsWith('#') && !href.startsWith('mailto:')) {
-                const decodedHref = decodeURIComponent(href);
+                const decodedHref = decodeURIComponent(href.split('#')[0].split('?')[0]);
                 const fullPath = decodedHref.startsWith('/') ? path.resolve(ROOT_DIR, decodedHref.slice(1)) : path.resolve(path.dirname(filePath), decodedHref);
                 if (!fs.existsSync(fullPath)) {
                     issues.push(`Link quebrado (link): ${href}`);
@@ -405,7 +405,7 @@ function checkFile(filePath) {
         $('script[src]').each((i, elem) => {
             const src = $(elem).attr('src');
             if (src && !src.startsWith('http') && !src.startsWith('#') && !src.startsWith('mailto:')) {
-                const decodedSrc = decodeURIComponent(src);
+                const decodedSrc = decodeURIComponent(src.split('#')[0].split('?')[0]);
                 const fullPath = decodedSrc.startsWith('/') ? path.resolve(ROOT_DIR, decodedSrc.slice(1)) : path.resolve(path.dirname(filePath), decodedSrc);
                 if (!fs.existsSync(fullPath)) {
                     issues.push(`Script quebrado: ${src}`);
@@ -524,6 +524,12 @@ function checkJsFile(filePath) {
             'hero-wars-dominion-era/home/hwde-carousel-menu.js'
         ];
         const isSpecificFile = specificFiles.some(specific => filePath.includes(specific));
+        const relativeFile = path.relative(ROOT_DIR, filePath).split(path.sep).join('/');
+        const isAllianceCalendar = relativeFile === 'hero-wars-alliance/menu-hwa/calendar-hwa-data.js';
+        // The weekly entries store paths relative to the image directory.
+        const weeklyImagePrefix = isAllianceCalendar
+            ? content.match(/\bimage\s*:\s*['"]([^'"]+)['"]\s*\+\s*week\.image\b/)?.[1]
+            : undefined;
         
         if (isSpecificFile) {
             // Verificações específicas para links e imagens
@@ -541,7 +547,7 @@ function checkJsFile(filePath) {
             }
             
             // Verificar imagens
-            while ((match = imagePattern.exec(content)) !== null) {
+            while (!isAllianceCalendar && (match = imagePattern.exec(content)) !== null) {
                 const img = match[1];
                 if (img && img.trim() !== '' && 
                     !img.startsWith('../../') &&
@@ -557,6 +563,19 @@ function checkJsFile(filePath) {
         let matchImg;
         while ((matchImg = imagePatternAll.exec(content)) !== null) {
             const img = matchImg[1];
+            if (isAllianceCalendar && img && !/^https?:\/\//i.test(img)) {
+                if (img === weeklyImagePrefix && /^\s*\+\s*week\.image\b/.test(content.slice(imagePatternAll.lastIndex))) {
+                    continue;
+                }
+                const imagePath = decodeURIComponent(img.split('#')[0].split('?')[0]);
+                const fullPath = imagePath.startsWith('/')
+                    ? path.resolve(ROOT_DIR, imagePath.slice(1))
+                    : path.resolve(path.dirname(filePath), weeklyImagePrefix && !imagePath.startsWith('.') ? weeklyImagePrefix + imagePath : imagePath);
+                if (!fs.existsSync(fullPath) || !fs.statSync(fullPath).isFile()) {
+                    issues.push(`Imagem quebrada: ${img}`);
+                }
+                continue;
+            }
             if (img && img.trim() !== '' && 
                 !img.startsWith('../../') && !img.startsWith('http') &&
                 !img.startsWith('/hero-wars-alliance') &&
