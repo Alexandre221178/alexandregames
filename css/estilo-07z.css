@@ -1088,6 +1088,38 @@ section p{
     margin: 0;
 }
 
+.heroes-guide-page .img-menuguide strong {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+@media (width > 768px) {
+    .heroes-guide-page > .container {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .heroes-guide-page > .container-fixo {
+        flex-shrink: 0;
+        padding-inline: 10px;
+        margin-right: 0;
+    }
+
+    .heroes-guide-page #menu-container {
+        width: 100%;
+    }
+
+    .heroes-guide-page .img-menuguide a {
+        font-size: clamp(16px, 1.7vw, 22px);
+    }
+}
+
+@media (768px < width <= 1000px) {
+    .heroes-guide-page .heroes-guide-menu {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
      /* imagens do menu guia de heróis */    
 .img-home{
     width: 100%;
