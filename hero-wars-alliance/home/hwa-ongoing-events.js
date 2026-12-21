@@ -1,52 +1,6 @@
 (function(){
   // Active guides shown below the main calendar - carousel.
   var slides = [
-{
-  link: "/hero-wars-alliance/event-hwa/balance-of-power-event-group-en.html",
-  src500: "/hero-wars-alliance/images/events/balance-of-power/balance-of-power-event-group-500px.webp",
-  src400: "/hero-wars-alliance/images/events/balance-of-power/balance-of-power-event-group-400px.webp",
-  alt: "Balance of Power Guide for Hero Wars Alliance",
-  title: "Balance of Power Event Group for Hero Wars Alliance",
-  strong: "Guide: Balance of Power Event Group- Hero Wars Alliance",
-  updated: "Updated: December, 2026."
-},
-{
-  link: "/hero-wars-alliance/event-hwa/balance-of-power-defiant-edge-en.html",
-  src500: "/hero-wars-alliance/images/events/balance-of-power/defiant-edge-500px.webp",
-  src400: "/hero-wars-alliance/images/events/balance-of-power/defiant-edge-400px.webp",
-  alt: "Defiant Edge Guide for Hero Wars Alliance",
-  title: "Defiant Edge Guide for Hero Wars Alliance",
-  strong: "Guide: Defiant Edge - Hero Wars Alliance",
-updated: "Updated: December, 2026."
-},
-{
-  link: "/hero-wars-alliance/event-hwa/balance-of-power-gear-and-glory-en.html",
-  src500: "/hero-wars-alliance/images/events/balance-of-power/gear-and-glory-500px.webp",
-  src400: "/hero-wars-alliance/images/events/balance-of-power/gear-and-glory-400px.webp",
-  alt: "Gear and Glory Guide for Hero Wars Alliance",
-  title: "Gear and Glory Guide for Hero Wars Alliance",
-  strong: "Guide: Gear and Glory - Hero Wars Alliance",
-updated: "Updated: December, 2026."
-},
-{
-  link: "/hero-wars-alliance/event-hwa/balance-of-power-unbroken-bond-en.html",
-  src500: "/hero-wars-alliance/images/events/balance-of-power/unbroken-bond-500px.webp",
-  src400: "/hero-wars-alliance/images/events/balance-of-power/unbroken-bond-400px.webp",
-  alt: "Unbroken Bond Guide for Hero Wars Alliance",
-  title: "Unbroken Bond Guide for Hero Wars Alliance",
-  strong: "Guide: Unbroken Bond - Hero Wars Alliance",
-updated: "Updated: December, 2026."
-},
-{
-  link: "/hero-wars-alliance/events-tips-hwa/sanctum-of-balance-shop-en.html",
-  src500: "/hero-wars-alliance/images/events-tips-hwa/sanctum-of-balance-shop/sanctum-of-balance-shop-500px.webp",
-  src400: "/hero-wars-alliance/images/events-tips-hwa/sanctum-of-balance-shop/sanctum-of-balance-shop-400px.webp",
-  alt: "Sanctum of Balance Shop Guide for Hero Wars Alliance",
-  title: "Sanctum of Balance Shop for Hero Wars Alliance",
-  strong: "Guide: Sanctum of Balance Shop - Hero Wars Alliance",
-updated: "Updated: November, 2026."
-},
-
 
      {
       link: "/hero-wars-alliance/event-hwa/ascendant-glory-trial-of-legends-en.html",
@@ -57,7 +11,6 @@ updated: "Updated: November, 2026."
       strong: "Trial of Legends Event Guide",
       updated: "Updated: December, 2026."
     },
-
     
     {
       link: "/hero-wars-alliance/event-hwa/ascendant-glory-rising-legend-en.html",
@@ -95,19 +48,10 @@ updated: "Updated: November, 2026."
       alt: "Ascendant Glory Event Group Guide for Hero Wars Alliance",
       title: "Ascendant Glory Event Group Guide for Hero Wars Alliance",
       strong: "Ascendant Glory Event Group Guide",
-      updated: "Updated: November, 2026."
+      updated: "Updated: December, 2026."
     },
     
-    {
-      link: "/hero-wars-alliance/event-hwa/season-adventure-shop-en.html",
-      src500: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-500px.webp",
-      src400: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-400px.webp",
-      alt: "Valdur Season Adventure Shop",
-      title: "Valdur Season Adventure Shop Guide",
-      strong: "Valdur Season Adventure Shop Guide",
-      updated: "Updated: December 4, 2026."
-    },
-
+   
     
 {
       link: "/hero-wars-alliance/guide/talisman-guide-hwa-en.html",
@@ -120,7 +64,18 @@ updated: "Updated: November, 2026."
     },
 
 
-//#############################################    
+//#############################################   
+/* 
+ {
+      link: "/hero-wars-alliance/event-hwa/season-adventure-shop-en.html",
+      src500: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-500px.webp",
+      src400: "/hero-wars-alliance/images/events-tips-hwa/season-adventure-shop/season-wallpaper-400px.webp",
+      alt: "Valdur Season Adventure Shop",
+      title: "Valdur Season Adventure Shop Guide",
+      strong: "Valdur Season Adventure Shop Guide",
+      updated: "Updated: December 4, 2026."
+    },
+
 
 {
       link: "/hero-wars-alliance/guide/relic-guide-en.html",
@@ -142,9 +97,8 @@ updated: "Updated: November, 2026."
     },
 
 
-
-
-    //#############################################
+*/
+//#############################################
     
    
     
