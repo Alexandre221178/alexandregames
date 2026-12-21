@@ -132,7 +132,85 @@
     'Choose the titan-upgrade-costs.json file from this calculator.': 'この計算ツールの titan-upgrade-costs.json ファイルを選んでください。',
     'Upgrade data could not be loaded. Select the local data file to continue.': '育成データを読み込めませんでした。続けるには、ローカルのデータファイルを選んでください。'
   };
-  const translations = { pt: portuguese, de: german, fr: french, es: spanish, ja: japanese }[language];
+  const russian = {
+    'Use Titan Potions or pay the emerald price for the same level range.': 'Используйте зелья титанов или заплатите изумрудами за тот же диапазон уровней.',
+    'Choose Unsummoned to include the Soul Stones needed to summon your titan.': 'Выберите «Не призван», чтобы учесть камни души, необходимые для призыва титана.',
+    'Compare the Fairy Dust and Gold cost with the emerald price for one artifact.': 'Сравните затраты волшебной пыльцы и золота с ценой в изумрудах для одного артефакта.',
+    'Choose Locked to include the fragments needed to activate the artifact.': 'Выберите «Заблокирован», чтобы учесть фрагменты для активации артефакта.',
+    'Choose the current and target levels of an unlocked titan skin.': 'Выберите текущий и желаемый уровни уже открытого облика титана.',
+    'Titan Potions': 'Зелья титанов',
+    'Emeralds': 'Изумруды',
+    'Titan Soul Stones': 'Камни души титана',
+    'Gold': 'Золото',
+    'Fairy Dust': 'Волшебная пыльца',
+    'Artifact Fragments': 'Фрагменты артефакта',
+    'Titan Skin Stones': 'Камни облика титанов',
+    'Locked': 'Заблокирован',
+    'Unsummoned': 'Не призван',
+    '6 (Absolute Star)': '6 (Абсолютная звезда)',
+    'Or pay in Emeralds': 'Или заплатить изумрудами',
+    'Current stars': 'Текущее число звёзд',
+    'Target stars': 'Желаемое число звёзд',
+    'Current level': 'Текущий уровень',
+    'Target level': 'Желаемый уровень',
+    'Enter a whole number of zero or more for {resource}.': 'В поле «{resource}» введите целое число не меньше нуля.',
+    '{amount} still needed': 'не хватает: {amount}',
+    'Choose the titan-upgrade-costs.json file from this calculator.': 'Выберите файл titan-upgrade-costs.json из папки этого калькулятора.',
+    'Upgrade data could not be loaded. Select the local data file to continue.': 'Не удалось загрузить данные об улучшениях. Чтобы продолжить, выберите локальный файл данных.'
+  };
+  const korean = {
+    'Use Titan Potions or pay the emerald price for the same level range.': '같은 레벨 구간을 올릴 때 타이탄 물약을 사용하거나 에메랄드로 비용을 지불할 수 있습니다.',
+    'Choose Unsummoned to include the Soul Stones needed to summon your titan.': '타이탄 소환에 필요한 영혼석까지 포함하려면 ‘미소환’을 선택하세요.',
+    'Compare the Fairy Dust and Gold cost with the emerald price for one artifact.': '아티팩트 하나를 강화하는 데 드는 요정 가루와 골드 비용을 에메랄드 비용과 비교하세요.',
+    'Choose Locked to include the fragments needed to activate the artifact.': '아티팩트 활성화에 필요한 조각까지 포함하려면 ‘잠김’을 선택하세요.',
+    'Choose the current and target levels of an unlocked titan skin.': '이미 해제한 타이탄 스킨의 현재 레벨과 목표 레벨을 선택하세요.',
+    'Titan Potions': '타이탄 물약',
+    'Emeralds': '에메랄드',
+    'Titan Soul Stones': '타이탄 영혼석',
+    'Gold': '골드',
+    'Fairy Dust': '요정 가루',
+    'Artifact Fragments': '아티팩트 조각',
+    'Titan Skin Stones': '타이탄 스킨 스톤',
+    'Locked': '잠김',
+    'Unsummoned': '미소환',
+    '6 (Absolute Star)': '6 (최고 별 등급)',
+    'Or pay in Emeralds': '또는 에메랄드로 결제',
+    'Current stars': '현재 별 개수',
+    'Target stars': '목표 별 개수',
+    'Current level': '현재 레벨',
+    'Target level': '목표 레벨',
+    'Enter a whole number of zero or more for {resource}.': '‘{resource}’ 항목에 0 이상의 정수를 입력하세요.',
+    '{amount} still needed': '추가 필요 수량: {amount}',
+    'Choose the titan-upgrade-costs.json file from this calculator.': '이 계산기 폴더에서 titan-upgrade-costs.json 파일을 선택하세요.',
+    'Upgrade data could not be loaded. Select the local data file to continue.': '육성 데이터를 불러오지 못했습니다. 계속하려면 로컬 데이터 파일을 선택하세요.'
+  };
+  const polish = {
+    'Use Titan Potions or pay the emerald price for the same level range.': 'Użyj mikstur tytanów lub zapłać szmaragdami za ten sam zakres poziomów.',
+    'Choose Unsummoned to include the Soul Stones needed to summon your titan.': 'Wybierz „Nieprzywołany”, aby uwzględnić kamienie duszy potrzebne do przywołania tytana.',
+    'Compare the Fairy Dust and Gold cost with the emerald price for one artifact.': 'Porównaj koszt ulepszenia jednego artefaktu w magicznym pyle i złocie z ceną w szmaragdach.',
+    'Choose Locked to include the fragments needed to activate the artifact.': 'Wybierz „Zablokowany”, aby uwzględnić fragmenty potrzebne do aktywacji artefaktu.',
+    'Choose the current and target levels of an unlocked titan skin.': 'Wybierz obecny i docelowy poziom odblokowanej skórki tytana.',
+    'Titan Potions': 'Mikstury tytanów',
+    'Emeralds': 'Szmaragdy',
+    'Titan Soul Stones': 'Kamienie duszy tytana',
+    'Gold': 'Złoto',
+    'Fairy Dust': 'Magiczny pył',
+    'Artifact Fragments': 'Fragmenty artefaktu',
+    'Titan Skin Stones': 'Kamienie skórek tytanów',
+    'Locked': 'Zablokowany',
+    'Unsummoned': 'Nieprzywołany',
+    '6 (Absolute Star)': '6 (Gwiazda Absolutna)',
+    'Or pay in Emeralds': 'Lub zapłać szmaragdami',
+    'Current stars': 'Obecna liczba gwiazdek',
+    'Target stars': 'Docelowa liczba gwiazdek',
+    'Current level': 'Obecny poziom',
+    'Target level': 'Docelowy poziom',
+    'Enter a whole number of zero or more for {resource}.': 'W polu „{resource}” wpisz liczbę całkowitą nie mniejszą niż zero.',
+    '{amount} still needed': 'brakuje: {amount}',
+    'Choose the titan-upgrade-costs.json file from this calculator.': 'Wybierz plik titan-upgrade-costs.json z folderu tego kalkulatora.',
+    'Upgrade data could not be loaded. Select the local data file to continue.': 'Nie udało się wczytać danych o ulepszeniach. Wybierz lokalny plik danych, aby kontynuować.'
+  };
+  const translations = { pt: portuguese, de: german, fr: french, es: spanish, ja: japanese, ru: russian, ko: korean, pl: polish }[language];
   const translate = message => translations?.[message] ?? message;
   const hints = {
     level: 'Use Titan Potions or pay the emerald price for the same level range.',
@@ -141,7 +219,7 @@
     artifactStars: 'Choose Locked to include the fragments needed to activate the artifact.',
     skin: 'Choose the current and target levels of an unlocked titan skin.'
   };
-  const numberLocales = { pt: 'pt-BR', de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ja: 'ja-JP' };
+  const numberLocales = { pt: 'pt-BR', de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ja: 'ja-JP', ru: 'ru-RU', ko: 'ko-KR', pl: 'pl-PL' };
   const format = new Intl.NumberFormat(numberLocales[language] ?? 'en-US', { useGrouping: 'always' });
   const balances = new Map();
   const icons = {
