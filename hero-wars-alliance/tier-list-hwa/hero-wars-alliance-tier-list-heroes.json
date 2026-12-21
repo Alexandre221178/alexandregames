@@ -8,10 +8,15 @@
       "es",
       "de",
       "fr",
-      "ja"
+      "ja",
+      "ru",
+      "ko",
+      "pl"
     ],
     "names": {
-      "ja": "アガマ"
+      "ja": "アガマ",
+      "ru": "Агама",
+      "ko": "아가마"
     }
   },
   "Crow": {
@@ -26,7 +31,9 @@
       "ja"
     ],
     "names": {
-      "ja": "クロウ"
+      "ja": "クロウ",
+      "ru": "Кроу",
+      "ko": "크로우"
     }
   },
   "Kendle": {
@@ -41,7 +48,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ケンドル"
+      "ja": "ケンドル",
+      "ru": "Кендл",
+      "ko": "켄들"
     }
   },
   "Iris": {
@@ -56,7 +65,9 @@
       "ja"
     ],
     "names": {
-      "ja": "アイリス"
+      "ja": "アイリス",
+      "ru": "Айрис",
+      "ko": "아이리스"
     }
   },
   "Aidan": {
@@ -71,7 +82,9 @@
       "ja"
     ],
     "names": {
-      "ja": "エイダン"
+      "ja": "エイダン",
+      "ru": "Эйден",
+      "ko": "에이단"
     }
   },
   "Byrna": {
@@ -86,7 +99,9 @@
       "ja"
     ],
     "names": {
-      "ja": "バーナ"
+      "ja": "バーナ",
+      "ru": "Бирна",
+      "ko": "비르나"
     }
   },
   "Cornelius": {
@@ -96,8 +111,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Cornelius.html"
     },
     "names": {
-
-      "ja": "コーネリウス"
+      "ja": "コーネリウス",
+      "ru": "Корнелиус",
+      "ko": "코넬리우스"
     }
   },
   "Drayne": {
@@ -112,7 +128,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ドレイン"
+      "ja": "ドレイン",
+      "ru": "Дрейн",
+      "ko": "드레인"
     }
   },
   "Electra": {
@@ -127,7 +145,9 @@
       "ja"
     ],
     "names": {
-      "ja": "エレクトラ"
+      "ja": "エレクトラ",
+      "ru": "Электра",
+      "ko": "일렉트라"
     }
   },
   "Eva": {
@@ -142,7 +162,9 @@
       "ja"
     ],
     "names": {
-      "ja": "エバ"
+      "ja": "エバ",
+      "ru": "Ева",
+      "ko": "에바"
     }
   },
   "Folio": {
@@ -157,7 +179,9 @@
       "ja"
     ],
     "names": {
-      "ja": "フォリオ"
+      "ja": "フォリオ",
+      "ru": "Фолио",
+      "ko": "폴리오"
     }
   },
   "Guus": {
@@ -172,12 +196,14 @@
       "ja"
     ],
     "names": {
-      "ja": "グース"
+      "ja": "グース",
+      "ru": "Гус",
+      "ko": "구스"
     }
   },
   "Julius": {
     "image": "../../imagens/image-shared/julius.webp",
-     "guide": "../characters-guide/julius-{lang}.html",
+    "guide": "../characters-guide/julius-{lang}.html",
     "languages": [
       "en",
       "pt",
@@ -187,7 +213,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ジュリアス"
+      "ja": "ジュリアス",
+      "ru": "Юлиус",
+      "ko": "줄리어스"
     }
   },
   "Kayla": {
@@ -202,7 +230,9 @@
       "ja"
     ],
     "names": {
-      "ja": "カイラ"
+      "ja": "カイラ",
+      "ru": "Кейла",
+      "ko": "케일라"
     }
   },
   "Lara Croft": {
@@ -213,7 +243,9 @@
       "pt"
     ],
     "names": {
-      "ja": "ララ・クロフト"
+      "ja": "ララ・クロフト",
+      "ru": "Лара Крофт",
+      "ko": "라라 크로프트"
     }
   },
   "Miu": {
@@ -228,7 +260,9 @@
       "ja"
     ],
     "names": {
-      "ja": "美雨"
+      "ja": "美雨",
+      "ru": "Миу",
+      "ko": "미우"
     }
   },
   "Polaris": {
@@ -238,7 +272,9 @@
       "pt": "../characters-guide/polaris-guide-pt.html"
     },
     "names": {
-      "ja": "ポラリス"
+      "ja": "ポラリス",
+      "ru": "Полярис",
+      "ko": "폴라리스"
     }
   },
   "Satori": {
@@ -253,7 +289,9 @@
       "ja"
     ],
     "names": {
-      "ja": "サトリ"
+      "ja": "サトリ",
+      "ru": "Сатори",
+      "ko": "사토리"
     }
   },
   "Soleil": {
@@ -264,7 +302,9 @@
       "pt"
     ],
     "names": {
-      "ja": "ソレイル"
+      "ja": "ソレイル",
+      "ru": "Солей",
+      "ko": "솔레이"
     }
   },
   "Somna": {
@@ -279,7 +319,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ソムナ"
+      "ja": "ソムナ",
+      "ru": "Сомна",
+      "ko": "솜나"
     }
   },
   "Tempus": {
@@ -294,7 +336,9 @@
       "ja"
     ],
     "names": {
-      "ja": "テンプス"
+      "ja": "テンプス",
+      "ru": "Темпус",
+      "ko": "템푸스"
     }
   },
   "Yasmine": {
@@ -309,7 +353,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ヤスミン"
+      "ja": "ヤスミン",
+      "ru": "Ясмин",
+      "ko": "야스민"
     }
   },
   "Andvari": {
@@ -319,7 +365,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Andvari.html"
     },
     "names": {
-      "ja": "アンドバリ"
+      "ja": "アンドバリ",
+      "ru": "Андвари",
+      "ko": "안드바리"
     }
   },
   "Cascade": {
@@ -334,10 +382,11 @@
       "ja"
     ],
     "names": {
-       "de": "Kaskade",
-    "pt": "Dilúvio",
-    "ja": "カスケード"
-     
+      "de": "Kaskade",
+      "pt": "Dilúvio",
+      "ja": "カスケード",
+      "ru": "Каскад",
+      "ko": "캐스케이드"
     }
   },
   "Corvus": {
@@ -347,7 +396,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Corvus.html"
     },
     "names": {
-      "ja": "コーブス"
+      "ja": "コーブス",
+      "ru": "Корвус",
+      "ko": "코르부스"
     }
   },
   "Dante": {
@@ -362,7 +413,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ダンテ"
+      "ja": "ダンテ",
+      "ru": "Данте",
+      "ko": "단테"
     }
   },
   "Faceless": {
@@ -372,7 +425,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/SemRosto.html"
     },
     "names": {
-      "ja": "フェイスレス"
+      "ja": "フェイスレス",
+      "ru": "Безликий",
+      "ko": "페이스리스"
     }
   },
   "Isaac": {
@@ -383,7 +438,9 @@
       "pt"
     ],
     "names": {
-      "ja": "アイザック"
+      "ja": "アイザック",
+      "ru": "Айзек",
+      "ko": "아이작"
     }
   },
   "Jorgen": {
@@ -393,7 +450,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Jorgen.html"
     },
     "names": {
-      "ja": "ヨルガン"
+      "ja": "ヨルガン",
+      "ru": "Йорген",
+      "ko": "요르겐"
     }
   },
   "Krista": {
@@ -404,7 +463,9 @@
       "pt"
     ],
     "names": {
-      "ja": "クリスタ"
+      "ja": "クリスタ",
+      "ru": "Криста",
+      "ko": "크리스타"
     }
   },
   "Octavia": {
@@ -414,7 +475,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/octavia.html"
     },
     "names": {
-      "ja": "オクタヴィア"
+      "ja": "オクタヴィア",
+      "ru": "Октавия",
+      "ko": "옥타비아"
     }
   },
   "Oya": {
@@ -429,7 +492,9 @@
       "ja"
     ],
     "names": {
-      "ja": "オヤ"
+      "ja": "オヤ",
+      "ru": "Ойя",
+      "ko": "오야"
     }
   },
   "Peech": {
@@ -444,7 +509,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ピーチ"
+      "ja": "ピーチ",
+      "ru": "Пич",
+      "ko": "피치"
     }
   },
   "Rufus": {
@@ -454,7 +521,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Rufus.html"
     },
     "names": {
-      "ja": "ルーファス"
+      "ja": "ルーファス",
+      "ru": "Руфус",
+      "ko": "루퍼스"
     }
   },
   "Lian": {
@@ -469,7 +538,9 @@
       "ja"
     ],
     "names": {
-      "ja": "リアン"
+      "ja": "リアン",
+      "ru": "Лиэн",
+      "ko": "리안"
     }
   },
   "Mushy and Shroom": {
@@ -480,11 +551,14 @@
       "pt"
     ],
     "names": {
-       "de": "Champi und Gnon",
-    "es": "Mushy y Shroom",
-    "fr": "Champi et Gnon",
-    "pt": "Cogu e Mélio",
-      "ja": "マッシーとシュルーム"
+      "de": "Champi und Gnon",
+      "es": "Mushy y Shroom",
+      "fr": "Champi et Gnon",
+      "pt": "Cogu e Mélio",
+      "ja": "マッシーとシュルーム",
+      "ru": "Муши и Шрум",
+      "ko": "머시와 시룸",
+      "pl": "Mushy i Shroom"
     }
   },
   "Nebula": {
@@ -499,8 +573,10 @@
       "ja"
     ],
     "names": {
-       "es": "Nebulosa",
-      "ja": "ネブラ"
+      "es": "Nebulosa",
+      "ja": "ネブラ",
+      "ru": "Небула",
+      "ko": "네뷸러"
     }
   },
   "Tristan": {
@@ -515,7 +591,9 @@
       "ja"
     ],
     "names": {
-      "ja": "トリスタン"
+      "ja": "トリスタン",
+      "ru": "Тристан",
+      "ko": "트리스탄"
     }
   },
   "Xe'Sha": {
@@ -530,7 +608,9 @@
       "ja"
     ],
     "names": {
-      "ja": "セーシャ"
+      "ja": "セーシャ",
+      "ru": "Ксеша",
+      "ko": "제샤"
     }
   },
   "Alvanor": {
@@ -545,7 +625,9 @@
       "ja"
     ],
     "names": {
-      "ja": "アルバノール"
+      "ja": "アルバノール",
+      "ru": "Альванор",
+      "ko": "알바노"
     }
   },
   "Amira": {
@@ -555,7 +637,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Amira.html"
     },
     "names": {
-      "ja": "アミラ"
+      "ja": "アミラ",
+      "ru": "Амира",
+      "ko": "아미라"
     }
   },
   "Arachne": {
@@ -565,7 +649,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Arachne.html"
     },
     "names": {
-      "ja": "アラクネ"
+      "ja": "アラクネ",
+      "ru": "Арахна",
+      "ko": "아라크네"
     }
   },
   "Astaroth": {
@@ -575,7 +661,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Astaroth.html"
     },
     "names": {
-      "ja": "アスタロス"
+      "ja": "アスタロス",
+      "ru": "Астарот",
+      "ko": "아스다롯"
     }
   },
   "Artemis": {
@@ -586,7 +674,9 @@
       "pt"
     ],
     "names": {
-      "ja": "アルテミス"
+      "ja": "アルテミス",
+      "ru": "Артемис",
+      "ko": "아르테미스"
     }
   },
   "Astrid and Lucas": {
@@ -596,7 +686,10 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Astrid%20e%20Lucas.html"
     },
     "names": {
-      "ja": "アストリッドとルーカス"
+      "ja": "アストリッドとルーカス",
+      "ru": "Астрид и Лукас",
+      "ko": "아스트리드와 루카스",
+      "pl": "Astrid i Lucas"
     }
   },
   "Aurora": {
@@ -607,7 +700,9 @@
     },
     "names": {
       "fr": "Aurore",
-      "ja": "オーロラ"
+      "ja": "オーロラ",
+      "ru": "Аврора",
+      "ko": "오로라"
     }
   },
   "Cleaver": {
@@ -623,11 +718,12 @@
     ],
     "names": {
       "de": "Hackebeil",
-    "es": "Tajador",
-    "fr": "Coupe-chou",
-    "pt": "Machadinha",
-    "ja": "クリーバー"
-    
+      "es": "Tajador",
+      "fr": "Coupe-chou",
+      "pt": "Machadinha",
+      "ja": "クリーバー",
+      "ru": "Тесак",
+      "ko": "클리버"
     }
   },
   "Fafnir": {
@@ -637,7 +733,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Fafnir.html"
     },
     "names": {
-      "ja": "ファフニール"
+      "ja": "ファフニール",
+      "ru": "Фафнир",
+      "ko": "파브니르"
     }
   },
   "Ginger": {
@@ -647,7 +745,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Ginger.html"
     },
     "names": {
-      "ja": "ジンジャー"
+      "ja": "ジンジャー",
+      "ru": "Джинджер",
+      "ko": "진저"
     }
   },
   "Heidi": {
@@ -657,7 +757,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/heidi.html"
     },
     "names": {
-      "ja": "ハイディ"
+      "ja": "ハイディ",
+      "ru": "Хайди",
+      "ko": "하이디"
     }
   },
   "Helios": {
@@ -667,8 +769,10 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/H%C3%A9lio.html"
     },
     "names": {
-        "pt": "Hélio",
-      "ja": "ヘリオス"
+      "pt": "Hélio",
+      "ja": "ヘリオス",
+      "ru": "Гелиос",
+      "ko": "헬리오스"
     }
   },
   "Judge": {
@@ -682,12 +786,13 @@
       "ja": "../../hero-wars-alliance/characters-guide/judge-ja.html"
     },
     "names": {
-       "de": "Richter",
-    "es": "Juez",
-    "fr": "Juge",
-    "pt": "Juiz",
-    "ja": "ジャッジ"
-   
+      "de": "Richter",
+      "es": "Juez",
+      "fr": "Juge",
+      "pt": "Juiz",
+      "ja": "ジャッジ",
+      "ru": "Судья",
+      "ko": "심판자"
     }
   },
   "Kai": {
@@ -702,7 +807,9 @@
       "ja"
     ],
     "names": {
-      "ja": "カイ"
+      "ja": "カイ",
+      "ru": "Кай",
+      "ko": "카이"
     }
   },
   "Leonel": {
@@ -717,7 +824,9 @@
       "ja"
     ],
     "names": {
-      "ja": "レオネル"
+      "ja": "レオネル",
+      "ru": "Леонель",
+      "ko": "레오넬"
     }
   },
   "Luther": {
@@ -732,7 +841,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ルーサー"
+      "ja": "ルーサー",
+      "ru": "Лютер",
+      "ko": "루터"
     }
   },
   "Morrigan": {
@@ -742,7 +853,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Morrigan.html"
     },
     "names": {
-      "ja": "モリガン"
+      "ja": "モリガン",
+      "ru": "Морриган",
+      "ko": "모리안"
     }
   },
   "Phobos": {
@@ -757,8 +870,10 @@
       "ja"
     ],
     "names": {
-       "pt": "Fobos",
-      "ja": "フォボス"
+      "pt": "Fobos",
+      "ja": "フォボス",
+      "ru": "Фобос",
+      "ko": "포보스"
     }
   },
   "Lars": {
@@ -769,7 +884,9 @@
       "pt"
     ],
     "names": {
-      "ja": "ラース"
+      "ja": "ラース",
+      "ru": "Ларс",
+      "ko": "라스"
     }
   },
   "Sebastian": {
@@ -779,8 +896,10 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Sebastian.html"
     },
     "names": {
-       "fr": "Sébastien",
-      "ja": "セバスチャン"
+      "fr": "Sébastien",
+      "ja": "セバスチャン",
+      "ru": "Себастьян",
+      "ko": "세바스찬"
     }
   },
   "Teenage Mutant Ninja Turtles": {
@@ -790,10 +909,13 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/ninja-turtles-hwa-pt.html"
     },
     "names": {
-    "es": "Tortugas Ninja",
-    "fr": "Tortues Ninja",
-    "pt": "Tartarugas Ninja",
-      "ja": "忍者タートルズ"
+      "es": "Tortugas Ninja",
+      "fr": "Tortues Ninja",
+      "pt": "Tartarugas Ninja",
+      "ja": "忍者タートルズ",
+      "ru": "Черепашки-ниндзя",
+      "ko": "닌자 거북이",
+      "pl": "Żółwie Ninja"
     }
   },
   "Celeste": {
@@ -803,7 +925,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Celeste.html"
     },
     "names": {
-      "ja": "セレステ"
+      "ja": "セレステ",
+      "ru": "Селеста",
+      "ko": "셀레스트"
     }
   },
   "Dark Star": {
@@ -813,12 +937,13 @@
       "pt": "../characters-guide/darkstar-pt.html"
     },
     "names": {
-       "de": "Dunkler Stern",
-    "es": "Estrella Oscura",
-    "fr": "Sombre Étoile",
-    "pt": "Estrela Sombria",
-    "ja": "ダークスター"
-     
+      "de": "Dunkler Stern",
+      "es": "Estrella Oscura",
+      "fr": "Sombre Étoile",
+      "pt": "Estrela Sombria",
+      "ja": "ダークスター",
+      "ru": "Темная Звезда",
+      "ko": "암흑성"
     }
   },
   "Dorian": {
@@ -833,7 +958,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ドリアン"
+      "ja": "ドリアン",
+      "ru": "Дориан",
+      "ko": "도리언"
     }
   },
   "Galahad": {
@@ -843,8 +970,10 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Galahad.html"
     },
     "names": {
-       "fr": "Galaad",
-      "ja": "ギャラハッド"
+      "fr": "Galaad",
+      "ja": "ギャラハッド",
+      "ru": "Галахад",
+      "ko": "갤러해드"
     }
   },
   "K'arkh": {
@@ -854,7 +983,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/k'arkh.html"
     },
     "names": {
-      "ja": "カーク"
+      "ja": "カーク",
+      "ru": "К'арх",
+      "ko": "카르크"
     }
   },
   "Keira": {
@@ -864,7 +995,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Keira.html"
     },
     "names": {
-      "ja": "ケイラ"
+      "ja": "ケイラ",
+      "ru": "Кира",
+      "ko": "키라"
     }
   },
   "Lilith": {
@@ -874,7 +1007,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Lilith.html"
     },
     "names": {
-      "ja": "リリス"
+      "ja": "リリス",
+      "ru": "Лилит",
+      "ko": "릴리스"
     }
   },
   "Maya": {
@@ -885,7 +1020,9 @@
       "pt"
     ],
     "names": {
-      "ja": "マヤ"
+      "ja": "マヤ",
+      "ru": "Майя",
+      "ko": "마야"
     }
   },
   "Qing Mao": {
@@ -895,7 +1032,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/qingmao.html"
     },
     "names": {
-      "ja": "チン・マオ"
+      "ja": "チン・マオ",
+      "ru": "Цин Мао",
+      "ko": "칭 마오"
     }
   },
   "Ziri": {
@@ -905,7 +1044,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/ziri.html"
     },
     "names": {
-      "ja": "ジリ"
+      "ja": "ジリ",
+      "ru": "Зири",
+      "ko": "지리"
     }
   },
   "Chabba": {
@@ -915,7 +1056,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Chabba.html"
     },
     "names": {
-      "ja": "チャバ"
+      "ja": "チャバ",
+      "ru": "Чабба",
+      "ko": "차바"
     }
   },
   "Daredevil": {
@@ -925,12 +1068,13 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/danada.html"
     },
     "names": {
-       "de": "Draufgänger",
-    "es": "Daredevil",
-    "fr": "Daredevil",
-    "pt": "Danada",
-    "ja": "デアデビル"
-     
+      "de": "Draufgänger",
+      "es": "Daredevil",
+      "fr": "Daredevil",
+      "pt": "Danada",
+      "ja": "デアデビル",
+      "ru": "Сорвиголова",
+      "ko": "데어데블"
     }
   },
   "Ishmael": {
@@ -940,7 +1084,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Ishmael.html"
     },
     "names": {
-      "ja": "イシュマエル"
+      "ja": "イシュマエル",
+      "ru": "Исмаил",
+      "ko": "이스마엘"
     }
   },
   "Jhu": {
@@ -955,7 +1101,9 @@
       "ja"
     ],
     "names": {
-      "ja": "ジュウ"
+      "ja": "ジュウ",
+      "ru": "Джу",
+      "ko": "주"
     }
   },
   "Martha": {
@@ -965,7 +1113,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Martha.html"
     },
     "names": {
-      "ja": "マーサ"
+      "ja": "マーサ",
+      "ru": "Марта",
+      "ko": "마사"
     }
   },
   "Mojo": {
@@ -975,7 +1125,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Mojo.html"
     },
     "names": {
-      "ja": "モージョー"
+      "ja": "モージョー",
+      "ru": "Моджо",
+      "ko": "모조"
     }
   },
   "Orion": {
@@ -985,7 +1137,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/orion.html"
     },
     "names": {
-      "ja": "オリオン"
+      "ja": "オリオン",
+      "ru": "Орион",
+      "ko": "오리온"
     }
   },
   "Elmir": {
@@ -995,7 +1149,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/elmir.html"
     },
     "names": {
-      "ja": "エルミル"
+      "ja": "エルミル",
+      "ru": "Эльмир",
+      "ko": "엘미르"
     }
   },
   "Fox": {
@@ -1005,12 +1161,13 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/raposa.html"
     },
     "names": {
-        "de": "Fuchs",
-    "es": "Zorro",
-    "fr": "Renarde",
-    "pt": "Raposa",
-    "ja": "フォックス"
-   
+      "de": "Fuchs",
+      "es": "Zorro",
+      "fr": "Renarde",
+      "pt": "Raposa",
+      "ja": "フォックス",
+      "ru": "Фокс",
+      "ko": "여우"
     }
   },
   "Jet": {
@@ -1020,7 +1177,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Jet.html"
     },
     "names": {
-      "ja": "ジェット"
+      "ja": "ジェット",
+      "ru": "Джет",
+      "ko": "제트"
     }
   },
   "Markus": {
@@ -1034,7 +1193,9 @@
       "ja": "../../hero-wars-alliance/characters-guide/markus-ja.html"
     },
     "names": {
-      "ja": "マーカス"
+      "ja": "マーカス",
+      "ru": "Маркус",
+      "ko": "마커스"
     }
   },
   "Peppy": {
@@ -1044,11 +1205,13 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/peppy.html"
     },
     "names": {
-      "ja": "ペピー"
+      "ja": "ペピー",
+      "ru": "Пеппи",
+      "ko": "페피"
     }
   },
   "Wodryn": {
-   "image": "../../imagens/image-shared/wodryn.webp",
+    "image": "../../imagens/image-shared/wodryn.webp",
     "guides": {
       "en": "../../hero-wars-alliance/characters-guide/wodryn-en.html",
       "pt": "../../hero-wars-alliance/characters-guide/wodryn-pt.html",
@@ -1058,7 +1221,9 @@
       "ja": "../../hero-wars-alliance/characters-guide/wodryn-ja.html"
     },
     "names": {
-      "ja": "ウォドリン"
+      "ja": "ウォドリン",
+      "ru": "Водрин",
+      "ko": "워드린"
     }
   },
   "Thea": {
@@ -1068,7 +1233,9 @@
       "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Thea.html"
     },
     "names": {
-      "ja": "テア"
+      "ja": "テア",
+      "ru": "Тея",
+      "ko": "테아"
     }
   }
 }
