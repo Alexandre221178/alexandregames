@@ -222,7 +222,15 @@
           "is_skin_plus": true,
           "evolution_priority": "Very High",
           "priority_reason": "Doubles the Magic Attack bonus of the Skin. It's most powerful offensive skin, drastically improving burst potential and all Magic-scaling LegendaryRelic effects."
-        }
+        },
+				{
+					"name": "Hexbreaker Skin+",
+					"stat": "Magic Penetration",
+					"bonus": 21300,
+					 "evolution_priority": "Very High",
+		  "priority_reason": "Doubles the Magic Penetration bonus of the Skin. It's most powerful offensive skin, drastically improving burst potential and all Magic-scaling LegendaryRelic effects.",
+					"is_skin_plus": true
+				}
 					
 				
 			],
