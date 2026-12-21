@@ -48,6 +48,18 @@
       img: 'sapphire-medallion.webp', alt: 'Sapphire Medallion',
       titles: { en:'Sapphire Medallion', pt:'Medalha de Safira', de:'Saphir-Medaille', es:'Medallón de Zafiro', fr:'Médaillon de Saphir', ja:'サファイアメダリオン' }
     },
+    'ascension-crystal': {
+      img: 'ascension-crystal.webp', alt: 'Ascension Crystal',
+      titles: { en:'Ascension Crystal', pt:'Cristal de Ascensão', de:'Aufstiegskristall', es:'Cristal de Ascensión', fr:"Cristal d’Ascension", ja:'アセンションクリスタル' }
+    },
+    'ascension-coin': {
+      img: 'ascension-coin.webp', alt: 'Ascension Coin',
+      titles: { en:'Ascension Coin', pt:'Moeda de Ascensão', de:'Aufstiegsmünze', es:'Moneda de Ascensión', fr:"Pièce d’Ascension", ja:'アセンションコイン' }
+    },
+    'ascension-medallion': {
+      img: 'ascension-medallion.webp', alt: 'Ascension Medallion',
+      titles: { en:'Ascension Medallion', pt:'Medalha de Ascensão', de:'Aufstiegsmedaillon', es:'Medallón de Ascensión', fr:"Médaillon d’Ascension", ja:'アセンションメダリオン' }
+    },
     'large-skin-stone-chest': {
       img: 'large-skin-stone-chest.webp', alt: 'Large Skin Stone Chest',
       titles: { en:'Large Skin Stone Chest', pt:'Baú Grande de Pedras de Skin', de:'Große Skin-Stein-Truhe', es:'Cofre Grande de Piedras de Skin', fr:'Grand Coffre de Pierres de Skin', ja:'スキンストーン大チェスト' }
