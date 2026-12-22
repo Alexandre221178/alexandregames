@@ -1,4 +1,4 @@
-# robots.txt para Alexandre Games (Versão Otimizada 2026)
+# robots.txt para Alexandre Games (Versão Otimizada 2027)
 
 # 1. PERMISSÃO PRIORITÁRIA PARA MONETIZAÇÃO (Essencial para o RPM)
 User-agent: Mediapartners-Google
@@ -23,11 +23,17 @@ Disallow: /
 User-agent: Google-Extended
 Disallow: /
 
+# AI Search - Daily Gifts Only
 User-agent: OAI-SearchBot
-Disallow: /
-
 User-agent: PerplexityBot
 Disallow: /
+Allow: /hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-*.html$
+Allow: /hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-*.html$
+Allow: /hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-data.js$
+Allow: /hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-component.js$
+Allow: /hero-wars-alliance/ag-daily-gifts-hwa/gifts-hwa-hub-archive.js$
+Allow: /hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-data.js$
+Allow: /hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-component.js$
 
 # 3. ESTRATEGIA PARA O GOOGLE BUSCA
 User-agent: Googlebot
