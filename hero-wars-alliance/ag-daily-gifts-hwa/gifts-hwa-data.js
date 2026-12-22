@@ -4,6 +4,9 @@
 nao esquecer zap*/
 window.HWA_GIFTS = [ 
   
+  { date:'2026-12-21', type:'hub', code:'STATUES', note:'until|2027-01-18T01:00:00Z',
+ rewards:['energy x100', 'artifact-chest-key x5'] },
+
   { date:'2026-12-22', type:'daily', mission:'3-14', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
