@@ -1108,10 +1108,18 @@
   },
   "Martha": {
     "image": "../../imagens/image-shared/martha.webp",
-    "guides": {
-      "en": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Martha%20-%20English.html",
-      "pt": "../../Hero%20Wars/Guia%20de%20Her%C3%B3is%20Hero%20Wars/Martha.html"
-    },
+    "guide": "../characters-guide/martha-hwa-{lang}.html",
+    "languages": [
+      "en",
+      "pt",
+      "es",
+      "de",
+      "fr",
+      "ja",
+      "ru",
+      "ko",
+      "pl"
+    ],
     "names": {
       "ja": "マーサ",
       "ru": "Марта",

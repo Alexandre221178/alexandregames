@@ -11,6 +11,15 @@
       updated: "Updated: December, 2026."
     },   
     {
+      link: "/hero-wars-alliance/characters-guide/martha-hwa-en.html",
+      src500: "/hero-wars-alliance/images/hero/martha/martha-500px.webp",
+      src400: "/hero-wars-alliance/images/hero/martha/martha-400px.webp",
+      alt: "Martha Guide for Hero Wars Alliance",
+      title: "Martha Guide for Hero Wars Alliance",
+      strong: "Relic Guide: Martha - Hero Wars Alliance",
+      updated: "Updated: December, 2026."
+    },   
+    {
       link: "/hero-wars-alliance/characters-guide/aidan-en.html",
       src500: "/hero-wars-alliance/images/hero/aidan/aidan-500px.webp",
       src400: "/hero-wars-alliance/images/hero/aidan/aidan-400px.webp",
