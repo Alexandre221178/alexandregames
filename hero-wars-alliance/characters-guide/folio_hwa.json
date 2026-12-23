@@ -32,7 +32,8 @@
                     "magical_armor": 39628,
                     "toughness": 1860,
                     "magic_penetration": 48168,
-                    "magical_crit_chance": 4473
+                    "magical_crit_chance": 4473,
+                    "crushing": 11840
                 },
                 "max_with_talisman_of_bookworm": {
                     "intelligence": 16123,
@@ -45,7 +46,8 @@
                     "magical_armor": 37628,
                     "toughness": 8460,
                     "magic_penetration": 48168,
-                    "magical_crit_chance": 4473
+                    "magical_crit_chance": 4473,
+                    "crushing": 11840
                 }
             },
             "talisman_details": {
@@ -245,6 +247,14 @@
                     "bonus": 10650,
                
                     "level": 60
+                },
+                {
+                    "name": "Hexbreaker Skin+",
+                    "stat": "Crushing",
+                    "bonus": 11840,
+                    "bonus_base": 5920,
+                    "level": 60,
+                    "is_skin_plus": true
                 }
             ],
             "artifacts": [
