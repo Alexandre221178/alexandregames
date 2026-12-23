@@ -10,6 +10,9 @@
 https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=
 
 */window.HWDE_GIFTS = [
+  { date:'2026-12-23', type:'link', giftLinkWeb:'https://herowars.me/4aibLLC', giftLinkFb:'https://herowars.me/4B40YRl', note:'until|2026-12-28T02:00:00Z',
+rewards:['ascension-crystal x12', 'ascension-coin x12500', 'ascension-medallion x3'] },
+
 { date:'2026-12-22', type:'link', giftId:'cf8495973f9362f5ed4e896e681b7003', note:'level', rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
 
   { date:'2026-12-21', type:'link', giftId:'9319b96a102c91db4eb654787e7b85bd', note:'level', rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
