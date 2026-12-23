@@ -100,6 +100,7 @@
     "update-lian-hwa": "node hero-wars-alliance/update-data-menu-hwa.js characters-guide lian",
  "update-luther-hwa": "node hero-wars-alliance/update-data-menu-hwa.js characters-guide luther",
 "update-markus-hwa": "node hero-wars-alliance/update-data-menu-hwa.js characters-guide markus",
+"update-martha-hwa-hwa": "node hero-wars-alliance/update-data-menu-hwa.js characters-guide martha-hwa",
 
     "update-miu-hwa": "node hero-wars-alliance/update-data-menu-hwa.js characters-guide miu",
  "update-mushy-and-shroom-hwa": "node hero-wars-alliance/update-data-menu-hwa.js characters-guide mushy-and-shroom",

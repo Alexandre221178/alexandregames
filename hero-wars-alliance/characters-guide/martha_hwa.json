@@ -1,0 +1,312 @@
+{
+  "game": "Hero Wars Alliance",
+  "heroes": [
+    {
+      "id": "martha",
+      "name": "Martha",
+      "gender": "female",
+      "role": ["Healer"],
+      "main_class": "Healer",
+      "position": "Back Line",
+      "level": 120,
+      "main_stat": "Intelligence",
+      "equipment_rank": 16,
+      "way": "Way of Mystery",
+      "stats": {
+        "max_with_talisman_of_longevity": {
+          "total_power": 296507,
+          "global_attack_percent": 130,
+          "global_defense_percent": 30,
+          "intelligence": 17948,
+          "agility": 3053,
+          "strength": 5200,
+          "health": 1435524,
+          "physical_attack": 36157,
+          "magic_attack": 195825,
+          "armor": 25819,
+          "magic_defense": 56847,
+          "dodge": 0,
+          "vampirism": 0,
+          "armor_penetration": 0,
+          "magic_penetration": 0,
+          "crit_hit_chance": 0,
+          "magic_crit_hit_chance": 0,
+          "toughness": 10915,
+          "crushing": 0,
+          "magic_reflection": 0
+        },
+        "max_with_talisman_of_tea_time": {
+          "total_power": 299637,
+          "global_attack_percent": 130,
+          "global_defense_percent": 30,
+          "intelligence": 15948,
+          "agility": 3053,
+          "strength": 5200,
+          "health": 1249487,
+          "physical_attack": 34157,
+          "magic_attack": 202425,
+          "armor": 49084,
+          "magic_defense": 54847,
+          "dodge": 0,
+          "vampirism": 0,
+          "armor_penetration": 0,
+          "magic_penetration": 0,
+          "crit_hit_chance": 0,
+          "magic_crit_hit_chance": 0,
+          "toughness": 10915,
+          "crushing": 0,
+          "magic_reflection": 0
+        }
+      },
+      "talisman_details": {
+        "talisman_of_longevity": {
+          "display_name": "Talisman of Longevity",
+          "level": 50,
+          "main_stat": "Intelligence",
+          "main_stat_bonus": 2000,
+          "reroll_slots": [
+            {"stat": "Health", "value": 60500},
+            {"stat": "Health", "value": 60500},
+            {"stat": "Health", "value": 60500}
+          ],
+          "total_reroll_bonus": {"stat": "Health", "value": 181500},
+          "derived_bonuses": {
+            "physical_attack": 2000,
+            "magic_attack": 6000,
+            "magic_defense": 2000
+          }
+        },
+        "talisman_of_tea_time": {
+          "display_name": "Talisman of Tea-time",
+          "level": 50,
+          "main_stat": "Magic Attack",
+          "main_stat_bonus": 12000,
+          "reroll_slots": [
+            {"stat": "Armor", "value": 6600},
+            {"stat": "Armor", "value": 6600},
+            {"stat": "Armor", "value": 6600}
+          ],
+          "total_reroll_bonus": {"stat": "Armor", "value": 19800}
+        }
+      },
+      "skills": [
+        {
+          "id": 1,
+          "variant": "base",
+          "level": 120,
+          "is_ultimate": true,
+          "name": "Foremother's Oath",
+          "type": ["Buff"],
+          "description": "Increases all allies' speed for 6 seconds.",
+          "duration_seconds": 6,
+          "speed_increase_percent": 140,
+          "speed_increase_formula": "Level + 20"
+        },
+        {
+          "id": 2,
+          "variant": "base",
+          "level": 120,
+          "name": "Secret of Longevity",
+          "type": ["Healing"],
+          "description": "Martha's basic attacks heal her when a projectile hits an enemy. The farther the projectile travels, the more health it will restore.",
+          "max_healing_per_projectile_formula": "24% Health + 400 × Level"
+        },
+        {
+          "id": 3,
+          "variant": "base",
+          "level": 100,
+          "name": "Tea Party",
+          "type": ["Healing"],
+          "description": "Conjures a totem in front of the character that restores allies' health. Enemies can't target the totem, but it can take AoE damage.",
+          "healing_per_second_per_ally_formula": "50% Mag. atk. + 35 × Level",
+          "healing_interval_seconds": 1,
+          "duration_seconds": 8,
+          "cooldown_seconds": 15
+        },
+        {
+          "id": 4,
+          "variant": "base",
+          "level": 80,
+          "name": "Healing Brew",
+          "type": ["Healing"],
+          "description": "While the totem is active, the ally with the least health now recieves additional healing.",
+          "healing_per_second_formula": "7.5% Health + 70 × Level",
+          "healing_interval_seconds": 1,
+          "duration_seconds": 8
+        },
+        {
+          "id": 5,
+          "variant": "legendary",
+          "relic_level": 1,
+          "name": "Foremother's Care",
+          "type": ["Damage Redirect", "Energy Gain"],
+          "description": "Redirects a portion of an ally's incoming damage to self and increases the Energy they gain from being damaged.",
+          "full_description": "After 5 sec in battle, and every 15 sec thereafter, buffs the frontmost ally for 10 seconds. While active, Martha takes 50% of that ally's incoming damage (excluding damage over time). The affected ally also gains 100% more Energy from taking damage.",
+          "initial_cooldown_seconds": 5,
+          "cooldown_seconds": 15,
+          "duration_seconds": 10,
+          "shared_damage_percent": 50,
+          "energy_gain_bonus_percent": 100
+        },
+        {
+          "id": 1,
+          "variant": "legendary",
+          "relic_level": 10,
+          "name": "Foremother's Oath",
+          "type": ["Damage Sharing"],
+          "description": "Splits incoming damage among all allies.",
+          "full_description": "If Martha or an ally is affected by the Foremother's Oath speed-up, any damage they take is split among all surviving allies in proportion to their remaining health. This effect applies only to Heroes who started the battle alongside Martha and persists even after her death."
+        },
+        {
+          "id": 3,
+          "variant": "legendary",
+          "relic_level": 20,
+          "name": "Tea Party",
+          "type": ["Damage Redirect", "Healing"],
+          "description": "The Totem now has its own Health and takes damage in Martha's place.",
+          "full_description": "While the Totem is active and has Health left, it takes 100% of Martha's incoming damage. Martha still gains Energy as if she had taken the damage herself.\n\nAt full Health, Martha's basic attacks restore the Totem's Health.",
+          "redirected_damage_percent": 100,
+          "totem_health_formula": "100% Health"
+        },
+        {
+          "id": 6,
+          "variant": "legendary",
+          "relic_level": 30,
+          "name": "Might of Kin",
+          "type": ["Energy Gain"],
+          "description": "While Martha is alive, she and her allies gain more Energy from incoming damage. This effect applies only to Heroes who started the battle alongside Martha.",
+          "energy_gain_bonus_percent": 25
+        }
+      ],
+      "legendary_relic_level": 30,
+      "relic_progression": [
+        {
+          "level": 1,
+          "health": 42658,
+          "magic_attack": 4260,
+          "relic_shards_for_this_tier": 50,
+          "relic_shards_total_cumulative": 50
+        },
+        {
+          "level": 10,
+          "health": 75545,
+          "magic_attack": 7644,
+          "relic_shards_for_this_tier": 280,
+          "relic_shards_total_cumulative": 330
+        },
+        {
+          "level": 20,
+          "health": 212093,
+          "magic_attack": 21182,
+          "relic_shards_for_this_tier": 800,
+          "relic_shards_total_cumulative": 1130
+        },
+        {
+          "level": 30,
+          "health": 430848,
+          "magic_attack": 43027,
+          "relic_shards_for_this_tier": 1750,
+          "relic_shards_total_cumulative": 2880
+        }
+      ],
+      "relic_max_level": {
+        "health": 430848,
+        "magic_attack": 43027
+      },
+      "skins": [
+        {"name": "Default skin", "stat": "Intelligence", "level": 60, "bonus": 1365},
+        {"name": "Winter Skin", "stat": "Magic Attack", "level": 60, "bonus": 10650},
+        {"name": "Solar Skin", "stat": "Magic Defense", "level": 60, "bonus": 10650},
+        {"name": "Masquerade Skin", "stat": "Health", "level": 60, "bonus": 106645},
+        {"name": "Celestial Skin", "stat": "Magic Attack", "level": 60, "bonus": 21300, "is_plus": true},
+        {"name": "Hexbreaker Skin", "stat": "Toughness", "level": 60, "bonus": 5920, "is_plus": true}
+      ],
+      "artifacts": [
+        {
+          "name": "Zarakkari Teapot",
+          "slot": "Weapon",
+          "level": 120,
+          "evolve": 6,
+          "bigStar": true,
+          "activation_chance": "100%",
+          "effect": "Armor +43719"
+        },
+        {
+          "name": "Tome of Arcane Knowledge",
+          "slot": "Book",
+          "level": 120,
+          "evolve": 6,
+          "bigStar": true,
+          "effect": "Magic Attack +14574, Health +72864"
+        },
+        {
+          "name": "Ring of Intelligence",
+          "slot": "Ring",
+          "level": 120,
+          "evolve": 6,
+          "bigStar": true,
+          "intelligence": 5445,
+          "derived": {"magic_attack": 16335, "magic_defense": 5445, "physical_attack": 5445}
+        }
+      ],
+      "glyphs": {
+        "class": "Healer",
+        "glyphs_level": 80,
+        "list": [
+          {"name": "Magic Attack", "level": 80, "bonus": 12850},
+          {"name": "Health", "level": 80, "bonus": 122800},
+          {"name": "Magic Defense", "level": 80, "bonus": 12850},
+          {"name": "Armor", "level": 80, "bonus": 12850},
+          {"name": "Intelligence", "level": 80, "bonus": 2110}
+        ]
+      },
+      "gift_of_the_elements": {
+        "level": 30,
+        "bonuses": {"strength": 360, "agility": 360, "intelligence": 720}
+      },
+      "hydra_guide": {
+        "title": "Martha vs Hydras",
+        "description": "Martha is a great hero against hydras she can heal the team a lot with her teapot and also speed up her allies, it's a great combo to help with the Jhu and Mojo combo against hydras, and also help with the Xe'sha and Aidan combo.",
+        "image": {
+          "src": "../../img-HWM/Martha-img/martha-hydra-2023.webp",
+          "alt": "Martha vs hydra",
+          "caption": "Martha against Hydra in Hero Wars Mobile"
+        }
+      },
+      "strong_against": ["Jorgen", "Jhu", "Orion", "Artemis", "Cleaver", "Astrid and Lucas"],
+      "counters": ["Agama", "Celeste", "Luther", "Keira", "Ginger", "Kayla"],
+      "best_teams": [
+        ["Martha(talisman2)", "Folio(talisman2)", "Agama(talisman1)", "Rufus(talisman1)", "Wodryn(talisman1)"],
+        ["Mushy & Shroom(talisman2)", "Byrna(talisman2)", "Alvanor(talisman2)", "Guus(talisman2)", "Martha(talisman2)"]
+      ],
+      "old_teams_intro": "Martha, the esteemed healer and supporter in Hero Wars, shines brightest when paired with synergistic allies who can maximize her healing powers and utility on the battlefield. In this guide, we'll explore some of the best team compositions featuring Martha that can dominate in various game modes.",
+      "old_teams": [
+        {
+          "rank": 1,
+          "heroes": ["Martha", "Faceless", "Jorgen", "Satori", "Astaroth"],
+          "description": "This team composition revolves around disrupting enemy formations and dealing significant damage with Satori while Martha keeps the team sustained with her healing abilities. Faceless can copy essential enemy skills, Jorgen can disrupt enemy energy regeneration, and Astaroth serves as a sturdy frontline tank."
+        },
+        {
+          "rank": 2,
+          "heroes": ["Martha", "Jorgen", "Celeste", "Satori", "Astaroth"],
+          "description": "Celeste enhances the team's survivability with her healing block, and heals, complementing Martha's own healing capabilities. Jorgen's energy manipulation disrupts enemy abilities, while Satori deals damage based on marked enemy, making this team effective against opponents."
+        },
+        {
+          "rank": 3,
+          "heroes": ["Martha", "Lars", "Jorgen", "Krista", "Astaroth"],
+          "description": "Lars and Krista provide high damage output and crowd control effects, while Martha and Jorgen ensure the team's sustainability and disrupt enemy strategies. Astaroth's tankiness helps protect the backline heroes, allowing them to unleash their full potential."
+        },
+        {
+          "rank": 4,
+          "heroes": ["Martha", "Faceless", "Jorgen", "K'arkh", "Astaroth"],
+          "description": "K'arkh serves as the primary damage dealer in this team composition, with Martha and Jorgen providing support and disruption. Faceless can copy powerful enemy abilities, adding versatility to the team's strategy. Astaroth's tanking abilities ensure that the damage dealers stay protected."
+        },
+        {
+          "rank": 5,
+          "heroes": ["Martha", "Faceless", "Nebula", "K'arkh", "Astaroth"],
+          "description": "Nebula enhances the team's damage output by buffing allies' attack power, while Martha and Astaroth maintain the team's survivability. Faceless can copy crucial enemy abilities, and K'arkh serves as the primary damage dealer with his high burst damage potential."
+        }
+      ]
+    }
+  ]
+}
