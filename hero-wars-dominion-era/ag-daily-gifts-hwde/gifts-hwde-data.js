@@ -10,6 +10,10 @@
 https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=f2e85f01b05236e6ea982a390f7e1b92
 
 */window.HWDE_GIFTS = [
+  { date:'2026-04-06', type:'code', code:'HOLIDAYMAGIC', giftLinkFb:'https://herowars.me/4B6J2p7', note:'until|2027-12-28T02:00:00Z',
+  rewards:['prestige-trophy x5', 'energy x1000', 'titan-season-xp x1000'] },
+
+
   { date:'2026-12-24', type:'link', giftId:'f2e85f01b05236e6ea982a390f7e1b92', note:'level', rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }] },
 
 { date:'2026-12-24', type:'link', giftLinkWeb:'https://herowars.me/4AKyfQy', giftLinkFb:'https://herowars.me/4ug0vsw', note:'until|2026-12-28T02:00:00Z',

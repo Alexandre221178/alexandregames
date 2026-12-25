@@ -1,6 +1,6 @@
 /* gifts-hwde-component.js
    Renders daily gifts from window.HWDE_GIFTS (flat array).
-   Types: 'link' (Web + Facebook buttons) | 'code' (promo code box)
+   Types: 'link' (Web + Facebook buttons) | 'code' (Web code + optional giftLinkFb)
    Platform-split rewards: { web:'item-key xN', fb:'fb-item-key xN' }
    Data format: see gifts-hwde-data.js header for templates.
 */
@@ -20,6 +20,14 @@
 
   // ─── REWARD PRESETS ──────────────────────────────────────
   var PRESETS = {
+    'prestige-trophy': {
+      img: 'prestige-trophy.webp', alt: 'Prestige Trophy',
+      titles: { en:'Prestige Trophy', pt:'Troféu de Prestígio', de:'Prestigetrophäe', es:'Trofeo de prestigio', fr:'Trophée de prestige', ja:'名声トロフィー' }
+    },
+    'titan-season-xp': {
+      img: 'titan-season-xp.webp', alt: 'Titan Season XP',
+      titles: { en:'Titan Season XP', pt:'XP da Temporada dos Titãs', de:'Titanensaison-EP', es:'EXP de la temporada de titanes', fr:'EXP de la saison des Titans', ja:'タイタンシーズン経験値' }
+    },
     'energy': {
       img: 'energy.webp', alt: 'Energy',
       titles: { en:'Energy', pt:'Energia', de:'Energie', es:'Energía', fr:'Énergie', ja:'エネルギー' }
@@ -261,7 +269,8 @@
       expired: '(expired)',
       webBtn: '🎁 Redeem your Hero Wars Web - Gift',
       fbBtn: '🎁 Redeem your Hero Wars Facebook gift',
-      codeLabel: '🎁 Code:',
+      codeLabel: '🎁 Web code:',
+      copyCode: 'Copy code', copied: 'Copied!', copyFailed: 'Copy manually',
       noteUntil: 'Note: The link works until {date}.',
       noteLevel: 'Note: The link works 24 hours and the type of Boxes depends on your Team Level!',
       note24h: 'Note: The link works 24 hours.',
@@ -275,7 +284,8 @@
       expired: '(expirado)',
       webBtn: '🎁 Resgatar presente Web Hero Wars',
       fbBtn: '🎁 Resgatar presente Facebook Hero Wars',
-      codeLabel: '🎁 Código:',
+      codeLabel: '🎁 Código Web:',
+      copyCode: 'Copiar código', copied: 'Copiado!', copyFailed: 'Copie manualmente',
       noteUntil: 'Nota: O link funciona até {date}.',
       noteLevel: 'Nota: O link funciona por 24 horas e o tipo de Caixas depende do Nível da sua Equipe!',
       note24h: 'Nota: O link funciona por 24 horas.',
@@ -289,7 +299,8 @@
       expired: '(abgelaufen)',
       webBtn: '🎁 Hero Wars Web-Geschenk einlösen',
       fbBtn: '🎁 Hero Wars Facebook-Geschenk einlösen',
-      codeLabel: '🎁 Code:',
+      codeLabel: '🎁 Web-Code:',
+      copyCode: 'Code kopieren', copied: 'Kopiert!', copyFailed: 'Manuell kopieren',
       noteUntil: 'Hinweis: Der Link gilt bis {date}.',
       noteLevel: 'Hinweis: Der Link gilt 24 Stunden und der Boxtyp hängt von Ihrem Teamlevel ab!',
       note24h: 'Hinweis: Der Link gilt 24 Stunden.',
@@ -303,7 +314,8 @@
       expired: '(expirado)',
       webBtn: '🎁 Canjear regalo Web Hero Wars',
       fbBtn: '🎁 Canjear regalo Facebook Hero Wars',
-      codeLabel: '🎁 Código:',
+      codeLabel: '🎁 Código web:',
+      copyCode: 'Copiar código', copied: '¡Copiado!', copyFailed: 'Copia manualmente',
       noteUntil: 'Nota: El enlace funciona hasta {date}.',
       noteLevel: 'Nota: El enlace funciona 24 horas y el tipo de Cajas depende de tu Nivel de Equipo!',
       note24h: 'Nota: El enlace funciona 24 horas.',
@@ -317,7 +329,8 @@
       expired: '(expiré)',
       webBtn: '🎁 Récupérer votre cadeau Web Hero Wars',
       fbBtn: '🎁 Récupérer votre cadeau Facebook Hero Wars',
-      codeLabel: '🎁 Code :',
+      codeLabel: '🎁 Code Web :',
+      copyCode: 'Copier le code', copied: 'Copié !', copyFailed: 'Copiez manuellement',
       noteUntil: "Note : Le lien fonctionne jusqu'au {date}.",
       noteLevel: "Note : Le lien fonctionne 24 heures et le type de Boîtes dépend de votre Niveau d'Équipe !",
       note24h: 'Note : Le lien fonctionne 24 heures.',
@@ -331,7 +344,8 @@
       expired: '（期限切れ）',
       webBtn: '🎁 ウェブ版ギフトを受け取る',
       fbBtn: '🎁 フェイスブック版ギフトを受け取る',
-      codeLabel: '🎁 コード：',
+      codeLabel: '🎁 ウェブ版コード：',
+      copyCode: 'コードをコピー', copied: 'コピーしました', copyFailed: '手動でコピーしてください',
       noteUntil: '注意：リンクは{date}まで有効です。',
       noteLevel: '注意：リンクは24時間有効で、ボックスの種類はチームレベルによって異なります！',
       note24h: '注意：リンクは24時間有効です。',
@@ -380,7 +394,7 @@
 
   function formatDateTime(dt, lang) {
     var d = new Date(dt);
-    return d.toLocaleDateString(LOCALES[lang] || LOCALES.en, { month: 'long', day: 'numeric', timeZone: 'UTC' }) +
+    return d.toLocaleDateString(LOCALES[lang] || LOCALES.en, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) +
       ', ' + d.toLocaleTimeString(LOCALES[lang] || LOCALES.en, { hour: 'numeric', minute: '2-digit', timeZone: 'UTC', timeZoneName: 'short' });
   }
 
@@ -526,15 +540,22 @@
 
   function renderCodeBox(entry, txt, colCount) {
     var cs = colCount + 1;
-    var displayCode = entry.expired
+    var deadline = (entry.note || '').split('|');
+    var expired = entry.expired || (deadline[0] === 'until' && Date.now() >= Date.parse(deadline[1]));
+    var displayCode = expired
       ? escapeHtml(entry.code) + '<br><em>' + escapeHtml(txt.expired) + '</em>'
-      : '<b>' + escapeHtml(entry.code) + '</b>';
+      : '<b style="user-select:all;">' + escapeHtml(entry.code) + '</b>' +
+        '<button type="button" data-copy-code aria-live="polite"' +
+        ' style="display:block;margin:6px auto 0;background:#ffd700;color:#000;border:1px solid #d4af37;border-radius:8px;padding:6px 12px;font-weight:bold;cursor:pointer;">' +
+        escapeHtml(txt.copyCode) + '</button>';
+    var fbUrl = entry.giftLinkFb || entry.giftLinkFacebook;
     return (
       '<tr><td colspan="' + cs + '" style="text-align:center;padding:7px;">' +
         '<div style="border:2px solid #d4af37;border-radius:10px;background-color:#fff8dc;display:inline-block;min-width:250px;padding:6px 12px;">' +
-          escapeHtml(txt.codeLabel) + ' ' + displayCode +
+          '<span style="color:#222;">' + escapeHtml(txt.codeLabel) + ' ' + displayCode + '</span>' +
         '</div>' +
-      '</td></tr>'
+      '</td></tr>' +
+      (!expired && fbUrl ? renderLinkButtons({ giftLinkFb: fbUrl }, txt, colCount) : '')
     );
   }
 
@@ -592,6 +613,23 @@
     }
 
     container.innerHTML = html;
+    container.querySelectorAll('[data-copy-code]').forEach(function (button) {
+      var resetTimer;
+      button.addEventListener('click', async function () {
+        var code = button.previousElementSibling;
+        clearTimeout(resetTimer);
+        try {
+          await navigator.clipboard.writeText(code.textContent);
+          button.textContent = txt.copied;
+        } catch (err) {
+          window.getSelection().selectAllChildren(code);
+          button.textContent = txt.copyFailed;
+        }
+        resetTimer = setTimeout(function () {
+          button.textContent = txt.copyCode;
+        }, 2500);
+      });
+    });
   }
 
   // ─── INIT ────────────────────────────────────────────────
