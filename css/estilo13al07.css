@@ -3563,10 +3563,6 @@ body.gifts-hwa-page {
     margin-right: 0;
   }
 
-  .gifts-hwa #ad-desktop {
-    position: static;
-  }
-
   .gifts-hwa .carousel-container {
     container-type: inline-size;
   }
