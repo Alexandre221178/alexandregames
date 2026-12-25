@@ -4,11 +4,11 @@
   "category": "Warriors",
   "gender": "female",
   "ranking": {
-    "position": 14
+    "position": 15
   },
   "basic_info": {
     "main_stat": "strength",
-    "obtention": "soul atrium",
+    "obtention": "soul chests, soul atrium",
     "roles": ["warrior", "support", "woman", "undead"],
     "basic_attack": {
       "damage": 77825,
@@ -86,11 +86,62 @@
         "formula": "30% physical attack + 50 * level"
       },
       "extra_damage": {
-        "value": 7783,
+        "value": 7782,
         "formula": "10% physical attack"
       }
     }
   ],
+  "arena_defense": {
+    "hero_popularity_rank": 11,
+    "hero_usage_percent": 18.72,
+    "most_used_teams": [
+      {
+        "team_number": 1,
+        "popularity_rank": 10,
+        "usage_percent": 1.24,
+        "team_count": 175,
+        "team_pet": "Khorus",
+        "alternative_team_pets": ["Robin", "Axel", "Garnet"],
+        "heroes": ["Sebastian", "Isaac", "K'arkh", "Lyria", "Wodryn"]
+      },
+      {
+        "team_number": 2,
+        "popularity_rank": 16,
+        "usage_percent": 0.55,
+        "team_count": 78,
+        "team_pet": "Axel",
+        "alternative_team_pets": ["Khorus", "Albus", "Fenris", "Oliver"],
+        "heroes": ["Lara Croft", "Sebastian", "Tristan", "Lyria", "Galahad"]
+      },
+      {
+        "team_number": 3,
+        "popularity_rank": 25,
+        "usage_percent": 0.35,
+        "team_count": 49,
+        "team_pet": "Khorus",
+        "alternative_team_pets": ["Axel", "Robin", "Fenris", "Oliver"],
+        "heroes": ["Lara Croft", "Fluffy", "Sebastian", "Keira", "Lyria"]
+      },
+      {
+        "team_number": 4,
+        "popularity_rank": 35,
+        "usage_percent": 0.26,
+        "team_count": 37,
+        "team_pet": "Axel",
+        "alternative_team_pets": ["Vex", "Khorus", "Albus", "Robin"],
+        "heroes": ["Sebastian", "Morrigan", "Keira", "Lyria", "Corvus"]
+      },
+      {
+        "team_number": 5,
+        "popularity_rank": 37,
+        "usage_percent": 0.24,
+        "team_count": 34,
+        "team_pet": "Axel",
+        "alternative_team_pets": ["Khorus", "Albus", "Robin"],
+        "heroes": ["Aidan", "Lara Croft", "Sebastian", "Nebula", "Lyria"]
+      }
+    ]
+  },
   "artifacts": [
     {
       "name": "Khopesh of Speaker with the Dead",
@@ -159,6 +210,36 @@
       "note": "Obtainable from Tournament of Hero Power (exclusive until unknown date)"
     }
   ],
+  "talisman": {
+    "name": "Lyria's Talisman",
+    "icon": "../images/hero/lyria/lyria-talisman-icon.webp",
+    "fragments_icon": "../images/hero/lyria/lyria-talisman-fragments-icon.webp",
+    "stats": {
+      "strength": 871,
+      "physical_attack": 6031,
+      "magic_defense": 9053,
+      "armor_penetration": 9053,
+      "power": 15971
+    },
+    "gains_from_strength": {
+      "health": 34840,
+      "physical_attack": 871,
+      "accuracy": 871,
+      "crit_resistance": 871
+    },
+    "cost": {
+      "talisman_fragments": 54180,
+      "gold": 5418000,
+      "forge_coin_estimates": {
+        "stat_count": 3,
+        "targets": [
+          { "minimum_percent": 70, "median": 700, "unlucky": 3000 },
+          { "minimum_percent": 80, "median": 3925, "unlucky": 16925 },
+          { "minimum_percent": 90, "median": 57800, "unlucky": 249725 }
+        ]
+      }
+    }
+  },
   "glyphs": [
     {
       "type": "physical_attack",
@@ -217,6 +298,9 @@
     "cost": { "eternal_seed": 586, "ancient_wisdom_crystal": 47400 }
   },
   "miscellaneous": {
+    "gear": {
+      "stats": { "health": 79459, "strength": 3499, "intelligence": 617, "agility": 617, "physical_attack": 21290, "magic_defense": 1302, "armor": 5695, "armor_penetration": 1060, "power": 36984 }
+    },
     "levels": {
       "stats": { "intelligence": 1430, "agility": 1560, "strength": 3510, "power": 17875 },
       "cost": { "huge_exp_potion": 483, "lyria_soul_stone": 630 }

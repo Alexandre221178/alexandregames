@@ -7,11 +7,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta property="article:published_time" content="2025-05-01T17:34-03:00" />
-<meta property="article:modified_time" content="2026-06-01T22:36:14-03:00" />
-<link rel="stylesheet" href="../../css/estilo13z.css">   
+<meta property="article:modified_time" content="2026-12-25T14:27:57-03:00" />
+<link rel="stylesheet" href="../../css/estilo13al07.css">
 
 <title>Guide de Lyria – Hero Wars: Dominion Era Compétences, Artéfacts et Équipes</title>
-<meta name="description" content="Découvrez comment construire et jouer Lyria dans Hero Wars: Dominion Era. Apprenez ses meilleures compétences, artéfacts, alliés, counters et synergies d’équipe.">
+<meta name="description" content="Découvrez comment améliorer Lyria dans Hero Wars: Dominion Era, son talisman, ses compétences, ses artéfacts et cinq équipes de défense en arène pour 2027.">
 
 <meta name="keywords" content="Guide de Lyria – Hero Wars: Dominion Era, Article, @1alexandregames, alexandregames, Avis, mobile, Astuces">
 <meta name="author" content="Alexandre Pereira Domingos">
@@ -75,16 +75,84 @@
    └───────▀▀▀▀ ▀▀───────────────────────────────────────────▀▀ ▀▀─────────┘
 </pre>
 -->  
-</head>
-<body>
-<div class="container">
-<div id="menu-container"></div><!-- Contêiner do menu -->
+<style>
+  #arena-defense .event-table {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    table-layout: fixed;
+    background: white;
+  }
+  #arena-defense .team-cell {
+    padding: 10px 2px;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+  #arena-defense .team-cell:first-child { background: #fff5d9; }
+  #arena-defense .team-cell span { margin-top: 5px; font-size: 0.9rem; }
+  #arena-defense .team-note {
+    padding: 10px 12px;
+    text-align: left;
+    background: #f8fafc;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  #arena-defense .team-note a { text-decoration: underline; }
+  #arena-defense .pet-label { display: none; }
+  #arena-defense .content-wrapper { container-type: inline-size; }
+  @container (max-width: 580px) {
+    #arena-defense .event-table, #arena-defense tbody,
+    #arena-defense tr, #arena-defense th, #arena-defense td { display: block; }
+    #arena-defense .event-table { border: 0; }
+    #arena-defense thead { display: none; }
+    #arena-defense tbody { margin-bottom: 12px; border: 1px solid #bbb; }
+    #arena-defense tr.lineup {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: #ddd;
+    }
+    #arena-defense .team-cell { background: white; }
+    #arena-defense th, #arena-defense td { border: 0; }
+    #arena-defense .pet-label { display: block; font-size: 0.8rem; color: #6b4700; }
+  }
+</style>
+</head><body><div class="container-principal"><div class="container-fixo">
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        function inserirAnuncio(id) {
+            var adContainer = document.getElementById(id);
+            if (adContainer) {
+                adContainer.style.display = "block";
+                var adDiv = document.createElement("ins");
+                adDiv.className = "adsbygoogle";
+                adDiv.style.display = "block";
+                adDiv.setAttribute("data-ad-client", "ca-pub-7838775403194689");
+                adDiv.setAttribute("data-ad-slot", "5099130776");
+                adDiv.setAttribute("data-ad-format", "auto");
+                adDiv.setAttribute("data-full-width-responsive", "true");
+                adContainer.appendChild(adDiv);
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            }
+        }
+
+        if (window.innerWidth > 768) {
+            inserirAnuncio("ad-desktop"); // Mostra no desktop
+        } else {
+            inserirAnuncio("ad-mobile"); // Mostra no mobile
+        }
+    });
+</script>
+<div class="menu-fixo"></div>
+<div id="ad-desktop" style="display:block;"></div>
+</div><div class="container">
+<div id="menu-container"></div>
 <script src="../../alex-java/nav13-global-fr.js" defer></script>
-<script src="../../alex-java/lazy-load.js"></script>
-       
-<header>          
+<script src="../../alex-java/lazy-load.js" defer></script>
+
+<header>
 <div class="text-title">  
-   <h1>Guide de Lyria – Hero Wars: Dominion Era<b> Compétences, Artéfacts et Équipes</b></h1>      
+   <h1>Guide de Lyria – Hero Wars: Dominion Era Compétences, Artéfacts et Équipes</h1>
 </div>
 
 <div id="google_translate_element"></div>
@@ -102,43 +170,8 @@
 </ul>
 </div>
 </header>
-<style>
-  .content-wrapper {
-   margin: 10px;
-  }
-  .content-wrapper p {
-    font-family: Arial, sans-serif;
-    font-size: 18px; /* tamanho padrão (mobile) */
-    line-height: 1.5;
-    margin: 0 0 1em 0;
-    color: #000000;
-     margin-left: 13px !important;
-  }
-  /* A partir de 768px (telas de PC e tablets maiores) */
-  @media (min-width: 768px) {
-    .content-wrapper p {
-      font-size: 22px;
-      margin-left: 13px
-    }
-  }
-</style>     
 
-<div class="ad-fold-container">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7838775403194689"
-   crossorigin="anonymous"></script>
-<!-- hero wars alliance guide articles counter, tierlist -->
-<ins class="adsbygoogle"
-   style="display:block; width:100%; height:auto;"
-   data-ad-client="ca-pub-7838775403194689"
-   data-ad-slot="5099130776"
-   data-ad-format="auto"
-   data-full-width-responsive="true"></ins>
-<script>
-   (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-</div>
-
-<!-- second half retirar melhora - pagespeed test</div> -->        
+<div id="ad-mobile" style="display: none;"></div>
 <div id="second-half" class="hidden">
 <!-- second half retirar </div> -->  
  
@@ -501,6 +534,102 @@
 </div>
 </div>
 
+<section class="sectionx" id="talisman">
+  <div class="emblem-title">
+    <img src="../images/hero/lyria/lyria-talisman-icon.webp" alt="" width="60" height="60" loading="lazy">
+    <h2>Talisman de Lyria</h2>
+  </div>
+  <p>La Force et la Défense magique aident Lyria à survivre en première ligne. La Pénétration d’armure améliore ses frappes contre les ennemis bien protégés. L’Attaque physique augmente les dégâts de chaque esprit de la Faucheuse d’Âmes.</p>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Bonus maximaux du talisman de Lyria</caption>
+      <thead><tr><th scope="col">Attribut</th><th scope="col">Bonus</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/strength.webp" alt="" title="Force" width="47" height="47" loading="lazy"> Force</th>
+          <td>+871</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/physical-attack.webp" alt="" title="Attaque physique" width="47" height="47" loading="lazy"> Attaque physique</th>
+          <td>+6 031</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/magic-defense.webp" alt="" title="Défense magique" width="47" height="47" loading="lazy"> Défense magique</th>
+          <td>+9 053</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/armor-penetration.webp" alt="" title="Pénétration d’armure" width="47" height="47" loading="lazy"> Pénétration d’armure</th>
+          <td>+9 053</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/power.webp" alt="" title="Puissance" width="47" height="47" loading="lazy"> Puissance</th>
+          <td>+15 971</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Bonus supplémentaires pour +871 en Force</caption>
+      <thead><tr><th scope="col">Attribut</th><th scope="col">Bonus</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/health.webp" alt="" title="Santé" width="47" height="47" loading="lazy"> Santé</th>
+          <td>+34 840</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/physical-attack.webp" alt="" title="Attaque physique" width="47" height="47" loading="lazy"> Attaque physique</th>
+          <td>+871</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/accuracy.webp" alt="" title="Précision" width="47" height="47" loading="lazy"> Précision</th>
+          <td>+871</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/crit-resistance.webp" alt="" title="Résistance aux coups critiques" width="47" height="47" loading="lazy"> Résistance aux coups critiques</th>
+          <td>+871</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Combien de dégâts le talisman ajoute-t-il ?</strong> Lyria gagne directement 6 031 points d’Attaque physique et 871 grâce à la Force, soit <strong>6 902 points d’Attaque physique supplémentaires</strong>. Chaque frappe de la Faucheuse d’Âmes utilise 45 % de l’Attaque physique. Avant la réduction par l’armure, cela représente environ 3 106 points de dégâts supplémentaires par frappe, soit 9 318 pour les trois premières.</p>
+
+  <h3>Coût d’amélioration du talisman de Lyria</h3>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Ressources pour atteindre le niveau maximal</caption>
+      <thead><tr><th scope="col">Ressource</th><th scope="col">Quantité</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><img src="../images/hero/lyria/lyria-talisman-fragments-icon.webp" alt="" title="Fragments du talisman de Lyria" width="47" height="47" loading="lazy"> Fragments du talisman de Lyria</th>
+          <td>54 180</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/events/shared/gold.webp" alt="" title="Or" width="47" height="47" loading="lazy"> Or</th>
+          <td>5 418 000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="emblem-title">
+    <img src="../images/events/shared/forge-coin.webp" alt="" title="Pièce de forge" width="47" height="47" loading="lazy">
+    <h3>Coût en pièces de forge</h3>
+  </div>
+  <p>Choisissez le pourcentage minimal souhaité pour chacun des trois attributs. Les estimations couvrent les trois attributs ensemble. En cas de malchance, le coût peut dépasser le montant de la dernière colonne.</p>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Estimation en pièces de forge pour les trois attributs</caption>
+      <thead><tr><th scope="col">Objectif par attribut</th><th scope="col">Coût médian</th><th scope="col">Avec de la malchance</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">70%+</th><td>700</td><td>3 000</td></tr>
+        <tr><th scope="row">80%+</th><td>3 925</td><td>16 925</td></tr>
+        <tr><th scope="row">90%+</th><td>57 800</td><td>249 725</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
 <div class="sectionx">
 <h2>Priorité d’Évolution des Glyphes de Lyria</h2>
 <p>
@@ -669,10 +798,92 @@
 
 </section>
 
+<section class="sectionx" id="arena-defense">
+  <h2 id="arena-defense-title">Meilleures équipes de défense en arène en 2027</h2>
+  <p>Les cinq équipes associent Lyria et Sebastian. Le premier portrait représente le familier de l’équipe. Sous chaque formation, vous trouverez d’autres familiers à essayer en gardant les cinq mêmes héros.</p>
+  <div class="content-wrapper" role="region" aria-labelledby="arena-defense-title" tabindex="0">
+    <table class="event-table">
+      <thead>
+        <tr><th scope="col">Familier</th><th scope="colgroup" colspan="5">Héros</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Équipe n° 1</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/khorus-en.html"><img class="hero-img" src="../images/pets/khorus/khorus.webp" alt="" width="40" height="40" loading="lazy"><span>Khorus</span><small class="pet-label">Familier</small></a></td>
+          <td class="team-cell"><a href="./sebastian-en.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sébastien</span></a></td>
+          <td class="team-cell"><a href="./isaac-en.html"><img class="hero-img" src="../../imagens/image-shared/isaac-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Isaac</span></a></td>
+          <td class="team-cell"><a href="./karkh-fr.html"><img class="hero-img" src="../../imagens/image-shared/karkh-75px.webp" alt="" width="40" height="40" loading="lazy"><span>K'arkh</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+          <td class="team-cell"><a href="./wodryn-fr.html"><img class="hero-img" src="../../imagens/image-shared/wodryn-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Wodryn</span></a></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Autres familiers :</strong> Vous pouvez remplacer Khorus par <a href="../pet/robin-fr.html">Robin</a>, <a href="../pet/axel-en.html">Axel</a> ou <a href="../pet/garnet-fr.html">Garnet</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Équipe n° 2</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/axel-en.html"><img class="hero-img" src="../images/pets/axel/axel.webp" alt="" width="40" height="40" loading="lazy"><span>Axel</span><small class="pet-label">Familier</small></a></td>
+          <td class="team-cell"><a href="./lara-croft-en.html"><img class="hero-img" src="../../imagens/image-shared/lara-croft-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lara Croft</span></a></td>
+          <td class="team-cell"><a href="./sebastian-en.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sébastien</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/tristan-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Tristan</span></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+          <td class="team-cell"><a href="./galahad-fr.html"><img class="hero-img" src="../../imagens/image-shared/galahad-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Galaad</span></a></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Autres familiers :</strong> Vous pouvez remplacer Axel par <a href="../pet/khorus-en.html">Khorus</a>, <a href="../pet/albus-en.html">Albus</a>, <a href="../pet/fenris-en.html">Fenris</a> ou <a href="../pet/oliver-en.html">Oliver</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Équipe n° 3</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/khorus-en.html"><img class="hero-img" src="../images/pets/khorus/khorus.webp" alt="" width="40" height="40" loading="lazy"><span>Khorus</span><small class="pet-label">Familier</small></a></td>
+          <td class="team-cell"><a href="./lara-croft-en.html"><img class="hero-img" src="../../imagens/image-shared/lara-croft-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lara Croft</span></a></td>
+          <td class="team-cell"><a href="./fluffy-fr.html"><img class="hero-img" src="../../imagens/image-shared/fluffy-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Fluffy</span></a></td>
+          <td class="team-cell"><a href="./sebastian-en.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sébastien</span></a></td>
+          <td class="team-cell"><a href="./keira-en.html"><img class="hero-img" src="../../imagens/image-shared/keira-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Keira</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Autres familiers :</strong> Vous pouvez remplacer Khorus par <a href="../pet/axel-en.html">Axel</a>, <a href="../pet/robin-fr.html">Robin</a>, <a href="../pet/fenris-en.html">Fenris</a> ou <a href="../pet/oliver-en.html">Oliver</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Équipe n° 4</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/axel-en.html"><img class="hero-img" src="../images/pets/axel/axel.webp" alt="" width="40" height="40" loading="lazy"><span>Axel</span><small class="pet-label">Familier</small></a></td>
+          <td class="team-cell"><a href="./sebastian-en.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sébastien</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/morrigan-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Morrigan</span></td>
+          <td class="team-cell"><a href="./keira-en.html"><img class="hero-img" src="../../imagens/image-shared/keira-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Keira</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+          <td class="team-cell"><a href="./corvus-en.html"><img class="hero-img" src="../../imagens/image-shared/corvus-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Corvus</span></a></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Autres familiers :</strong> Vous pouvez remplacer Axel par <a href="../pet/vex-en.html">Vex</a>, <a href="../pet/khorus-en.html">Khorus</a>, <a href="../pet/albus-en.html">Albus</a> ou <a href="../pet/robin-fr.html">Robin</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Équipe n° 5</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/axel-en.html"><img class="hero-img" src="../images/pets/axel/axel.webp" alt="" width="40" height="40" loading="lazy"><span>Axel</span><small class="pet-label">Familier</small></a></td>
+          <td class="team-cell"><a href="./aidan-fr.html"><img class="hero-img" src="../../imagens/image-shared/aidan-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Aidan</span></a></td>
+          <td class="team-cell"><a href="./lara-croft-en.html"><img class="hero-img" src="../../imagens/image-shared/lara-croft-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lara Croft</span></a></td>
+          <td class="team-cell"><a href="./sebastian-en.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sébastien</span></a></td>
+          <td class="team-cell"><a href="./nebula-en.html"><img class="hero-img" src="../../imagens/image-shared/nebula-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Nébula</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Autres familiers :</strong> Vous pouvez remplacer Axel par <a href="../pet/khorus-en.html">Khorus</a>, <a href="../pet/albus-en.html">Albus</a> ou <a href="../pet/robin-fr.html">Robin</a>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
 <div class="sectionx">
 <section>
 
-<h2>Meilleures Équipes pour Lyria - Hero Wars: Dominion Era</h2>
+<h2>Autres équipes pour Lyria</h2>
 
 <h3>Analyse de l’Équipe n°1 :</h3>
 

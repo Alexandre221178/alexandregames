@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta property="article:published_time" content="2025-05-01T17:34-03:00" />
-<meta property="article:modified_time" content="2026-06-01T22:36:14-03:00" />
-<link rel="stylesheet" href="../../css/estilo13z.css">
+<meta property="article:modified_time" content="2026-12-25T14:27:57-03:00" />
+<link rel="stylesheet" href="../../css/estilo13al07.css">
 
 <title>Guia da Lyria - Hero Wars: Dominion Era, Sinergias, Artefatos e Times</title>
-<meta name="description" content="Descubra como jogar com a Lyria em Hero Wars: Dominion Era. Aprenda suas melhores habilidades, artefatos, aliados, contra-ataques e sinergias de equipe.">
+<meta name="description" content="Aprenda a desenvolver Lyria em Hero Wars: Dominion Era. Veja o talismã, as habilidades, os artefatos e cinco times de defesa da Arena para 2027.">
 <meta name="keywords" content="#Lyria em Hero Wars: Dominion Era, Artigo, @1alexandregames, #alexandregames, Dicas, Tutorial, Dicas, ">
 <meta name="author" content="Alexandre Pereira Domingos">
 
@@ -73,16 +73,84 @@
    └───────▀▀▀▀ ▀▀───────────────────────────────────────────▀▀ ▀▀─────────┘
 </pre>
 -->
-</head>
-<body> 
-<div class="container">
-<div id="menu-container"></div><!-- Contêiner do menu -->
-<script src="../../alex-java/nav13-global-en.js" defer></script>
-<script src="../../alex-java/lazy-load.js"></script>
-   
+<style>
+  #arena-defense .event-table {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    table-layout: fixed;
+    background: white;
+  }
+  #arena-defense .team-cell {
+    padding: 10px 2px;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+  #arena-defense .team-cell:first-child { background: #fff5d9; }
+  #arena-defense .team-cell span { margin-top: 5px; font-size: 0.9rem; }
+  #arena-defense .team-note {
+    padding: 10px 12px;
+    text-align: left;
+    background: #f8fafc;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  #arena-defense .team-note a { text-decoration: underline; }
+  #arena-defense .pet-label { display: none; }
+  #arena-defense .content-wrapper { container-type: inline-size; }
+  @container (max-width: 580px) {
+    #arena-defense .event-table, #arena-defense tbody,
+    #arena-defense tr, #arena-defense th, #arena-defense td { display: block; }
+    #arena-defense .event-table { border: 0; }
+    #arena-defense thead { display: none; }
+    #arena-defense tbody { margin-bottom: 12px; border: 1px solid #bbb; }
+    #arena-defense tr.lineup {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: #ddd;
+    }
+    #arena-defense .team-cell { background: white; }
+    #arena-defense th, #arena-defense td { border: 0; }
+    #arena-defense .pet-label { display: block; font-size: 0.8rem; color: #6b4700; }
+  }
+</style>
+</head><body><div class="container-principal"><div class="container-fixo">
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        function inserirAnuncio(id) {
+            var adContainer = document.getElementById(id);
+            if (adContainer) {
+                adContainer.style.display = "block";
+                var adDiv = document.createElement("ins");
+                adDiv.className = "adsbygoogle";
+                adDiv.style.display = "block";
+                adDiv.setAttribute("data-ad-client", "ca-pub-7838775403194689");
+                adDiv.setAttribute("data-ad-slot", "5099130776");
+                adDiv.setAttribute("data-ad-format", "auto");
+                adDiv.setAttribute("data-full-width-responsive", "true");
+                adContainer.appendChild(adDiv);
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            }
+        }
+
+        if (window.innerWidth > 768) {
+            inserirAnuncio("ad-desktop"); // Mostra no desktop
+        } else {
+            inserirAnuncio("ad-mobile"); // Mostra no mobile
+        }
+    });
+</script>
+<div class="menu-fixo"></div>
+<div id="ad-desktop" style="display:block;"></div>
+</div><div class="container">
+<div id="menu-container"></div>
+<script src="../../alex-java/nav13-global-pt.js" defer></script>
+<script src="../../alex-java/lazy-load.js" defer></script>
+
 <header>
 <div class="text-title">   
-    <h1>Guia da Lyria - Hero Wars: Dominion Era,<b> Sinergias, Artefatos e Times</b></h1>
+    <h1>Guia da Lyria - Hero Wars: Dominion Era, Sinergias, Artefatos e Times</h1>
 </div>
 <div class="share-buttons">
     <a id="whatsapp-share" class="share-button whatsapp" href="#" target="_blank">WhatsApp</a>
@@ -98,22 +166,7 @@
 </div>
 </header>
 
-<div class="ad-fold-container">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7838775403194689"
-   crossorigin="anonymous"></script>
-<!-- hero wars alliance guide articles counter, tierlist -->
-<ins class="adsbygoogle"
-   style="display:block; width:100%; height:auto;"
-   data-ad-client="ca-pub-7838775403194689"
-   data-ad-slot="5099130776"
-   data-ad-format="auto"
-   data-full-width-responsive="true"></ins>
-<script>
-   (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-</div>
-
-<!-- second half retirar melhora - pagespeed test</div> -->        
+<div id="ad-mobile" style="display: none;"></div>
 <div id="second-half" class="hidden">
 <!-- second half retirar </div> -->  
 
@@ -459,6 +512,102 @@
       <p><strong>Prioridade de Evolução:</strong> 2</p>
     </div>
 </div>
+<section class="sectionx" id="talisman">
+  <div class="emblem-title">
+    <img src="../images/hero/lyria/lyria-talisman-icon.webp" alt="" width="60" height="60" loading="lazy">
+    <h2>Talismã da Lyria</h2>
+  </div>
+  <p>A Força e a Defesa Mágica ajudam Lyria a sobreviver na linha de frente. A Penetração de Armadura ajuda contra inimigos com armadura alta, e o Ataque Físico aumenta o dano de cada espírito da Ceifadora de Almas.</p>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Bônus máximos do Talismã da Lyria</caption>
+      <thead><tr><th scope="col">Atributo</th><th scope="col">Bônus</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/strength.webp" alt="" title="Força" width="47" height="47" loading="lazy"> Força</th>
+          <td>+871</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/physical-attack.webp" alt="" title="Ataque Físico" width="47" height="47" loading="lazy"> Ataque Físico</th>
+          <td>+6.031</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/magic-defense.webp" alt="" title="Defesa Mágica" width="47" height="47" loading="lazy"> Defesa Mágica</th>
+          <td>+9.053</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/armor-penetration.webp" alt="" title="Penetração de Armadura" width="47" height="47" loading="lazy"> Penetração de Armadura</th>
+          <td>+9.053</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/power.webp" alt="" title="Poder" width="47" height="47" loading="lazy"> Poder</th>
+          <td>+15.971</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Ganhos adicionais de +871 de Força</caption>
+      <thead><tr><th scope="col">Atributo</th><th scope="col">Bônus</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/health.webp" alt="" title="Vida" width="47" height="47" loading="lazy"> Vida</th>
+          <td>+34.840</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/physical-attack.webp" alt="" title="Ataque Físico" width="47" height="47" loading="lazy"> Ataque Físico</th>
+          <td>+871</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/accuracy.webp" alt="" title="Precisão" width="47" height="47" loading="lazy"> Precisão</th>
+          <td>+871</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/glyphs/crit-resistance.webp" alt="" title="Resistência a Acertos Críticos" width="47" height="47" loading="lazy"> Resistência a Acertos Críticos</th>
+          <td>+871</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Quanto dano o talismã acrescenta?</strong> Lyria recebe +6.031 de Ataque Físico diretamente e mais 871 pela Força, totalizando <strong>+6.902 de Ataque Físico</strong>. Cada golpe da Ceifadora de Almas usa 45% do Ataque Físico. Isso acrescenta cerca de 3.106 de dano por golpe ou 9.318 nos três primeiros golpes, antes da redução por armadura.</p>
+
+  <h3>Custo de evolução do Talismã da Lyria</h3>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Recursos para atingir o nível máximo</caption>
+      <thead><tr><th scope="col">Recurso</th><th scope="col">Quantidade</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><img src="../images/hero/lyria/lyria-talisman-fragments-icon.webp" alt="" title="Fragmentos do Talismã da Lyria" width="47" height="47" loading="lazy"> Fragmentos do Talismã da Lyria</th>
+          <td>54.180</td>
+        </tr>
+        <tr>
+          <th scope="row"><img src="../images/events/shared/gold.webp" alt="" title="Ouro" width="47" height="47" loading="lazy"> Ouro</th>
+          <td>5.418.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="emblem-title">
+    <img src="../images/events/shared/forge-coin.webp" alt="" title="Moeda de Forja" width="47" height="47" loading="lazy">
+    <h3>Custos em Moedas de Forja</h3>
+  </div>
+  <p>Escolha a porcentagem mínima desejada para cada um dos três atributos. As estimativas cobrem os três juntos. Em caso de azar, você pode gastar até mais do que o valor indicado na última coluna.</p>
+  <div class="content-wrapper">
+    <table class="event-table">
+      <caption>Estimativa de Moedas de Forja para os três atributos</caption>
+      <thead><tr><th scope="col">Meta por atributo</th><th scope="col">Custo mediano</th><th scope="col">Custo com azar</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">70%+</th><td>700</td><td>3.000</td></tr>
+        <tr><th scope="row">80%+</th><td>3.925</td><td>16.925</td></tr>
+        <tr><th scope="row">90%+</th><td>57.800</td><td>249.725</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
 <div class="sectionx">
 <h2>Prioridade de Evolução dos Glifos da Lyria</h2>
 <p>
@@ -624,9 +773,91 @@
 </section>
 
 
+<section class="sectionx" id="arena-defense">
+  <h2 id="arena-defense-title">Melhores times de defesa da Arena em 2027</h2>
+  <p>Os cinco times combinam Lyria e Sebastian. O primeiro retrato mostra o mascote da equipe. Abaixo de cada formação, você encontra alternativas para trocar o mascote sem mudar os cinco heróis.</p>
+  <div class="content-wrapper" role="region" aria-labelledby="arena-defense-title" tabindex="0">
+    <table class="event-table">
+      <thead>
+        <tr><th scope="col">Mascote da equipe</th><th scope="colgroup" colspan="5">Heróis</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Time #1</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/khorus-pt.html"><img class="hero-img" src="../images/pets/khorus/khorus.webp" alt="" width="40" height="40" loading="lazy"><span>Khorus</span><small class="pet-label">Mascote da equipe</small></a></td>
+          <td class="team-cell"><a href="./sebastian-pt.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sebastian</span></a></td>
+          <td class="team-cell"><a href="./isaac-pt.html"><img class="hero-img" src="../../imagens/image-shared/isaac-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Isaac</span></a></td>
+          <td class="team-cell"><a href="./karkh-pt.html"><img class="hero-img" src="../../imagens/image-shared/karkh-75px.webp" alt="" width="40" height="40" loading="lazy"><span>K'arkh</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+          <td class="team-cell"><a href="./wodryn-pt.html"><img class="hero-img" src="../../imagens/image-shared/wodryn-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Wodryn</span></a></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Mascotes alternativos:</strong> Você pode substituir Khorus por <a href="../pet/robin-pt.html">Robin</a>, <a href="../pet/axel-pt.html">Axel</a> ou <a href="../pet/garnet-pt.html">Garnet</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Time #2</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/axel-pt.html"><img class="hero-img" src="../images/pets/axel/axel.webp" alt="" width="40" height="40" loading="lazy"><span>Axel</span><small class="pet-label">Mascote da equipe</small></a></td>
+          <td class="team-cell"><a href="./lara-croft-pt.html"><img class="hero-img" src="../../imagens/image-shared/lara-croft-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lara Croft</span></a></td>
+          <td class="team-cell"><a href="./sebastian-pt.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sebastian</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/tristan-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Tristan</span></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+          <td class="team-cell"><a href="./galahad-pt.html"><img class="hero-img" src="../../imagens/image-shared/galahad-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Galahad</span></a></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Mascotes alternativos:</strong> Você pode substituir Axel por <a href="../pet/khorus-pt.html">Khorus</a>, <a href="../pet/albus-pt.html">Albus</a>, <a href="../pet/fenris-pt.html">Fenris</a> ou <a href="../pet/oliver-pt.html">Oliver</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Time #3</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/khorus-pt.html"><img class="hero-img" src="../images/pets/khorus/khorus.webp" alt="" width="40" height="40" loading="lazy"><span>Khorus</span><small class="pet-label">Mascote da equipe</small></a></td>
+          <td class="team-cell"><a href="./lara-croft-pt.html"><img class="hero-img" src="../../imagens/image-shared/lara-croft-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lara Croft</span></a></td>
+          <td class="team-cell"><a href="./fluffy-pt.html"><img class="hero-img" src="../../imagens/image-shared/fluffy-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Fofinho</span></a></td>
+          <td class="team-cell"><a href="./sebastian-pt.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sebastian</span></a></td>
+          <td class="team-cell"><a href="./keira-pt.html"><img class="hero-img" src="../../imagens/image-shared/keira-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Keira</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Mascotes alternativos:</strong> Você pode substituir Khorus por <a href="../pet/axel-pt.html">Axel</a>, <a href="../pet/robin-pt.html">Robin</a>, <a href="../pet/fenris-pt.html">Fenris</a> ou <a href="../pet/oliver-pt.html">Oliver</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Time #4</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/axel-pt.html"><img class="hero-img" src="../images/pets/axel/axel.webp" alt="" width="40" height="40" loading="lazy"><span>Axel</span><small class="pet-label">Mascote da equipe</small></a></td>
+          <td class="team-cell"><a href="./sebastian-pt.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sebastian</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/morrigan-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Morrigan</span></td>
+          <td class="team-cell"><a href="./keira-pt.html"><img class="hero-img" src="../../imagens/image-shared/keira-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Keira</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+          <td class="team-cell"><a href="./corvus-pt.html"><img class="hero-img" src="../../imagens/image-shared/corvus-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Corvus</span></a></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Mascotes alternativos:</strong> Você pode substituir Axel por <a href="../pet/vex-pt.html">Vex</a>, <a href="../pet/khorus-pt.html">Khorus</a>, <a href="../pet/albus-pt.html">Albus</a> ou <a href="../pet/robin-pt.html">Robin</a>.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="6">Time #5</th></tr>
+        <tr class="lineup">
+          <td class="team-cell"><a href="../pet/axel-pt.html"><img class="hero-img" src="../images/pets/axel/axel.webp" alt="" width="40" height="40" loading="lazy"><span>Axel</span><small class="pet-label">Mascote da equipe</small></a></td>
+          <td class="team-cell"><a href="./aidan-pt.html"><img class="hero-img" src="../../imagens/image-shared/aidan-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Aidan</span></a></td>
+          <td class="team-cell"><a href="./lara-croft-pt.html"><img class="hero-img" src="../../imagens/image-shared/lara-croft-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lara Croft</span></a></td>
+          <td class="team-cell"><a href="./sebastian-pt.html"><img class="hero-img" src="../../imagens/image-shared/sebastian-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Sebastian</span></a></td>
+          <td class="team-cell"><a href="./nebula-pt.html"><img class="hero-img" src="../../imagens/image-shared/nebula-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Nebula</span></a></td>
+          <td class="team-cell"><img class="hero-img" src="../../imagens/image-shared/lyria-75px.webp" alt="" width="40" height="40" loading="lazy"><span>Lyria</span></td>
+        </tr>
+        <tr>
+          <td colspan="6" class="team-note"><strong>Mascotes alternativos:</strong> Você pode substituir Axel por <a href="../pet/khorus-pt.html">Khorus</a>, <a href="../pet/albus-pt.html">Albus</a> ou <a href="../pet/robin-pt.html">Robin</a>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
 <div class="sectionx">  
 <section>      
-  <h2>Melhores Times para Lyria - Hero Wars: Dominion Era</h2>
+  <h2>Outras opções de times para Lyria</h2>
 
 <h3>Análise do Time #1:</h3>
 <p>Esta composição de equipe foca em maximizar o potencial de cura da Lyria enquanto oferece forte suporte e controle por meio da sinergia com o vampirismo do Ishmael.</p>
