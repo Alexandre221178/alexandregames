@@ -1,13 +1,7 @@
 function injectGiveawayContent() {
-  const pathname = window.location.pathname;
-  let lang = 'en';
-  if (pathname.includes('-pt')) lang = 'pt';
-  else if (pathname.includes('-de')) lang = 'de';
-  else if (pathname.includes('-es')) lang = 'es';
-  else if (pathname.includes('-fr')) lang = 'fr';
-  else if (pathname.includes('-ja')) lang = 'ja';
-
-  const data = giveawayData[lang];
+  if (typeof giveawayData === 'undefined') return;
+  const lang = document.documentElement.lang.slice(0, 2).toLowerCase();
+  const data = giveawayData[lang] || giveawayData.en;
   const container = document.getElementById('giveaway-content');
 
   if (!data || !container) return;

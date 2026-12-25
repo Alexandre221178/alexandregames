@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <button class="dropbtn"><span class="notranslate">Hero Wars: Dominion Era <br>(Przeglądarka/Facebook)</span></button>
     <div class="dropdown-content"> <br>  
         <a href="https://alexandregames.com/hero-wars-dominion-era/home/hwde-en.html">🏠 Strona główna – Hero Wars: Dominion Era </a>
-        <a href="https://alexandregames.com/hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-en.html">🎁 Codzienne prezenty</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-pl.html">🎁 Codzienne prezenty</a>
         <a href="https://alexandregames.com/hero-wars-dominion-era/menu/calendar-hwde-en.html">📅 Kalendarz wydarzeń i porady</a>
         <a href="https://alexandregames.com/hero-wars-dominion-era/guide/best-war-flag-en.html">⚔️ Najlepsze sztandary wojenne</a>
         <a href="https://alexandregames.com/hero-wars-dominion-era/menu/heroes-guide-hwde-en.html">📖 Poradnik bohaterów</a>

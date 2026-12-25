@@ -3,6 +3,11 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 nao esquecer zap*/
 window.HWA_GIFTS = [ 
+   { date:'2026-12-25', type:'special', mission:'3-9', note:'until|2027-01-18T01:00:00Z',
+       rewards:['rune-stone x5000', 'rune-sphere x1000', 'energy x500', 'gold 2500k', 
+  'emeralds x500', '12-hour-shield', 'world-energy x100',  '8h-training-speedup x3', '8h-construction-speedup x3',
+  'guild-teleport x5' ] },
+
   { date:'2026-12-25', type:'daily', mission:'2-11', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
   { date:'2026-12-24', type:'special', mission:'2-4', note:'until|2027-01-18T01:00:00Z',
@@ -247,6 +252,8 @@ Lista de codigos:
 5m-research-speedup
 5m-training-speedup
 8h-research-speedup
+'12-hour-shield',
+
 adventure-coin
 adventure-energy
 agility-skin-stone

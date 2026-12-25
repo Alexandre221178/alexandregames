@@ -1,50 +1,50 @@
 window.giveawayAnnouncementData = {
   "en": {
-    "title": "🎃 Claim your free Halloween reward in the Hub Store!",
-    "para1": "<p>A free Halloween reward is waiting for you in the Hero Wars Alliance Hub Store!</p>",
-    "para2": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/halloween-offer-800px.webp\" alt=\"Halloween Offer: free reward in the Hero Wars Alliance Hub Store\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
-    "para3": "<ol class=\"giveaway-entry-list\"><li>Open the Hub Store using the creator link below.</li><li>Click <strong>Store</strong>.</li><li>Go to <strong>Halloween Offer</strong> and claim your free reward.</li></ol>",
-    "para4": "<p>Hurry! Available until <strong>November 4</strong>.</p>",
+    "title": "🎄 Claim a free Christmas gift every day in the Hub Store!",
+    "para1": "<p>Remember advent calendars with a chocolate behind every door? There’s a free gift every day in the Hero Wars Hub, and the Christmas Fair just opened next door!</p>",
+    "para2": "<p>🎁 <strong>Advent Offers · December 18–24</strong></p><p>A free gift and new offers appear in the Store every day. Each gift is available for <strong>24 hours only</strong>. Gifts include Skin Stone Chests, Titan Skin Stones, Adventure Energy, and Christmas Decorations for the Fair.</p><ol class=\"giveaway-entry-list\"><li>Open Hero Wars Hub using the creator link below.</li><li>Open <strong>Store</strong> and select <strong>Advent Offers</strong>.</li><li>Click <strong>Free</strong> on the daily gift.</li></ol>",
+    "para3": "<p>🎄 <strong>Christmas Fair · December 18–31</strong></p><p>Every purchase in Hero Wars Hub earns you Christmas Decorations. Trade them at the Fair for Relic Shards, Rune Spheres, Chaos Cores, and more!</p><p>🦎 Be among the first to summon Agama! Her offer is already available in Hero Wars Hub.</p><p>💬 Be honest: as a kid, did you open every advent door on day one?</p>",
+    "para4": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/hub-shop-offer-800px.webp\" alt=\"Free gift in the Advent Offers tab of the Hero Wars Hub Store\" width=\"800\" height=\"450\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
     "para5": "<p style=\"text-align: center;\"><a class=\"giveaway-video-button\" href=\"https://hwa.nexters.com/c/ALEXANDREGAMES\" target=\"_blank\" rel=\"noopener noreferrer\">Open the Hub Store</a></p>"
   },
   "de": {
-    "title": "🎃 Sichere dir deine kostenlose Halloween-Belohnung im Hub Store!",
-    "para1": "<p>Im Hero Wars Alliance Hub Store wartet eine kostenlose Halloween-Belohnung auf dich!</p>",
-    "para2": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/halloween-offer-800px.webp\" alt=\"Halloween Offer: kostenlose Belohnung im Hero Wars Alliance Hub Store\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
-    "para3": "<ol class=\"giveaway-entry-list\"><li>Öffne den Hub Store über den Creator-Link unten.</li><li>Klicke auf <strong>Store</strong>.</li><li>Gehe zu <strong>Halloween Offer</strong> und hole deine kostenlose Belohnung ab.</li></ol>",
-    "para4": "<p>Beeil dich! Verfügbar bis zum <strong>4. November</strong>.</p>",
+    "title": "🎄 Hol dir jeden Tag ein kostenloses Weihnachtsgeschenk im Hub Store!",
+    "para1": "<p>Erinnerst du dich an Adventskalender mit Schokolade hinter jedem Türchen? Im Hero Wars Hub gibt es jeden Tag ein kostenloses Geschenk, und gleich nebenan hat der Weihnachtsmarkt eröffnet!</p>",
+    "para2": "<p>🎁 <strong>Adventsangebote · 18.–24. Dezember</strong></p><p>Jeden Tag gibt es im Store ein kostenloses Geschenk und neue Angebote. Jedes Geschenk ist nur <strong>24 Stunden lang</strong> verfügbar. Freu dich unter anderem auf Truhen mit Skin-Steinen, Titanen-Skin-Steine, Abenteuerenergie und Weihnachtsdekorationen für den Markt.</p><ol class=\"giveaway-entry-list\"><li>Öffne den Hero Wars Hub über den Creator-Link unten.</li><li>Öffne <strong>Store</strong> und wähle <strong>Advent Offers</strong>.</li><li>Klicke beim Tagesgeschenk auf <strong>Free</strong>.</li></ol>",
+    "para3": "<p>🎄 <strong>Weihnachtsmarkt · 18.–31. Dezember</strong></p><p>Für jeden Einkauf im Hero Wars Hub erhältst du Weihnachtsdekorationen. Tausche sie auf dem Markt gegen Reliktsplitter, Runenkugeln, Chaoskerne und mehr!</p><p>🦎 Geh zu den Ersten, die Agama beschwören! Ihr Angebot ist bereits im Hero Wars Hub verfügbar.</p><p>💬 Ganz ehrlich: Hast du als Kind schon am ersten Tag alle Türchen geöffnet?</p>",
+    "para4": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/hub-shop-offer-800px.webp\" alt=\"Kostenloses Geschenk im Tab Advent Offers im Hero Wars Hub Store\" width=\"800\" height=\"450\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
     "para5": "<p style=\"text-align: center;\"><a class=\"giveaway-video-button\" href=\"https://hwa.nexters.com/c/ALEXANDREGAMES\" target=\"_blank\" rel=\"noopener noreferrer\">Hub Store öffnen</a></p>"
   },
   "es": {
-    "title": "🎃 ¡Reclama tu recompensa gratis de Halloween en la tienda Hub!",
-    "para1": "<p>¡Te espera una recompensa gratis de Halloween en la tienda Hub de Hero Wars Alliance!</p>",
-    "para2": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/halloween-offer-800px.webp\" alt=\"Halloween Offer: recompensa gratis en la tienda Hub de Hero Wars Alliance\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
-    "para3": "<ol class=\"giveaway-entry-list\"><li>Accede a la tienda Hub mediante el enlace de creador de abajo.</li><li>Haz clic en <strong>Store</strong>.</li><li>Ve a <strong>Halloween Offer</strong> y reclama tu recompensa gratis.</li></ol>",
-    "para4": "<p>¡Date prisa! Disponible hasta el <strong>4 de noviembre</strong>.</p>",
+    "title": "🎄 ¡Reclama un regalo de Navidad gratis cada día en la tienda Hub!",
+    "para1": "<p>¿Recuerdas los calendarios de Adviento con un chocolate detrás de cada ventanita? En Hero Wars Hub tienes un regalo gratis cada día, ¡y la Feria de Navidad acaba de abrir al lado!</p>",
+    "para2": "<p>🎁 <strong>Ofertas de Adviento · del 18 al 24 de diciembre</strong></p><p>Cada día encontrarás un regalo gratis y nuevas ofertas en la tienda. Cada regalo está disponible solo durante <strong>24 horas</strong>. Entre los regalos hay cofres de piedras de aspecto, piedras de aspecto de titán, energía de aventura y adornos navideños para la feria.</p><ol class=\"giveaway-entry-list\"><li>Entra en Hero Wars Hub con el enlace de creador de abajo.</li><li>Abre <strong>Store</strong> y selecciona <strong>Advent Offers</strong>.</li><li>Haz clic en <strong>Free</strong> en el regalo del día.</li></ol>",
+    "para3": "<p>🎄 <strong>Feria de Navidad · del 18 al 31 de diciembre</strong></p><p>Cada compra en Hero Wars Hub te da adornos navideños. Canjéalos en la feria por fragmentos de reliquia, esferas de runas, núcleos del caos y mucho más.</p><p>🦎 ¡Invoca a Agama antes que nadie! Su oferta ya está disponible en Hero Wars Hub.</p><p>💬 Sé sincero: de peque, ¿abrías todas las ventanitas el primer día?</p>",
+    "para4": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/hub-shop-offer-800px.webp\" alt=\"Regalo gratis en la pestaña Advent Offers de la tienda de Hero Wars Hub\" width=\"800\" height=\"450\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
     "para5": "<p style=\"text-align: center;\"><a class=\"giveaway-video-button\" href=\"https://hwa.nexters.com/c/ALEXANDREGAMES\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir la tienda Hub</a></p>"
   },
   "fr": {
-    "title": "🎃 Récupérez votre récompense gratuite d’Halloween dans la boutique Hub !",
-    "para1": "<p>Une récompense gratuite d’Halloween vous attend dans la boutique Hub de Hero Wars Alliance !</p>",
-    "para2": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/halloween-offer-800px.webp\" alt=\"Halloween Offer : récompense gratuite dans la boutique Hub de Hero Wars Alliance\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
-    "para3": "<ol class=\"giveaway-entry-list\"><li>Accédez à la boutique Hub via le lien créateur ci-dessous.</li><li>Cliquez sur <strong>Store</strong>.</li><li>Rendez-vous dans <strong>Halloween Offer</strong> et récupérez votre récompense gratuite.</li></ol>",
-    "para4": "<p>Dépêchez-vous ! Disponible jusqu’au <strong>4 novembre</strong>.</p>",
+    "title": "🎄 Récupérez un cadeau de Noël gratuit chaque jour dans la boutique Hub !",
+    "para1": "<p>Vous vous souvenez des calendriers de l’Avent avec un chocolat derrière chaque case ? Dans le Hero Wars Hub, un cadeau gratuit vous attend chaque jour, et la foire de Noël vient d’ouvrir juste à côté !</p>",
+    "para2": "<p>🎁 <strong>Offres de l’Avent · du 18 au 24 décembre</strong></p><p>Chaque jour, la boutique propose un cadeau gratuit et de nouvelles offres. Chaque cadeau est disponible pendant <strong>24 heures seulement</strong>. Parmi les cadeaux, vous trouverez des coffres de pierres d’apparence, des pierres d’apparence de titan, de l’énergie d’aventure et des décorations de Noël pour la foire.</p><ol class=\"giveaway-entry-list\"><li>Ouvrez le Hero Wars Hub via le lien créateur ci-dessous.</li><li>Ouvrez <strong>Store</strong> et sélectionnez <strong>Advent Offers</strong>.</li><li>Cliquez sur <strong>Free</strong> pour récupérer le cadeau du jour.</li></ol>",
+    "para3": "<p>🎄 <strong>Foire de Noël · du 18 au 31 décembre</strong></p><p>Chaque achat dans le Hero Wars Hub vous rapporte des décorations de Noël. Échangez-les à la foire contre des fragments de relique, des sphères de runes, des noyaux du chaos et plus encore !</p><p>🦎 Invoquez Agama en avant-première ! Son offre est déjà disponible dans le Hero Wars Hub.</p><p>💬 Avouez : enfant, ouvriez-vous toutes les cases dès le premier jour ?</p>",
+    "para4": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/hub-shop-offer-800px.webp\" alt=\"Cadeau gratuit dans l’onglet Advent Offers de la boutique du Hero Wars Hub\" width=\"800\" height=\"450\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
     "para5": "<p style=\"text-align: center;\"><a class=\"giveaway-video-button\" href=\"https://hwa.nexters.com/c/ALEXANDREGAMES\" target=\"_blank\" rel=\"noopener noreferrer\">Ouvrir la boutique Hub</a></p>"
   },
   "ja": {
-    "title": "🎃 Hubストアでハロウィンの無料報酬を受け取ろう！",
-    "para1": "<p>Hero Wars AllianceのHubストアで、ハロウィンの無料報酬が待っています！</p>",
-    "para2": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/halloween-offer-800px.webp\" alt=\"Halloween Offer：Hero Wars AllianceのHubストアで受け取れる無料報酬\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
-    "para3": "<ol class=\"giveaway-entry-list\"><li>下のクリエイターリンクからHubストアにアクセスします。</li><li><strong>Store</strong>をクリックします。</li><li><strong>Halloween Offer</strong>に移動して、無料報酬を受け取りましょう。</li></ol>",
-    "para4": "<p>お急ぎください！受け取りは<strong>11月4日まで</strong>です。</p>",
+    "title": "🎄 Hubストアで毎日無料のクリスマスギフトを受け取ろう！",
+    "para1": "<p>扉を開けるとチョコレートが出てくるアドベントカレンダーを覚えていますか？Hero Wars Hubでは毎日無料ギフトがもらえます。お隣ではクリスマスフェアも始まりました！</p>",
+    "para2": "<p>🎁 <strong>アドベントオファー · 12月18日〜24日</strong></p><p>ストアには毎日、無料ギフトと新しいオファーが登場します。各ギフトを受け取れるのは<strong>24時間限定</strong>です。スキンストーンの宝箱、タイタンのスキンストーン、アドベンチャーエネルギー、フェアで使えるクリスマスの飾りなどがもらえます。</p><ol class=\"giveaway-entry-list\"><li>下のクリエイターリンクからHero Wars Hubを開きます。</li><li><strong>Store</strong>を開き、<strong>Advent Offers</strong>を選びます。</li><li>その日のギフトの<strong>Free</strong>をクリックします。</li></ol>",
+    "para3": "<p>🎄 <strong>クリスマスフェア · 12月18日〜31日</strong></p><p>Hero Wars Hubで購入するたびにクリスマスの飾りがもらえます。フェアでレリックの破片、ルーンスフィア、混沌のコアなどと交換しましょう！</p><p>🦎 ひと足先にアガマを召喚しよう！アガマのオファーはすでにHero Wars Hubに登場しています。</p><p>💬 ぶっちゃけ、子どもの頃は初日にカレンダーの扉を全部開けていましたか？</p>",
+    "para4": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/hub-shop-offer-800px.webp\" alt=\"Hero Wars HubストアのAdvent Offersタブにある無料ギフト\" width=\"800\" height=\"450\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
     "para5": "<p style=\"text-align: center;\"><a class=\"giveaway-video-button\" href=\"https://hwa.nexters.com/c/ALEXANDREGAMES\" target=\"_blank\" rel=\"noopener noreferrer\">Hubストアを開く</a></p>"
   },
   "pt": {
-    "title": "🎃 Resgate sua recompensa grátis de Halloween na loja Hub!",
-    "para1": "<p>Uma recompensa grátis de Halloween está esperando por você na loja Hub de Hero Wars Alliance!</p>",
-    "para2": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/halloween-offer-800px.webp\" alt=\"Halloween Offer: recompensa grátis na loja Hub de Hero Wars Alliance\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
-    "para3": "<ol class=\"giveaway-entry-list\"><li>Acesse a loja Hub pelo link de criador abaixo.</li><li>Clique em <strong>Store</strong>.</li><li>Vá até <strong>Halloween Offer</strong> e resgate sua recompensa grátis.</li></ol>",
-    "para4": "<p>Mas corre! Válido até <strong>4 de novembro</strong>.</p>",
+    "title": "🎄 Resgate um presente grátis de Natal por dia na loja do Hub!",
+    "para1": "<p>Lembra dos calendários do Advento com um chocolate atrás de cada janelinha? No Hero Wars Hub, tem um presente grátis por dia, e a Feira de Natal acabou de abrir ao lado!</p>",
+    "para2": "<p>🎁 <strong>Ofertas do Advento · 18 a 24 de dezembro</strong></p><p>Todo dia tem um presente grátis e novas ofertas na loja. Cada presente fica disponível por <strong>apenas 24 horas</strong>. Entre os brindes estão baús de pedras de visual, pedras de visual de titãs, energia de aventura e decorações de Natal para a feira.</p><ol class=\"giveaway-entry-list\"><li>Acesse o Hero Wars Hub pelo link de criador abaixo.</li><li>Abra <strong>Store</strong> e selecione <strong>Advent Offers</strong>.</li><li>Clique em <strong>Free</strong> no presente do dia.</li></ol>",
+    "para3": "<p>🎄 <strong>Feira de Natal · 18 a 31 de dezembro</strong></p><p>Cada compra no Hero Wars Hub rende decorações de Natal. Troque-as na feira por fragmentos de relíquia, esferas de runas, núcleos do caos e mais!</p><p>🦎 Seja um dos primeiros a invocar Agama! A oferta dela já está disponível no Hero Wars Hub.</p><p>💬 Pode falar: quando era criança, você abria todas as janelinhas logo no primeiro dia?</p>",
+    "para4": "<figure style=\"margin: 1rem 0; text-align: center;\"><img src=\"../images/daily-gifts/hub-shop-offer-800px.webp\" alt=\"Presente grátis na aba Advent Offers da loja do Hero Wars Hub\" width=\"800\" height=\"450\" loading=\"lazy\" style=\"display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;\"></figure>",
     "para5": "<p style=\"text-align: center;\"><a class=\"giveaway-video-button\" href=\"https://hwa.nexters.com/c/ALEXANDREGAMES\" target=\"_blank\" rel=\"noopener noreferrer\">Acessar a loja Hub</a></p>"
   }
 };

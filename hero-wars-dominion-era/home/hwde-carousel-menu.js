@@ -239,6 +239,78 @@
   */
 
   const translations = {
+    ru: {updatedPrefix: 'Обновлено:', map: {
+      'Guide':'Руководство',
+      'Daily Gifts':'Ежедневные подарки',
+      'Calendar':'Календарь',
+      'Mysterious Island':'Таинственный остров',
+      'How to Get a War Flag?':'Как получить боевое знамя?',
+      'Best Meta Teams and Combos':'Лучшие команды и сочетания',
+      'How to Defeat Seymour':'Как победить Сеймура',
+      'New Hero':'Новый герой',
+      'NEW PET':'Новый питомец',
+      'NEW SKIN':'Новый облик',
+      'Unleashing Power':'Пробуждение силы',
+      'Ascension':'Вознесение',
+      'Tier List':'Рейтинг',
+      'Totem Fusion Skills':'Навыки слияния тотемов',
+      'Mead Festival Missions':'Задания фестиваля мёда',
+      'Event':'Событие',
+      'Missions':'Задания',
+      'Rewards F2P to 6★':'Награды F2P до 6★',
+      'Heroes Awakening':'Пробуждение героев',
+      'Awakening':'Пробуждение',
+      'and':'и',
+      'for Hero Wars':'– Hero Wars'
+    }},
+    ko: {updatedPrefix: '업데이트:', map: {
+      'Guide':'가이드',
+      'Daily Gifts':'일일 선물',
+      'Calendar':'달력',
+      'Mysterious Island':'신비한 섬',
+      'How to Get a War Flag?':'전쟁 깃발 획득 방법',
+      'Best Meta Teams and Combos':'추천 팀과 조합',
+      'How to Defeat Seymour':'시모어 공략',
+      'New Hero':'신규 히어로',
+      'NEW PET':'신규 펫',
+      'NEW SKIN':'신규 스킨',
+      'Unleashing Power':'힘의 해방',
+      'Ascension':'승천',
+      'Tier List':'등급표',
+      'Totem Fusion Skills':'토템 융합 스킬',
+      'Mead Festival Missions':'벌꿀 축제 임무',
+      'Event':'이벤트',
+      'Missions':'임무',
+      'Rewards F2P to 6★':'무과금 6★ 보상',
+      'Heroes Awakening':'히어로 각성',
+      'Awakening':'각성',
+      'and':'및',
+      'for Hero Wars':'– Hero Wars'
+    }},
+    pl: {updatedPrefix: 'Aktualizacja:', map: {
+      'Guide':'Poradnik',
+      'Daily Gifts':'Codzienne prezenty',
+      'Calendar':'Kalendarz',
+      'Mysterious Island':'Tajemnicza wyspa',
+      'How to Get a War Flag?':'Jak zdobyć sztandar wojenny?',
+      'Best Meta Teams and Combos':'Najlepsze drużyny i kombinacje',
+      'How to Defeat Seymour':'Jak pokonać Seymoura',
+      'New Hero':'Nowy bohater',
+      'NEW PET':'Nowy chowaniec',
+      'NEW SKIN':'Nowa skórka',
+      'Unleashing Power':'Uwolnienie mocy',
+      'Ascension':'Wzniesienie',
+      'Tier List':'Ranking',
+      'Totem Fusion Skills':'Umiejętności fuzji totemów',
+      'Mead Festival Missions':'Misje festiwalu miodu',
+      'Event':'Wydarzenie',
+      'Missions':'Misje',
+      'Rewards F2P to 6★':'Nagrody F2P do 6★',
+      'Heroes Awakening':'Przebudzenie bohaterów',
+      'Awakening':'Przebudzenie',
+      'and':'i',
+      'for Hero Wars':'– Hero Wars'
+    }},
     en: {updatedPrefix: 'Updated:', map: {}},
     pt: {updatedPrefix: 'Atualizado:', map: {'Guide':'Guia','Best Teams':'Melhores Equipes','Stay updated':'Fique atualizado','Redeem your Daily Gifts':'Resgate seus Presentes Diários','Event':'Evento',
       'Best Meta Teams and Combos':'Melhores Times e Combos', 'New Hero':'Novo Herói', 'for':'para','How to Get a War Flag?':'Como Conseguir uma Bandeira de Guerra?',
@@ -327,6 +399,8 @@
 
   function getLocalizedLink(baseLink, lang){
     if(lang === 'en') return baseLink;
+    // Only the gifts pages currently have these HWDE translations.
+    if(['ru', 'ko', 'pl'].includes(lang) && !baseLink.endsWith('gifts-hwde-en.html')) return baseLink;
     return baseLink.replace(/-en\.html$/,'-' + lang + '.html');
   }
 

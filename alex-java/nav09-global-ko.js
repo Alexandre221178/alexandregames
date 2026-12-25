@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <button class="dropbtn"><span class="notranslate">Hero Wars: Dominion Era <br>(웹/Facebook)</span></button>
     <div class="dropdown-content"> <br>  
         <a href="https://alexandregames.com/hero-wars-dominion-era/home/hwde-en.html">🏠 홈 - Hero Wars: Dominion Era </a>
-        <a href="https://alexandregames.com/hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-en.html">🎁 일일 선물</a>
+        <a href="https://alexandregames.com/hero-wars-dominion-era/ag-daily-gifts-hwde/gifts-hwde-ko.html">🎁 일일 선물</a>
         <a href="https://alexandregames.com/hero-wars-dominion-era/menu/calendar-hwde-en.html">📅 이벤트 일정 및 팁</a>
         <a href="https://alexandregames.com/hero-wars-dominion-era/guide/best-war-flag-en.html">⚔️ 최고의 전쟁 깃발</a>
         <a href="https://alexandregames.com/hero-wars-dominion-era/menu/heroes-guide-hwde-en.html">📖 영웅 가이드</a>
