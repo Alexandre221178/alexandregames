@@ -25,399 +25,285 @@ skin: 🥋masculino skin 👗feminino
 */      
 // Título do mês do calendário npm run update-calendar-hwde
 window.CALENDAR_MONTH_HEADER = {
-  "en": "Pallant & Heroes Season — November 30–December 27, 2026",
-  "pt": "Temporada de Pallant e dos Heróis — 30 de novembro a 27 de dezembro de 2026",
-  "de": "Saison von Pallant und den Helden — 30. November bis 27. Dezember 2026",
-  "es": "Temporada de Pallant y los Héroes — del 30 de noviembre al 27 de diciembre de 2026",
-  "fr": "Saison de Pallant et des héros — du 30 novembre au 27 décembre 2026",
-  "ja": "パラント＆ヒーローシーズン — 2026年11月30日〜12月27日"
-};
-
-const pallantGuide = {
-  titles: {
-    en: "📖 Pallant Guide",
-    pt: "📖 Guia do Pallant",
-    de: "📖 Pallant-Leitfaden",
-    es: "📖 Guía de Pallant",
-    fr: "📖 Guide de Pallant",
-    ja: "📖 パラント攻略ガイド"
-  },
-  links: {
-    en: "../../hero-wars-dominion-era/titans/pallant-en.html",
-    pt: "../../hero-wars-dominion-era/titans/pallant-pt.html",
-    de: "../../hero-wars-dominion-era/titans/pallant-de.html",
-    es: "../../hero-wars-dominion-era/titans/pallant-es.html",
-    fr: "../../hero-wars-dominion-era/titans/pallant-fr.html",
-    ja: "../../hero-wars-dominion-era/titans/pallant-ja.html"
-  },
-  noStrip: true
+  "en": "Drayne & Cosmic Season — December 28, 2026–January 24, 2027",
+  "pt": "Drayne e a Temporada Cósmica — 28 de dezembro de 2026 a 24 de janeiro de 2027",
+  "de": "Drayne und die kosmische Saison — 28. Dezember 2026 bis 24. Januar 2027",
+  "es": "Drayne y la temporada cósmica — del 28 de diciembre de 2026 al 24 de enero de 2027",
+  "fr": "Drayne et la saison cosmique — du 28 décembre 2026 au 24 janvier 2027",
+  "ja": "ドレイン＆コズミックシーズン — 2026年12月28日〜2027年1月24日"
 };
 
 window.CALENDAR_DATA = [
   {
     "weekday": "Monday",
-    "date": "Nov, 30",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant",
-    "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
+    "date": "Dec, 28",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Preorder", "pt": "🦸 Pré-venda do Drayne", "de": "🦸 Draynes Vorbestellung", "es": "🦸 Reserva de Drayne", "fr": "🦸 Précommande de Drayne", "ja": "🦸 ドレインの先行予約" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
-        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
-        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
+        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
+        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
+        "titles": { "en": "🏅 Cosmic Season begins", "pt": "🏅 Início da Temporada Cósmica", "de": "🏅 Beginn der kosmischen Saison", "es": "🏅 Comienza la temporada cósmica", "fr": "🏅 Début de la saison cosmique", "ja": "🏅 コズミックシーズン開始" },
         "labelOnly": true
       },
       {
-        "titles": { "en": "🏅 Champions Season begins", "pt": "🏅 Início da Temporada dos Campeões", "de": "🏅 Start der Champions-Saison", "es": "🏅 Comienza la Temporada de Campeones", "fr": "🏅 Début de la Saison des champions", "ja": "🏅 チャンピオンシーズン開始" },
+        "titles": { "en": "🥋 Drayne: New Angelic Skin", "pt": "🥋 Drayne: Nova Skin Angelical", "de": "🥋 Drayne: Neuer Engelsskin", "es": "🥋 Drayne: Nuevo aspecto angelical", "fr": "🥋 Drayne: Nouveau skin angélique", "ja": "🥋 Drayne: 新しい天使スキン" },
         "labelOnly": true
       },
       {
-        "titles": { "en": "🏅 Titan Season begins", "pt": "🏅 Início da Temporada dos Titãs", "de": "🏅 Start der Titanensaison", "es": "🏅 Comienza la Temporada de Titanes", "fr": "🏅 Début de la Saison des titans", "ja": "🏅 タイタンシーズン開始" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "🥋 Orm: New Mechanical Skin", "pt": "🥋 Orm: Nova Skin Mecânica", "de": "🥋 Orm: Neuer mechanischer Skin", "es": "🥋 Orm: Nuevo aspecto mecánico", "fr": "🥋 Orm : Nouveau skin mécanique", "ja": "🥋 オーム：新メカニカルスキン" },
-        "links": { "en": "../../hero-wars-dominion-era/titans/orm-en.html", "pt": "../../hero-wars-dominion-era/titans/orm-pt.html", "de": "../../hero-wars-dominion-era/titans/orm-de.html", "es": "../../hero-wars-dominion-era/titans/orm-es.html", "fr": "../../hero-wars-dominion-era/titans/orm-fr.html", "ja": "../../hero-wars-dominion-era/titans/orm-ja.html" },
-        "noStrip": true
-      }
-    ]
-  },
-  {
-    "weekday": "Tuesday",
-    "date": "Dec, 01",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant",
-    "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
-    "labelOnly": true,
-    "extra": [
-      pallantGuide,
-      {
-        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "👗 Byrna: New Winter Skin", "pt": "👗 Byrna: Nova Skin de Inverno", "de": "👗 Byrna: Neuer Winterskin", "es": "👗 Byrna: Nuevo aspecto invernal", "fr": "👗 Byrna: Nouveau skin hivernal", "ja": "👗 Byrna: 新しい冬季スキン" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/byrna-en.html", "pt": "../../hero-wars-dominion-era/characters/byrna-pt.html", "de": "../../hero-wars-dominion-era/characters/byrna-de.html", "es": "../../hero-wars-dominion-era/characters/byrna-es.html", "fr": "../../hero-wars-dominion-era/characters/byrna-fr.html", "ja": "../../hero-wars-dominion-era/characters/byrna-ja.html" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
-        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
+        "titles": { "en": "🥋 Guus: New Hot Skin", "pt": "🥋 Guus: Nova Skin Quente", "de": "🥋 Guus: Neuer heißer Skin", "es": "🥋 Guus: Nuevo aspecto ardiente", "fr": "🥋 Guus: Nouveau skin brûlant", "ja": "🥋 Guus: 新しいホットスキン" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/guus-en.html", "pt": "../../hero-wars-dominion-era/characters/guus-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
+        "titles": { "en": "🥋 Fluffy: Demonic Skin — Full Unlock", "pt": "🥋 Fluffy: Skin Demoníaca — Desbloqueio completo", "de": "🥋 Fluffy: Dämonischer Skin — vollständig freigeschaltet", "es": "🥋 Fluffy: Aspecto demoníaco — desbloqueo completo", "fr": "🥋 Fluffy: Skin démoniaque — déblocage complet", "ja": "🥋 Fluffy: 悪魔スキン完全解放" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/fluffy-en.html", "pt": "../../hero-wars-dominion-era/characters/fluffy-pt.html", "de": "../../hero-wars-dominion-era/characters/fluffy-de.html", "es": "../../hero-wars-dominion-era/characters/fluffy-es.html", "fr": "../../hero-wars-dominion-era/characters/fluffy-fr.html", "ja": "../../hero-wars-dominion-era/characters/fluffy-ja.html" },
+        "noStrip": true
       },
       {
-        "titles": { "en": "👗 Polaris: Autumn Skin — Full Unlock", "pt": "👗 Polaris: Skin de Outono — Desbloqueio Completo", "de": "👗 Polaris: Herbst-Skin — Vollständig freigeschaltet", "es": "👗 Polaris: Aspecto de otoño — Desbloqueo completo", "fr": "👗 Polaris : Skin d’automne — Déverrouillage complet", "ja": "👗 ポラリス：秋のスキン — 完全解放" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "👗 Somna: Solar Skin — Full Unlock", "pt": "👗 Somna: Skin Solar — Desbloqueio Completo", "de": "👗 Somna: Sonnen-Skin — Vollständig freigeschaltet", "es": "👗 Somna: Aspecto solar — Desbloqueo completo", "fr": "👗 Somna : Skin solaire — Déverrouillage complet", "ja": "👗 ソムナ：ソーラースキン — 完全解放" },
+        "titles": { "en": "👗 Somna: Demonic Skin — Full Unlock", "pt": "👗 Somna: Skin Demoníaca — Desbloqueio completo", "de": "👗 Somna: Dämonischer Skin — vollständig freigeschaltet", "es": "👗 Somna: Aspecto demoníaco — desbloqueo completo", "fr": "👗 Somna: Skin démoniaque — déblocage complet", "ja": "👗 Somna: 悪魔スキン完全解放" },
         "links": { "en": "../../hero-wars-dominion-era/characters/somna-en.html", "pt": "../../hero-wars-dominion-era/characters/somna-pt.html", "de": "../../hero-wars-dominion-era/characters/somna-de.html", "es": "../../hero-wars-dominion-era/characters/somna-es.html", "fr": "../../hero-wars-dominion-era/characters/somna-fr.html", "ja": "../../hero-wars-dominion-era/characters/somna-ja.html" },
         "noStrip": true
       }
     ]
   },
   {
-    "weekday": "Wednesday",
-    "date": "Dec, 02",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant",
-    "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
+    "weekday": "Tuesday",
+    "date": "Dec, 29",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Preorder", "pt": "🦸 Pré-venda do Drayne", "de": "🦸 Draynes Vorbestellung", "es": "🦸 Reserva de Drayne", "fr": "🦸 Précommande de Drayne", "ja": "🦸 ドレインの先行予約" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
-        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
-        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
+        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
+        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Wednesday",
+    "date": "Dec, 30",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Preorder", "pt": "🦸 Pré-venda do Drayne", "de": "🦸 Draynes Vorbestellung", "es": "🦸 Reserva de Drayne", "fr": "🦸 Précommande de Drayne", "ja": "🦸 ドレインの先行予約" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
+        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
+        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
+        "noStrip": true
       }
     ]
   },
   {
     "weekday": "Thursday",
-    "date": "Dec, 03",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant",
-    "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
+    "date": "Dec, 31",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Preorder", "pt": "🦸 Pré-venda do Drayne", "de": "🦸 Draynes Vorbestellung", "es": "🦸 Reserva de Drayne", "fr": "🦸 Précommande de Drayne", "ja": "🦸 ドレインの先行予約" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
-        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
-        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
+        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
+        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
+        "titles": { "en": "⚔️ Heroes' Cosmic Battle", "pt": "⚔️ Batalha Cósmica dos Heróis", "de": "⚔️ Kosmischer Kampf der Helden", "es": "⚔️ Batalla Cósmica de Héroes", "fr": "⚔️ Bataille Cosmique des Héros", "ja": "⚔️ ヒーローの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/hero-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/hero-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/hero-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/hero-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/hero-cosmic-battle-ja.html" },
+        "noStrip": true
       }
     ]
   },
   {
     "weekday": "Friday",
-    "date": "Dec, 04",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant",
-    "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
+    "date": "Jan, 01",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Preorder", "pt": "🦸 Pré-venda do Drayne", "de": "🦸 Draynes Vorbestellung", "es": "🦸 Reserva de Drayne", "fr": "🦸 Précommande de Drayne", "ja": "🦸 ドレインの先行予約" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
-        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
-        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "⚔️ Best Teams for Titan Cosmic Battle", "pt": "⚔️ Melhores Equipes para a Batalha Cósmica dos Titãs", "de": "⚔️ Beste Teams für den kosmischen Kampf der Titanen", "es": "⚔️ Mejores equipos para la batalla cósmica de titanes", "fr": "⚔️ Meilleures équipes pour la bataille cosmique des Titans", "ja": "⚔️ タイタン宇宙戦の最強チーム" },
-        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-best-teams-en.html", "pt": "", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "⚔️ Heroes' Cosmic Battle", "pt": "⚔️ Batalha Cósmica dos Heróis", "de": "⚔️ Kosmischer Kampf der Helden", "es": "⚔️ Batalla Cósmica de Héroes", "fr": "⚔️ Bataille Cosmique des Héros", "ja": "⚔️ ヒーローの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/hero-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/hero-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/hero-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/hero-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/hero-cosmic-battle-ja.html" },
         "noStrip": true
       },
       {
         "titles": { "en": "🎡 Fate's Wish", "pt": "🎡 Desejo do Destino", "de": "🎡 Schicksalswunsch", "es": "🎡 Deseo del Destino", "fr": "🎡 Vœu du Destin", "ja": "🎡 運命の願い" },
         "links": { "en": "../../hero-wars-dominion-era/events/fates-wish-en.html", "pt": "../../hero-wars-dominion-era/events/fates-wish-pt.html", "de": "../../hero-wars-dominion-era/events/fates-wish-de.html", "es": "../../hero-wars-dominion-era/events/fates-wish-es.html", "fr": "../../hero-wars-dominion-era/events/fates-wish-fr.html", "ja": "../../hero-wars-dominion-era/events/fates-wish-ja.html" },
         "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
       },
       {
         "titles": { "en": "💎Emeralds Sale x5", "pt": "💎Promoção de Esmeraldas x5", "de": "💎Smaragd-Angebot x5", "es": "💎Oferta de Esmeraldas x5", "fr": "💎Vente d'Émeraudes x5", "ja": "💎エメラルドセール x5" },
         "links": { "en": "#section5", "pt": "#section5", "de": "#section5", "es": "#section5", "fr": "#section5", "ja": "#section5" },
         "noStrip": true
+      },
+      {
+        "titles": { "en": "🥋 Aidan: Demonic Skin — Full Unlock", "pt": "🥋 Aidan: Skin Demoníaca — Desbloqueio completo", "de": "🥋 Aidan: Dämonischer Skin — vollständig freigeschaltet", "es": "🥋 Aidan: Aspecto demoníaco — desbloqueo completo", "fr": "🥋 Aidan: Skin démoniaque — déblocage complet", "ja": "🥋 Aidan: 悪魔スキン完全解放" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/aidan-en.html", "pt": "../../hero-wars-dominion-era/characters/aidan-pt.html", "de": "../../hero-wars-dominion-era/characters/aidan-de.html", "es": "../../hero-wars-dominion-era/characters/aidan-es.html", "fr": "../../hero-wars-dominion-era/characters/aidan-fr.html", "ja": "../../hero-wars-dominion-era/characters/aidan-ja.html" },
+        "noStrip": true
+      },
+      {
+        "titles": { "en": "👗 Kayla: Demonic Skin — Full Unlock", "pt": "👗 Kayla: Skin Demoníaca — Desbloqueio completo", "de": "👗 Kayla: Dämonischer Skin — vollständig freigeschaltet", "es": "👗 Kayla: Aspecto demoníaco — desbloqueo completo", "fr": "👗 Kayla: Skin démoniaque — déblocage complet", "ja": "👗 Kayla: 悪魔スキン完全解放" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/kayla-en.html", "pt": "../../hero-wars-dominion-era/characters/kayla-pt.html", "de": "../../hero-wars-dominion-era/characters/kayla-de.html", "es": "../../hero-wars-dominion-era/characters/kayla-es.html", "fr": "../../hero-wars-dominion-era/characters/kayla-fr.html", "ja": "../../hero-wars-dominion-era/characters/kayla-ja.html" },
+        "noStrip": true
       }
     ]
   },
   {
     "weekday": "Saturday",
-    "date": "Dec, 05",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant",
-    "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
+    "date": "Jan, 02",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Preorder", "pt": "🦸 Pré-venda do Drayne", "de": "🦸 Draynes Vorbestellung", "es": "🦸 Reserva de Drayne", "fr": "🦸 Précommande de Drayne", "ja": "🦸 ドレインの先行予約" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
+      {
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      },
+      {
+        "titles": { "en": "⚔️ Heroes' Cosmic Battle", "pt": "⚔️ Batalha Cósmica dos Heróis", "de": "⚔️ Kosmischer Kampf der Helden", "es": "⚔️ Batalla Cósmica de Héroes", "fr": "⚔️ Bataille Cosmique des Héros", "ja": "⚔️ ヒーローの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/hero-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/hero-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/hero-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/hero-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/hero-cosmic-battle-ja.html" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Sunday",
+    "date": "Jan, 03",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Preorder", "pt": "🦸 Pré-venda do Drayne", "de": "🦸 Draynes Vorbestellung", "es": "🦸 Reserva de Drayne", "fr": "🦸 Précommande de Drayne", "ja": "🦸 ドレインの先行予約" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "⚔️ Heroes' Cosmic Battle", "pt": "⚔️ Batalha Cósmica dos Heróis", "de": "⚔️ Kosmischer Kampf der Helden", "es": "⚔️ Batalla Cósmica de Héroes", "fr": "⚔️ Bataille Cosmique des Héros", "ja": "⚔️ ヒーローの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/hero-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/hero-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/hero-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/hero-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/hero-cosmic-battle-ja.html" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Monday",
+    "date": "Jan, 04",
+    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
+    "alt": "Winter Festival",
+    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Tuesday",
+    "date": "Jan, 05",
+    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
+    "alt": "Winter Festival",
+    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Wednesday",
+    "date": "Jan, 06",
+    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
+    "alt": "Winter Festival",
+    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Thursday",
+    "date": "Jan, 07",
+    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
+    "alt": "Winter Festival",
+    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
+    "labelOnly": true,
+    "extra": [
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
-        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
+        "titles": { "en": "🥋 Dante: Oblivion Skin — Full Unlock", "pt": "🥋 Dante: Skin Oblivion — Desbloqueio completo", "de": "🥋 Dante: Oblivion-Skin — vollständig freigeschaltet", "es": "🥋 Dante: Aspecto del olvido — desbloqueo completo", "fr": "🥋 Dante: Skin de l’oubli — déblocage complet", "ja": "🥋 Dante: 忘却スキン完全解放" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/dante-en.html", "pt": "../../hero-wars-dominion-era/characters/dante-pt.html", "de": "../../hero-wars-dominion-era/characters/dante-de.html", "es": "../../hero-wars-dominion-era/characters/dante-es.html", "fr": "../../hero-wars-dominion-era/characters/dante-fr.html", "ja": "../../hero-wars-dominion-era/characters/dante-ja.html" },
         "noStrip": true
-      },
-      {
-        "titles": { "en": "⚔️ Best Teams for Titan Cosmic Battle", "pt": "⚔️ Melhores Equipes para a Batalha Cósmica dos Titãs", "de": "⚔️ Beste Teams für den kosmischen Kampf der Titanen", "es": "⚔️ Mejores equipos para la batalla cósmica de titanes", "fr": "⚔️ Meilleures équipes pour la bataille cosmique des Titans", "ja": "⚔️ タイタン宇宙戦の最強チーム" },
-        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-best-teams-en.html", "pt": "", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Sunday",
-    "date": "Dec, 06",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant",
-    "titles": { "en": "🛡️ Pallant's Preorder", "pt": "🛡️ Pré-venda do Pallant", "de": "🛡️ Pallants Vorbestellung", "es": "🛡️ Reserva de Pallant", "fr": "🛡️ Précommande de Pallant", "ja": "🛡️ パラントの先行予約" },
-    "labelOnly": true,
-    "extra": [
-      pallantGuide,
-      {
-        "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
-        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "⚔️ Best Teams for Titan Cosmic Battle", "pt": "⚔️ Melhores Equipes para a Batalha Cósmica dos Titãs", "de": "⚔️ Beste Teams für den kosmischen Kampf der Titanen", "es": "⚔️ Mejores equipos para la batalla cósmica de titanes", "fr": "⚔️ Meilleures équipes pour la bataille cosmique des Titans", "ja": "⚔️ タイタン宇宙戦の最強チーム" },
-        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-best-teams-en.html", "pt": "", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Monday",
-    "date": "Dec, 07",
-    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
-    "alt": "Winter Festival",
-    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Tuesday",
-    "date": "Dec, 08",
-    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
-    "alt": "Winter Festival",
-    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💧Emerald Waterfalls", "pt": "💧Cachoeiras de Esmeralda", "de": "💧Smaragdwasserfälle", "es": "💧Cascadas de Esmeraldas", "fr": "💧Cascades d'Émeraudes", "ja": "💧エメラルドの滝" },
-        "links": { "en": "#section2", "pt": "#section2", "de": "#section2", "es": "#section2", "fr": "#section2", "ja": "#section2" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Wednesday",
-    "date": "Dec, 09",
-    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
-    "alt": "Winter Festival",
-    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💧Emerald Waterfalls", "pt": "💧Cachoeiras de Esmeralda", "de": "💧Smaragdwasserfälle", "es": "💧Cascadas de Esmeraldas", "fr": "💧Cascades d'Émeraudes", "ja": "💧エメラルドの滝" },
-        "links": { "en": "#section2", "pt": "#section2", "de": "#section2", "es": "#section2", "fr": "#section2", "ja": "#section2" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Thursday",
-    "date": "Dec, 10",
-    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
-    "alt": "Winter Festival",
-    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💧Emerald Waterfalls", "pt": "💧Cachoeiras de Esmeralda", "de": "💧Smaragdwasserfälle", "es": "💧Cascadas de Esmeraldas", "fr": "💧Cascades d'Émeraudes", "ja": "💧エメラルドの滝" },
-        "links": { "en": "#section2", "pt": "#section2", "de": "#section2", "es": "#section2", "fr": "#section2", "ja": "#section2" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
       }
     ]
   },
   {
     "weekday": "Friday",
-    "date": "Dec, 11",
+    "date": "Jan, 08",
     "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
     "alt": "Winter Festival",
     "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
     "labelOnly": true,
     "extra": [
       {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
         "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
         "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
-      },
-      {
-        "titles": { "en": "💧Emerald Waterfalls", "pt": "💧Cachoeiras de Esmeralda", "de": "💧Smaragdwasserfälle", "es": "💧Cascadas de Esmeraldas", "fr": "💧Cascades d'Émeraudes", "ja": "💧エメラルドの滝" },
-        "links": { "en": "#section2", "pt": "#section2", "de": "#section2", "es": "#section2", "fr": "#section2", "ja": "#section2" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🎁Secret Wealth", "pt": "🎁Riqueza Secreta", "de": "🎁Geheimer Reichtum", "es": "🎁Riqueza Secreta", "fr": "🎁Richesse Secrète", "ja": "🎁秘密の富" },
-        "links": { "en": "#section3", "pt": "#section3", "de": "#section3", "es": "#section3", "fr": "#section3", "ja": "#section3" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
       },
       {
         "titles": { "en": "💎Emeralds Sale x4", "pt": "💎Promoção de Esmeraldas x4", "de": "💎Smaragd-Angebot x4", "es": "💎Oferta de Esmeraldas x4", "fr": "💎Vente d'Émeraudes x4", "ja": "💎エメラルドセール x4" },
@@ -425,217 +311,158 @@ window.CALENDAR_DATA = [
         "noStrip": true
       },
       {
-        "titles": { "en": "🥋 Umbra & Caligo: New Primordial Skin", "pt": "🥋 Umbra e Caligo: Nova Skin Primordial", "de": "🥋 Umbra und Caligo: Neuer urzeitlicher Skin", "es": "🥋 Umbra y Caligo: Nuevo aspecto primordial", "fr": "🥋 Umbra et Caligo : Nouveau skin primordial", "ja": "🥋 アンブラとカリゴ：新原初のスキン" },
-        "links": { "en": "../../hero-wars-dominion-era/titans/umbra-en.html", "pt": "../../hero-wars-dominion-era/titans/umbra-pt.html", "de": "../../hero-wars-dominion-era/titans/umbra-de.html", "es": "../../hero-wars-dominion-era/titans/umbra-es.html", "fr": "../../hero-wars-dominion-era/titans/umbra-fr.html", "ja": "../../hero-wars-dominion-era/titans/umbra-ja.html" },
+        "titles": { "en": "👗 Somna: New Space Skin", "pt": "👗 Somna: Nova Skin Espacial", "de": "👗 Somna: Neuer Weltraumskin", "es": "👗 Somna: Nuevo aspecto espacial", "fr": "👗 Somna: Nouveau skin spatial", "ja": "👗 Somna: 新しい宇宙スキン" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/somna-en.html", "pt": "../../hero-wars-dominion-era/characters/somna-pt.html", "de": "../../hero-wars-dominion-era/characters/somna-de.html", "es": "../../hero-wars-dominion-era/characters/somna-es.html", "fr": "../../hero-wars-dominion-era/characters/somna-fr.html", "ja": "../../hero-wars-dominion-era/characters/somna-ja.html" },
         "noStrip": true
       }
     ]
   },
   {
     "weekday": "Saturday",
-    "date": "Dec, 12",
+    "date": "Jan, 09",
     "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
     "alt": "Winter Festival",
     "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
     "labelOnly": true,
     "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
-        "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🎁Secret Wealth", "pt": "🎁Riqueza Secreta", "de": "🎁Geheimer Reichtum", "es": "🎁Riqueza Secreta", "fr": "🎁Richesse Secrète", "ja": "🎁秘密の富" },
-        "links": { "en": "#section3", "pt": "#section3", "de": "#section3", "es": "#section3", "fr": "#section3", "ja": "#section3" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Sunday",
-    "date": "Dec, 13",
-    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
-    "alt": "Winter Festival",
-    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
-        "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Monday",
-    "date": "Dec, 14",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant’s Adventure",
-    "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
-    "labelOnly": true,
-    "extra": [
-      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
-        "labelOnly": true
-      },
+        "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
+        "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Sunday",
+    "date": "Jan, 10",
+    "image": "../../hero-wars-dominion-era/images/events-special/winterfest-2025/winterfest-presents-tree-500px.webp",
+    "alt": "Winter Festival",
+    "titles": { "en": "❄️ Winter Festival", "pt": "❄️ Festival de Inverno", "de": "❄️ Winterfest", "es": "❄️ Festival de Invierno", "fr": "❄️ Festival d’hiver", "ja": "❄️ 冬祭り" },
+    "labelOnly": true,
+    "extra": [
       {
-        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
-        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
+        "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
+        "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Monday",
+    "date": "Jan, 11",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Adventure", "pt": "🦸 Aventura do Drayne", "de": "🦸 Draynes Abenteuer", "es": "🦸 Aventura de Drayne", "fr": "🦸 Aventure de Drayne", "ja": "🦸 ドレインの冒険" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "🥋 Pallant: New Primordial Skin", "pt": "🥋 Pallant: Nova Skin Primordial", "de": "🥋 Pallant: Neuer urzeitlicher Skin", "es": "🥋 Pallant: Nuevo aspecto primordial", "fr": "🥋 Pallant : Nouveau skin primordial", "ja": "🥋 パラント：新原初のスキン" },
-        "links": Object.fromEntries(Object.entries(pallantGuide.links).map(([lang, url]) => [lang, url + "#skins"])),
+        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
+        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
         "noStrip": true
       }
     ]
   },
   {
     "weekday": "Tuesday",
-    "date": "Dec, 15",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant’s Adventure",
-    "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
+    "date": "Jan, 12",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Adventure", "pt": "🦸 Aventura do Drayne", "de": "🦸 Draynes Abenteuer", "es": "🦸 Aventura de Drayne", "fr": "🦸 Aventure de Drayne", "ja": "🦸 ドレインの冒険" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
-        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
+        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
+        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
         "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
       }
     ]
   },
   {
     "weekday": "Wednesday",
-    "date": "Dec, 16",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant’s Adventure",
-    "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
+    "date": "Jan, 13",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Adventure", "pt": "🦸 Aventura do Drayne", "de": "🦸 Draynes Abenteuer", "es": "🦸 Aventura de Drayne", "fr": "🦸 Aventure de Drayne", "ja": "🦸 ドレインの冒険" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
-        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
+        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
+        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
         "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
       }
     ]
   },
   {
     "weekday": "Thursday",
-    "date": "Dec, 17",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant’s Adventure",
-    "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
+    "date": "Jan, 14",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Adventure", "pt": "🦸 Aventura do Drayne", "de": "🦸 Draynes Abenteuer", "es": "🦸 Aventura de Drayne", "fr": "🦸 Aventure de Drayne", "ja": "🦸 ドレインの冒険" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "🗺️Heroes' Area of Conquest", "pt": "🗺️Área de Conquista de Heróis", "de": "🗺️Eroberungsgebiet der Helden", "es": "🗺️Área de Conquista de Héroes", "fr": "🗺️Zone de Conquête des Héros", "ja": "🗺️英雄の征服エリア" },
-        "links": { "en": "../../hero-wars-dominion-era/events/area-of-conquest-en.html", "pt": "../../hero-wars-dominion-era/events/area-of-conquest-pt.html", "de": "../../hero-wars-dominion-era/events/area-of-conquest-de.html", "es": "../../hero-wars-dominion-era/events/area-of-conquest-es.html", "fr": "../../hero-wars-dominion-era/events/area-of-conquest-fr.html", "ja": "../../hero-wars-dominion-era/events/area-of-conquest-ja.html" },
+        "titles": { "en": "🏰 Territory of Titans", "pt": "🏰 Território dos Titãs", "de": "🏰 Territorium der Titanen", "es": "🏰 Territorio de los Titanes", "fr": "🏰 Territoire des Titans", "ja": "🏰 タイタンの領域" },
+        "links": { "en": "../../hero-wars-dominion-era/events/territory-of-titans-en.html", "pt": "../../hero-wars-dominion-era/events/territory-of-titans-pt.html", "de": "../../hero-wars-dominion-era/events/territory-of-titans-de.html", "es": "../../hero-wars-dominion-era/events/territory-of-titans-es.html", "fr": "../../hero-wars-dominion-era/events/territory-of-titans-fr.html", "ja": "../../hero-wars-dominion-era/events/territory-of-titans-ja.html" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
+        "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
+        "noStrip": true
       },
       {
-        "titles": { "en": "👗 Asherona & Pyro: Champion Skin — Full Unlock", "pt": "👗 Asherona e Pyro: Skin de Campeã — Desbloqueio Completo", "de": "👗 Asherona und Pyro: Champion-Skin — Vollständig freigeschaltet", "es": "👗 Asherona y Pyro: Aspecto de campeona — Desbloqueo completo", "fr": "👗 Asherona et Pyro : Skin de championne — Déverrouillage complet", "ja": "👗 アシェロナとパイロ：チャンピオンスキン — 完全解放" },
-        "links": { "en": "../../hero-wars-dominion-era/titans/asherona-and-pyro-en.html", "pt": "../../hero-wars-dominion-era/titans/asherona-and-pyro-pt.html", "de": "../../hero-wars-dominion-era/titans/asherona-and-pyro-de.html", "es": "../../hero-wars-dominion-era/titans/asherona-and-pyro-es.html", "fr": "../../hero-wars-dominion-era/titans/asherona-and-pyro-fr.html", "ja": "../../hero-wars-dominion-era/titans/asherona-and-pyro-ja.html" },
+        "titles": { "en": "⚔️ Best Teams for Titan Cosmic Battle", "pt": "⚔️ Melhores Equipes para a Batalha Cósmica dos Titãs", "de": "⚔️ Beste Teams für den kosmischen Kampf der Titanen", "es": "⚔️ Mejores equipos para la batalla cósmica de titanes", "fr": "⚔️ Meilleures équipes pour la bataille cosmique des Titans", "ja": "⚔️ タイタン宇宙戦の最強チーム" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-best-teams-en.html", "pt": "", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       }
     ]
   },
   {
     "weekday": "Friday",
-    "date": "Dec, 18",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant’s Adventure",
-    "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
+    "date": "Jan, 15",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Adventure", "pt": "🦸 Aventura do Drayne", "de": "🦸 Draynes Abenteuer", "es": "🦸 Aventura de Drayne", "fr": "🦸 Aventure de Drayne", "ja": "🦸 ドレインの冒険" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
-        "labelOnly": true
+        "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
+        "noStrip": true
       },
       {
-        "titles": { "en": "⚔️ Heroes' Cosmic Battle", "pt": "⚔️ Batalha Cósmica dos Heróis", "de": "⚔️ Kosmischer Kampf der Helden", "es": "⚔️ Batalla Cósmica de Héroes", "fr": "⚔️ Bataille Cosmique des Héros", "ja": "⚔️ ヒーローの宇宙戦" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/hero-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/hero-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/hero-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/hero-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/hero-cosmic-battle-ja.html" },
+        "titles": { "en": "⚔️ Best Teams for Titan Cosmic Battle", "pt": "⚔️ Melhores Equipes para a Batalha Cósmica dos Titãs", "de": "⚔️ Beste Teams für den kosmischen Kampf der Titanen", "es": "⚔️ Mejores equipos para la batalla cósmica de titanes", "fr": "⚔️ Meilleures équipes pour la bataille cosmique des Titans", "ja": "⚔️ タイタン宇宙戦の最強チーム" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-best-teams-en.html", "pt": "", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
@@ -644,10 +471,6 @@ window.CALENDAR_DATA = [
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      },
-      {
         "titles": { "en": "💎Emeralds Sale x4", "pt": "💎Promoção de Esmeraldas x4", "de": "💎Smaragd-Angebot x4", "es": "💎Oferta de Esmeraldas x4", "fr": "💎Vente d'Émeraudes x4", "ja": "💎エメラルドセール x4" },
         "links": { "en": "#section5", "pt": "#section5", "de": "#section5", "es": "#section5", "fr": "#section5", "ja": "#section5" },
         "noStrip": true
@@ -656,162 +479,110 @@ window.CALENDAR_DATA = [
   },
   {
     "weekday": "Saturday",
-    "date": "Dec, 19",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant’s Adventure",
-    "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
+    "date": "Jan, 16",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Adventure", "pt": "🦸 Aventura do Drayne", "de": "🦸 Draynes Abenteuer", "es": "🦸 Aventura de Drayne", "fr": "🦸 Aventure de Drayne", "ja": "🦸 ドレインの冒険" },
     "labelOnly": true,
     "extra": [
-      pallantGuide,
       {
         "titles": { "en": "🏆Tournament of Titan Power", "pt": "🏆Torneio de Poder dos Titãs", "de": "🏆Titanenkraft-Turnier", "es": "🏆Torneo de Poder de Titanes", "fr": "🏆Tournoi de Puissance des Titans", "ja": "🏆タイタンパワートーナメント" },
         "links": { "en": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-en.html", "pt": "../../hero-wars-dominion-era/events/the-tournament-of-titan-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "⚔️ Heroes' Cosmic Battle", "pt": "⚔️ Batalha Cósmica dos Heróis", "de": "⚔️ Kosmischer Kampf der Helden", "es": "⚔️ Batalla Cósmica de Héroes", "fr": "⚔️ Bataille Cosmique des Héros", "ja": "⚔️ ヒーローの宇宙戦" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/hero-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/hero-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/hero-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/hero-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/hero-cosmic-battle-ja.html" },
+        "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
+        "titles": { "en": "⚔️ Best Teams for Titan Cosmic Battle", "pt": "⚔️ Melhores Equipes para a Batalha Cósmica dos Titãs", "de": "⚔️ Beste Teams für den kosmischen Kampf der Titanen", "es": "⚔️ Mejores equipos para la batalla cósmica de titanes", "fr": "⚔️ Meilleures équipes pour la bataille cosmique des Titans", "ja": "⚔️ タイタン宇宙戦の最強チーム" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-best-teams-en.html", "pt": "", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
       }
     ]
   },
   {
     "weekday": "Sunday",
-    "date": "Dec, 20",
-    "image": "../../imagens/image-shared/pallant-300px.webp",
-    "alt": "Pallant’s Adventure",
-    "titles": { "en": "🛡️ Pallant's Adventure — Clash of Worlds", "pt": "🛡️ Aventura do Pallant — Confronto de Mundos", "de": "🛡️ Pallants Abenteuer — Kampf der Welten", "es": "🛡️ Aventura de Pallant — Choque de Mundos", "fr": "🛡️ Aventure de Pallant — Choc des Mondes", "ja": "🛡️ パラントの冒険 — 世界の衝突" },
-    "labelOnly": true,
-    "extra": [
-      pallantGuide,
-      {
-        "titles": { "en": "✨ Veil Weaver", "pt": "✨ Tecelão do Véu", "de": "✨ Schleierweber", "es": "✨ Tejedor del Velo", "fr": "✨ Tisseur du Voile", "ja": "✨ ヴェールウィーバー" },
-        "labelOnly": true
-      },
-      {
-        "titles": { "en": "⚔️ Heroes' Cosmic Battle", "pt": "⚔️ Batalha Cósmica dos Heróis", "de": "⚔️ Kosmischer Kampf der Helden", "es": "⚔️ Batalla Cósmica de Héroes", "fr": "⚔️ Bataille Cosmique des Héros", "ja": "⚔️ ヒーローの宇宙戦" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/hero-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/hero-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/hero-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/hero-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/hero-cosmic-battle-ja.html" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Monday",
-    "date": "Dec, 21",
-    "image": "../../hero-wars-dominion-era/images/hero/faceless/faceless.webp",
-    "alt": "Faceless",
-    "titles": { "en": "🦸 Faceless Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Sem Rosto", "de": "🦸 Aufstiegsabenteuer des Gesichtslosen", "es": "🦸 Aventura de ascensión de Sin Rostro", "fr": "🦸 Aventure d’ascension de Sans-Visage", "ja": "🦸 フェイスレスのアセンションアドベンチャー" },
+    "date": "Jan, 17",
+    "image": "../../imagens/image-shared/drayne-300px.webp",
+    "alt": "Drayne",
+    "titles": { "en": "🦸 Drayne’s Adventure", "pt": "🦸 Aventura do Drayne", "de": "🦸 Draynes Abenteuer", "es": "🦸 Aventura de Drayne", "fr": "🦸 Aventure de Drayne", "ja": "🦸 ドレインの冒険" },
     "labelOnly": true,
     "extra": [
       {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "🌌 Titans' Cosmic Battle", "pt": "🌌 Batalha Cósmica dos Titãs", "de": "🌌 Kosmischer Kampf der Titanen", "es": "🌌 Batalla Cósmica de Titanes", "fr": "🌌 Bataille Cosmique des Titans", "ja": "🌌 タイタンの宇宙戦" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-en.html", "pt": "../../hero-wars-dominion-era/events/titan-cosmic-battle-pt.html", "de": "../../hero-wars-dominion-era/events/titan-cosmic-battle-de.html", "es": "../../hero-wars-dominion-era/events/titan-cosmic-battle-es.html", "fr": "../../hero-wars-dominion-era/events/titan-cosmic-battle-fr.html", "ja": "../../hero-wars-dominion-era/events/titan-cosmic-battle-ja.html" },
         "noStrip": true
       },
       {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "⚔️ Best Teams for Titan Cosmic Battle", "pt": "⚔️ Melhores Equipes para a Batalha Cósmica dos Titãs", "de": "⚔️ Beste Teams für den kosmischen Kampf der Titanen", "es": "⚔️ Mejores equipos para la batalla cósmica de titanes", "fr": "⚔️ Meilleures équipes pour la bataille cosmique des Titans", "ja": "⚔️ タイタン宇宙戦の最強チーム" },
+        "links": { "en": "../../hero-wars-dominion-era/events/titan-cosmic-battle-best-teams-en.html", "pt": "", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
-        "titles": { "en": "🛍️ Adventure Shop", "pt": "🛍️ Loja da Aventura", "de": "🛍️ Abenteuershop", "es": "🛍️ Tienda de la Aventura", "fr": "🛍️ Boutique de l’aventure", "ja": "🛍️ アドベンチャーショップ" },
-        "labelOnly": true
-      }
-    ]
-  },
-  {
-    "weekday": "Tuesday",
-    "date": "Dec, 22",
-    "image": "../../hero-wars-dominion-era/images/hero/faceless/faceless.webp",
-    "alt": "Faceless",
-    "titles": { "en": "🦸 Faceless Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Sem Rosto", "de": "🦸 Aufstiegsabenteuer des Gesichtslosen", "es": "🦸 Aventura de ascensión de Sin Rostro", "fr": "🦸 Aventure d’ascension de Sans-Visage", "ja": "🦸 フェイスレスのアセンションアドベンチャー" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      }
-    ]
-  },
-  {
-    "weekday": "Wednesday",
-    "date": "Dec, 23",
-    "image": "../../hero-wars-dominion-era/images/hero/faceless/faceless.webp",
-    "alt": "Faceless",
-    "titles": { "en": "🦸 Faceless Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Sem Rosto", "de": "🦸 Aufstiegsabenteuer des Gesichtslosen", "es": "🦸 Aventura de ascensión de Sin Rostro", "fr": "🦸 Aventure d’ascension de Sans-Visage", "ja": "🦸 フェイスレスのアセンションアドベンチャー" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      }
-    ]
-  },
-  {
-    "weekday": "Thursday",
-    "date": "Dec, 24",
-    "image": "../../hero-wars-dominion-era/images/hero/faceless/faceless.webp",
-    "alt": "Faceless",
-    "titles": { "en": "🦸 Faceless Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Sem Rosto", "de": "🦸 Aufstiegsabenteuer des Gesichtslosen", "es": "🦸 Aventura de ascensión de Sin Rostro", "fr": "🦸 Aventure d’ascension de Sans-Visage", "ja": "🦸 フェイスレスのアセンションアドベンチャー" },
-    "labelOnly": true,
-    "extra": [
-      {
-        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
-        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
-        "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "🥋 Adam: New Winter Skin", "pt": "🥋 Adam: Nova Skin de Inverno", "de": "🥋 Adam: Neuer Winter-Skin", "es": "🥋 Adam: Nuevo aspecto de invierno", "fr": "🥋 Adam : Nouveau skin d’hiver", "ja": "🥋 アダム：新ウィンタースキン" },
-        "links": { "en": "../../hero-wars-dominion-era/characters/adam-en.html", "pt": "../../hero-wars-dominion-era/characters/adam-pt.html", "de": "../../hero-wars-dominion-era/characters/adam-de.html", "es": "../../hero-wars-dominion-era/characters/adam-es.html", "fr": "../../hero-wars-dominion-era/characters/adam-fr.html", "ja": "../../hero-wars-dominion-era/characters/adam-ja.html" },
-        "noStrip": true
-      },
-      {
-        "titles": { "en": "👗 Alecto: Primordial Skin — Full Unlock", "pt": "👗 Alecto: Skin Primordial — Desbloqueio Completo", "de": "👗 Alecto: Urzeitlicher Skin — Vollständig freigeschaltet", "es": "👗 Alecto: Aspecto primordial — Desbloqueo completo", "fr": "👗 Alecto : Skin primordial — Déverrouillage complet", "ja": "👗 アレクト：原初のスキン — 完全解放" },
+        "titles": { "en": "👗 Alecto: Mechanical Skin — Full Unlock", "pt": "👗 Alecto: Skin Mecânica — Desbloqueio completo", "de": "👗 Alecto: Mechanischer Skin — vollständig freigeschaltet", "es": "👗 Alecto: Aspecto mecánico — desbloqueo completo", "fr": "👗 Alecto: Skin mécanique — déblocage complet", "ja": "👗 Alecto: メカニカルスキン完全解放" },
         "links": { "en": "../../hero-wars-dominion-era/titans/alecto-en.html", "pt": "../../hero-wars-dominion-era/titans/alecto-pt.html", "de": "../../hero-wars-dominion-era/titans/alecto-de.html", "es": "../../hero-wars-dominion-era/titans/alecto-es.html", "fr": "../../hero-wars-dominion-era/titans/alecto-fr.html", "ja": "../../hero-wars-dominion-era/titans/alecto-ja.html" },
         "noStrip": true
       }
     ]
   },
   {
-    "weekday": "Friday",
-    "date": "Dec, 25",
-    "image": "../../hero-wars-dominion-era/images/hero/faceless/faceless.webp",
-    "alt": "Faceless",
-    "titles": { "en": "🦸 Faceless Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Sem Rosto", "de": "🦸 Aufstiegsabenteuer des Gesichtslosen", "es": "🦸 Aventura de ascensión de Sin Rostro", "fr": "🦸 Aventure d’ascension de Sans-Visage", "ja": "🦸 フェイスレスのアセンションアドベンチャー" },
+    "weekday": "Monday",
+    "date": "Jan, 18",
+    "image": "../../imagens/image-shared/markus-300px.webp",
+    "alt": "Markus",
+    "titles": { "en": "🦸 Markus’s Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Markus", "de": "🦸 Markus’ Aufstiegsabenteuer", "es": "🦸 Aventura de ascensión de Markus", "fr": "🦸 Aventure d’ascension de Markus", "ja": "🦸 マーカスのアセンションアドベンチャー" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      },
+      {
+        "titles": { "en": "👗 Nebula: New Paragon Skin", "pt": "👗 Nebula: Nova Skin Paragon", "de": "👗 Nebula: Neuer Paragon-Skin", "es": "👗 Nebula: Nuevo aspecto Paragon", "fr": "👗 Nebula: Nouveau skin Paragon", "ja": "👗 Nebula: 新しいパラゴンスキン" },
+        "links": { "en": "../../hero-wars-dominion-era/characters/nebula-en.html", "pt": "../../hero-wars-dominion-era/characters/nebula-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Tuesday",
+    "date": "Jan, 19",
+    "image": "../../imagens/image-shared/markus-300px.webp",
+    "alt": "Markus",
+    "titles": { "en": "🦸 Markus’s Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Markus", "de": "🦸 Markus’ Aufstiegsabenteuer", "es": "🦸 Aventura de ascensión de Markus", "fr": "🦸 Aventure d’ascension de Markus", "ja": "🦸 マーカスのアセンションアドベンチャー" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Wednesday",
+    "date": "Jan, 20",
+    "image": "../../imagens/image-shared/markus-300px.webp",
+    "alt": "Markus",
+    "titles": { "en": "🦸 Markus’s Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Markus", "de": "🦸 Markus’ Aufstiegsabenteuer", "es": "🦸 Aventura de ascensión de Markus", "fr": "🦸 Aventure d’ascension de Markus", "ja": "🦸 マーカスのアセンションアドベンチャー" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      }
+    ]
+  },
+  {
+    "weekday": "Thursday",
+    "date": "Jan, 21",
+    "image": "../../imagens/image-shared/markus-300px.webp",
+    "alt": "Markus",
+    "titles": { "en": "🦸 Markus’s Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Markus", "de": "🦸 Markus’ Aufstiegsabenteuer", "es": "🦸 Aventura de ascensión de Markus", "fr": "🦸 Aventure d’ascension de Markus", "ja": "🦸 マーカスのアセンションアドベンチャー" },
     "labelOnly": true,
     "extra": [
       {
@@ -825,8 +596,27 @@ window.CALENDAR_DATA = [
         "noStrip": true
       },
       {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "🥋 Eden: New Mechanical Skin", "pt": "🥋 Eden: Nova Skin Mecânica", "de": "🥋 Eden: Neuer mechanischer Skin", "es": "🥋 Eden: Nuevo aspecto mecánico", "fr": "🥋 Eden: Nouveau skin mécanique", "ja": "🥋 Eden: 新しいメカニカルスキン" },
+        "labelOnly": true
+      }
+    ]
+  },
+  {
+    "weekday": "Friday",
+    "date": "Jan, 22",
+    "image": "../../imagens/image-shared/markus-300px.webp",
+    "alt": "Markus",
+    "titles": { "en": "🦸 Markus’s Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Markus", "de": "🦸 Markus’ Aufstiegsabenteuer", "es": "🦸 Aventura de ascensión de Markus", "fr": "🦸 Aventure d’ascension de Markus", "ja": "🦸 マーカスのアセンションアドベンチャー" },
+    "labelOnly": true,
+    "extra": [
+      {
+        "titles": { "en": "🏆Tournament of Hero Power", "pt": "🏆Torneio de Poder do Herói", "de": "🏆Helden-Kraftturnier", "es": "🏆Torneo de Poder del Héroe", "fr": "🏆Tournoi de Puissance des Héros", "ja": "🏆ヒーローパワートーナメント" },
+        "links": { "en": "../../hero-wars-dominion-era/events/hero-tournament-of-power-en.html", "pt": "../../hero-wars-dominion-era/events/hero-tournament-of-power-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "noStrip": true
+      },
+      {
+        "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
+        "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
       },
       {
@@ -838,10 +628,10 @@ window.CALENDAR_DATA = [
   },
   {
     "weekday": "Saturday",
-    "date": "Dec, 26",
-    "image": "../../hero-wars-dominion-era/images/hero/faceless/faceless.webp",
-    "alt": "Faceless",
-    "titles": { "en": "🦸 Faceless Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Sem Rosto", "de": "🦸 Aufstiegsabenteuer des Gesichtslosen", "es": "🦸 Aventura de ascensión de Sin Rostro", "fr": "🦸 Aventure d’ascension de Sans-Visage", "ja": "🦸 フェイスレスのアセンションアドベンチャー" },
+    "date": "Jan, 23",
+    "image": "../../imagens/image-shared/markus-300px.webp",
+    "alt": "Markus",
+    "titles": { "en": "🦸 Markus’s Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Markus", "de": "🦸 Markus’ Aufstiegsabenteuer", "es": "🦸 Aventura de ascensión de Markus", "fr": "🦸 Aventure d’ascension de Markus", "ja": "🦸 マーカスのアセンションアドベンチャー" },
     "labelOnly": true,
     "extra": [
       {
@@ -853,25 +643,20 @@ window.CALENDAR_DATA = [
         "titles": { "en": "🔮Seer's Game", "pt": "🔮Jogo do Vidente", "de": "🔮Spiel des Sehers", "es": "🔮Juego del Vidente", "fr": "🔮Jeu du Voyant", "ja": "🔮予言者のゲーム" },
         "links": { "en": "../../hero-wars-dominion-era/events/seers-game-hwde-en.html", "pt": "../../hero-wars-dominion-era/events/seers-game-hwde-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
         "noStrip": true
-      },
-      {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
-        "noStrip": true
       }
     ]
   },
   {
     "weekday": "Sunday",
-    "date": "Dec, 27",
-    "image": "../../hero-wars-dominion-era/images/hero/faceless/faceless.webp",
-    "alt": "Faceless",
-    "titles": { "en": "🦸 Faceless Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Sem Rosto", "de": "🦸 Aufstiegsabenteuer des Gesichtslosen", "es": "🦸 Aventura de ascensión de Sin Rostro", "fr": "🦸 Aventure d’ascension de Sans-Visage", "ja": "🦸 フェイスレスのアセンションアドベンチャー" },
+    "date": "Jan, 24",
+    "image": "../../imagens/image-shared/markus-300px.webp",
+    "alt": "Markus",
+    "titles": { "en": "🦸 Markus’s Ascension Adventure", "pt": "🦸 Aventura de Ascensão do Markus", "de": "🦸 Markus’ Aufstiegsabenteuer", "es": "🦸 Aventura de ascensión de Markus", "fr": "🦸 Aventure d’ascension de Markus", "ja": "🦸 マーカスのアセンションアドベンチャー" },
     "labelOnly": true,
     "extra": [
       {
-        "titles": { "en": "💎Emerald City", "pt": "💎Cidade Esmeralda", "de": "💎Smaragdstadt", "es": "💎Ciudad Esmeralda", "fr": "💎Ville d'Émeraude", "ja": "💎エメラルドシティ" },
-        "links": { "en": "../../hero-wars-dominion-era/events/emerald-city-en.html", "pt": "../../hero-wars-dominion-era/events/emerald-city-pt.html", "de": "", "es": "", "fr": "", "ja": "" },
+        "titles": { "en": "👗 Valdur & Echo: Primordial Skin — Full Unlock", "pt": "👗 Valdur & Echo: Skin Primordial — Desbloqueio completo", "de": "👗 Valdur & Echo: Urzeit-Skin — vollständig freigeschaltet", "es": "👗 Valdur & Echo: Aspecto primordial — desbloqueo completo", "fr": "👗 Valdur & Echo: Skin primordial — déblocage complet", "ja": "👗 Valdur & Echo: 原初スキン完全解放" },
+        "links": { "en": "../../hero-wars-dominion-era/titans/valdur-en.html", "pt": "../../hero-wars-dominion-era/titans/valdur-pt.html", "de": "../../hero-wars-dominion-era/titans/valdur-de.html", "es": "../../hero-wars-dominion-era/titans/valdur-es.html", "fr": "../../hero-wars-dominion-era/titans/valdur-fr.html", "ja": "../../hero-wars-dominion-era/titans/valdur-ja.html" },
         "noStrip": true
       }
     ]
