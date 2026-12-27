@@ -1,8 +1,12 @@
 /* npm run update-gifts-hwa - Whats - Bonus_Link: https://hwa.nexters.com/c/ALEXANDREGAMES
 { date:'2026-12-##', type:'daily', mission:'#', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
-nao esquecer zap*/
+ rewards:['NewGift x0'] },*/
 window.HWA_GIFTS = [ 
+{ date:'2026-12-27', type:'hub', code:'HERO26', note:'until|2027-01-18T01:00:00Z',
+ rewards:['New Gift x0'] },
+
+
 { date:'2026-12-27', type:'daily', mission:'2-12', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
