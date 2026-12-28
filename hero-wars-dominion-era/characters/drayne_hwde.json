@@ -1,0 +1,292 @@
+{
+  "id": "drayne",
+  "name": "Drayne",
+  "gender": "male",
+  "role": [
+    "warrior"
+  ],
+  "main_role": "Warrior",
+  "position": "16",
+  "main_stat": "Strength",
+  "how_to_get_soul_stones": "Temporarily unavailable",
+  "basic_attack_formula": "(100% physical attack)",
+  "basic_attack": 81744,
+  "basic_attack_cooldown": "4.2s",
+  "patrons": [
+    "Fenris",
+    "Albus",
+    "Biscuit",
+    "Garnet"
+  ],
+  "synergy": [
+    "Lyria",
+    "Jorgen",
+    "Wodryn",
+    "Somna",
+    "Fafnir"
+  ],
+  "stats": {
+    "intelligence": 2538,
+    "agility": 2668,
+    "strength": 17700,
+    "health": 929479,
+    "physical_attack": 81744,
+    "magic_attack": 7614,
+    "armor": 11646,
+    "magic_defense": 25341,
+    "dodge": 0,
+    "crit_hit_chance": 0,
+    "accuracy": 17700,
+    "crit_resistance": 17700,
+    "vampirism": 50,
+    "magic_penetration": 0,
+    "armor_penetration": 43971,
+    "power": 179645
+  },
+  "skills": [
+    {
+      "id": 1,
+      "variant": "base",
+      "level": 130,
+      "name": "Showstopper",
+      "type": [
+        "ultimate",
+        "white"
+      ],
+      "damage_formula": "Damage per hit: 50,622 (50% physical attack + 75 * level)",
+      "scales_with": [
+        "Physical Attack"
+      ],
+      "hits": 3,
+      "damage_per_hit": 50622,
+      "duration_seconds": 8,
+      "description": "Drayne swings his blade overhead three times. For the next 8 seconds, his attacks reach farther and cover a wider area. During this time, he is immune to control and each basic attack briefly stuns its target."
+    },
+    {
+      "id": 2,
+      "variant": "base",
+      "level": 130,
+      "name": "Valentar's Fang",
+      "type": [
+        "periodic",
+        "green"
+      ],
+      "damage_formula": "Damage: 47,372 (50% physical attack + 50 * level). Damage increase: 10% (0.06 * level + 2.2)",
+      "scales_with": [
+        "Physical Attack"
+      ],
+      "cooldown_seconds": 15,
+      "energy_tracking_seconds": 10,
+      "damage": 47372,
+      "damage_increase_percent": 10,
+      "description": "Drayne strikes the enemy who gained the most Energy over the past 10 seconds and marks them with Hungry Maw. The mark converts all of Drayne's damage against that enemy to pure damage and increases it by 10%. Marking another enemy removes the previous mark."
+    },
+    {
+      "id": 3,
+      "variant": "base",
+      "level": 130,
+      "name": "Greatest Hits",
+      "type": [
+        "passive",
+        "blue"
+      ],
+      "damage_formula": "Bonus damage: 6% of target's max health (0.035 * level + 1.45). Maximum bonus damage: 256,174 (225% physical attack + 525 * level + 4,000)",
+      "scales_with": [
+        "Physical Attack",
+        "Target's Max Health"
+      ],
+      "combo_hits": 3,
+      "bonus_damage_max_health_percent": 6,
+      "max_bonus_damage": 256174,
+      "description": "Drayne chains his attacks into groups of three. The second hit deals extra damage based on the target's maximum health, capped at 256,174. The third sends out a wave that clears one debuff from allies, removing control effects first."
+    },
+    {
+      "id": 4,
+      "variant": "base",
+      "level": 130,
+      "name": "Blade of Hunger",
+      "type": [
+        "periodic",
+        "violet"
+      ],
+      "damage_formula": "Energy burned: 75% (0.5 * level + 10). Damage per 10 Energy burned: 1,900 (2% physical attack + 2 * level + 5)",
+      "scales_with": [
+        "Physical Attack"
+      ],
+      "cooldown_seconds": 1,
+      "energy_burned_percent": 75,
+      "damage_per_10_energy_burned": 1900,
+      "description": "When an enemy receives bonus Energy, Drayne strikes them and burns 75% of that bonus. The strike deals 1,900 damage per 10 Energy burned and marks the enemy with Hungry Maw."
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Valentar Sword",
+      "stats": {
+        "physical_attack": 33459,
+        "power": 12547
+      }
+    },
+    {
+      "name": "Alchemist's Folio",
+      "stats": {
+        "physical_attack": 5577,
+        "armor_penetration": 16731,
+        "power": 12548
+      }
+    },
+    {
+      "name": "Ring of Strength",
+      "stats": {
+        "strength": 6249,
+        "power": 17184
+      }
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default Skin",
+      "stats": {
+        "strength": 1365,
+        "power": 3753
+      }
+    },
+    {
+      "name": "Angelic Skin",
+      "stats": {
+        "physical_attack": 14190,
+        "power": 10642
+      }
+    }
+  ],
+  "glyphs": [
+    {
+      "name": "Health Glyph",
+      "stats": {
+        "health": 62200,
+        "power": 3110
+      }
+    },
+    {
+      "name": "Strength Glyph",
+      "stats": {
+        "strength": 1135,
+        "power": 3121
+      }
+    },
+    {
+      "name": "Physical attack Glyph",
+      "stats": {
+        "physical_attack": 4340,
+        "power": 3255
+      }
+    },
+    {
+      "name": "Magic defense Glyph",
+      "stats": {
+        "magic_defense": 6500,
+        "power": 3250
+      }
+    },
+    {
+      "name": "Armor penetration Glyph",
+      "stats": {
+        "armor_penetration": 6500,
+        "power": 3250
+      }
+    }
+  ],
+  "equipment": {
+    "stats": {
+      "health": 78339,
+      "strength": 3482,
+      "intelligence": 704,
+      "agility": 704,
+      "physical_attack": 18150,
+      "magic_defense": 1923,
+      "armor": 5582,
+      "armor_penetration": 2520,
+      "vampirism": 50,
+      "power": 36714
+    }
+  },
+  "tree_of_wisdom": {
+    "stats": {
+      "health": 40440,
+      "physical_attack": 5411,
+      "magic_defense": 3810,
+      "armor": 3396,
+      "armor_penetration": 5740,
+      "power": 12553
+    }
+  },
+  "ascension": {
+    "I": {
+      "stats": {
+        "strength": 120,
+        "physical_attack": 930,
+        "magic_defense": 600,
+        "armor_penetration": 1880,
+        "power": 2267
+      }
+    },
+    "II": {
+      "stats": {
+        "strength": 195,
+        "physical_attack": 440,
+        "magic_defense": 3210,
+        "armor_penetration": 410,
+        "power": 3501,
+        "health": 16500
+      }
+    },
+    "III": {
+      "stats": {
+        "strength": 255,
+        "physical_attack": 2160,
+        "magic_defense": 2980,
+        "armor_penetration": 2200,
+        "power": 5498,
+        "health": 11750
+      }
+    },
+    "IV": {
+      "stats": {
+        "strength": 335,
+        "physical_attack": 2990,
+        "magic_defense": 1000,
+        "armor_penetration": 5660,
+        "power": 6493
+      }
+    },
+    "V": {
+      "stats": {
+        "strength": 275,
+        "physical_attack": 4470,
+        "magic_defense": 2780,
+        "armor_penetration": 2330,
+        "power": 7251,
+        "health": 11750
+      }
+    }
+  },
+  "miscellaneous": {
+    "levels": {
+      "stats": {
+        "strength": 3510,
+        "intelligence": 1430,
+        "agility": 1560,
+        "power": 17875
+      }
+    },
+    "gift_of_the_elements": {
+      "stats": {
+        "strength": 720,
+        "intelligence": 360,
+        "agility": 360,
+        "power": 3960
+      }
+    }
+  }
+  
+}

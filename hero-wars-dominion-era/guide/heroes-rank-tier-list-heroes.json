@@ -158,6 +158,21 @@
       "ja": "../characters/dante-ja.html"
     }
   },
+  "Drayne": {
+    "image": "../../imagens/image-shared/drayne.webp",
+    "names": {
+      "pt": "Drayne",
+      "ja": "ドレイン"
+    },
+    "guides": {
+      "en": "../characters/drayne-hwde-en.html",
+      "pt": "../characters/drayne-hwde-pt.html",
+      "de": "../characters/drayne-hwde-de.html",
+      "es": "../characters/drayne-hwde-es.html",
+      "fr": "../characters/drayne-hwde-fr.html",
+      "ja": "../characters/drayne-hwde-ja.html"
+    }
+  },
   "Guus": {
     "image": "../../hero-wars-dominion-era/images/hero/guus/guus.webp",
     "names": {
