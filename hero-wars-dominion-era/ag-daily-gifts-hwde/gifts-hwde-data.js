@@ -10,6 +10,9 @@
 https://www.hero-wars.com/?nx_source=group_posting_giftweb&gift_id=
 
 */window.HWDE_GIFTS = [
+  { date:'2026-12-27', type:'link', giftId:'4a5affc1624eb09e6fcaaac7d33dff29', note:'level',
+  rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }, 'titan-artifact-sphere x5'] }, 
+
 { date:'2026-12-26', type:'link', giftId:'f6017ce98144d462a0a6bbe5742bc960', note:'level',
   rewards:[{ web:'platinum-box x3', fb:'fb-platinum-box x3' }, 'titan-artifact-sphere x5'] }, 
 
