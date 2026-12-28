@@ -3,8 +3,11 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
  rewards:['NewGift x0'] },*/
 window.HWA_GIFTS = [ 
+  { date:'2026-12-28', type:'daily', mission:'3-5', note:'daily|80',
+    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+
 { date:'2026-12-27', type:'hub', code:'HERO26', note:'until|2027-01-18T01:00:00Z',
- rewards:['New Gift x0'] },
+ rewards:['large-skin-stone-chest x5', 'energy x100'] },
 
 
 { date:'2026-12-27', type:'daily', mission:'2-12', note:'daily|80',
