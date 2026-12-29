@@ -3,6 +3,9 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
  rewards:['NewGift x0'] },*/
 window.HWA_GIFTS = [ 
+{ date:'2026-12-29', type:'daily', mission:'2-3', note:'daily|80',
+    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+
 { date:'2026-12-28', type:'hub', code:'TITAN26', note:'until|2027-01-18T01:00:00Z',
   rewards:['world-energy x30', '1h-research-speedup X1', '1h-training-speedup x1', '1h-general-speedup x2', '1h-construction-speedup x1', 'energy x20'] },
 
