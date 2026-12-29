@@ -3,6 +3,10 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
  rewards:['NewGift x0'] },*/
 window.HWA_GIFTS = [ 
+{ date:'2026-12-29', type:'special', mission:'3-2', note:'until|2027-01-18T01:00:00Z',
+       rewards:['adventure-coin x1000', 'energy x100' ] },
+
+  
 { date:'2026-12-29', type:'daily', mission:'2-3', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
