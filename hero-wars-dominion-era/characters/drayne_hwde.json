@@ -287,6 +287,12 @@
         "power": 3960
       }
     }
-  }
-  
+  },
+  "best teams": {
+    "team1": "Albus, Byrna(Robin), Yasmine(Cain), Drayne(Albus), Lyria(Garnet), Wodryn(Fenris)",
+    "team2": "Garnet, Eva(Vex), Adam(Cain), Byrna(Robin), Drayne(Albus), Lyria(Garnet)",
+    "team3": "Albus, Keira(Fenris), Byrna(Robin), Jorgen(Oliver), Drayne(Albus), Lyria(Garnet)"
+  },
+  "enemy_team": "Axel, Dorian(Axel), Cascade(Khorus), Augustus(Merlin), Orion(Mara), Krista(Biscuit)",
+  "synergy_notes": "Nos testes, os três times de ataque com Drayne se saíram bem contra essa defesa com Orion. Orion ganha muita energia extra e aparece em várias composições do meta atual da Arena."
 }
