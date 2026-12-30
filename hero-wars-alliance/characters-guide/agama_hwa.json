@@ -199,6 +199,45 @@
         "health": 215429,
         "magic_attack": 64542
       },
+      "relic_progression_tests": {
+        "talisman_notation": "T stands for Talisman. Satori's T12 is transcribed as recorded in the test notes.",
+        "attack_teams": [
+          {"id": 1, "heroes": ["Folio T2", "Somna T2", "Agama T1", "Byrna T2", "Julius T2"]},
+          {"id": 2, "heroes": ["Somna T2", "Agama T1", "Byrna T2", "Satori T12", "Julius T2"]}
+        ],
+        "defense_teams": [
+          {"id": 1, "heroes": ["Guus T2", "Byrna T2", "Yasmine T2", "Tristan T1", "Wodryn T1"]},
+          {"id": 2, "heroes": ["Aidan T2", "Polaris T1", "Guus T2", "Byrna T2", "Leonel T1"]},
+          {"id": 3, "heroes": ["Eva T2", "Nebula T2", "Guus T2", "Byrna T2", "Julius T2"]},
+          {"id": 4, "heroes": ["Eva T2", "Isaac T2", "Nebula T2", "Judge T2", "Julius T2"]}
+        ],
+        "results": [
+          {
+            "relic_level": 0,
+            "observation": "With Agama's relic inactive, I had better results against defense team 1 than against teams 2, 3 and 4."
+          },
+          {
+            "relic_level": 1,
+            "observation": "I saw a slight improvement in battle, but the gain was too small for me to recommend stopping at level 1."
+          },
+          {
+            "relic_level": 10,
+            "focus": "I wanted to see how Agama performed against heroes like Nebula who can remove negative effects.",
+            "observation": "Overall results improved only slightly, but the difference was clearer against Nebula. I would consider stopping at level 10 if my main goal were to fight Progress teams built around Eva and Nebula."
+          },
+          {
+            "relic_level": 20,
+            "focus": "With Scale Shards firing 16 projectiles, I wanted to see whether Agama would petrify enemies more often, especially Healers.",
+            "observation": "I was pleased with the substantial improvement across matchups, though Agama still couldn't consistently keep the entire enemy team under control."
+          },
+          {
+            "relic_level": 30,
+            "focus": "I tested how much the extra four seconds of Petrification changed the outcome of battles.",
+            "observation": "Results improved considerably, but both the Folio and Satori teams still struggled against Eva and Nebula. I had much better results against that pairing when I changed Agama's teammates to suit the defense.",
+            "additional_teams": "I tried Agama in teams built around Iris, Mushy and Peech. I was especially surprised by how well she performed alongside Progress heroes."
+          }
+        ]
+      },
       "skins": [
         {"name": "Default", "stat": "Intelligence", "level": 60, "bonus": 1365},
         {"name": "Hexbreaker", "stat": "Health", "level": 60, "bonus": 106645},
