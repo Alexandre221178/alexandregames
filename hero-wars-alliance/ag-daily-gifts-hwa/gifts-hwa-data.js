@@ -3,6 +3,12 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
  rewards:['NewGift x0'] },*/
 window.HWA_GIFTS = [ 
+{ date:'2026-12-31', type:'special', mission:'2-14', note:'until|2027-01-18T01:00:00Z',
+       rewards:['elemental-sphere x20', 'large-skin-stone-chest x50', 'summoning-sphere x20', 'energy 2500k', 'emeralds 500k',
+  '12-hour-shield x1',  'world-energy x100',  '8h-research-speedup x3', '8h-healing-speedup x3',
+  'guild-teleport x5' ] },
+
+
  { date:'2026-12-31', type:'daily', mission:'2-8', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
 
