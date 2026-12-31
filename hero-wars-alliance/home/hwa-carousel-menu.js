@@ -2,6 +2,15 @@
   // Carousel multi-language injector ( npm run update-hwa-index-hwa )
   const slides = [
     {
+      link: "/hero-wars-alliance/tier-list-hwa/relic-tier-list-en.html",
+      src500: "/hero-wars-alliance/images/tier-list-hwa-img/relic-tier-list-hwa/relic-tier-list-hwa-500px.webp",
+      src400: "/hero-wars-alliance/images/tier-list-hwa-img/relic-tier-list-hwa/relic-tier-list-hwa-400px.webp",
+      alt: "Relic Tier List - Hero Wars Alliance",
+      title: "Relic Tier List - Hero Wars Alliance",
+      strong: "Relic Tier List - Hero Wars Alliance",
+      updated: "Updated: December, 2026."
+    },
+    {
       link: "/hero-wars-alliance/characters-guide/agama-en.html",
       src500: "/hero-wars-alliance/images/hero/agama/agama-500px.webp",
       src400: "/hero-wars-alliance/images/hero/agama/agama-400px.webp",
@@ -318,6 +327,7 @@
     pt: {
       updatedPrefix: 'Atualizado:',
       map: {
+        'Relic Tier List': 'Tier List de Relíquias',
         'Hero Upgrade Cost Calculator': 'Calculadora de custos de melhorias de heróis',
         'Titan Upgrade Cost Calculator': 'Calculadora de custos de melhorias de titãs',
       strong: "Lian Astral Reflections Skin+ Event Guide - What to Buy? (English) for Hero Wars Alliance",
@@ -352,6 +362,7 @@
     es: {
       updatedPrefix: 'Actualizado:',
       map: {
+        'Relic Tier List': 'Tier List de Reliquias',
         'Hero Upgrade Cost Calculator': 'Calculadora de costes de mejoras de héroes',
         'Titan Upgrade Cost Calculator': 'Calculadora de costes de mejoras de titanes',
         'Lian Astral Reflections Skin+ Event Guide - What to Buy? (English) for Hero Wars Alliance': 'Guía del Evento Lian Astral Reflections Skin+ - ¿Qué Comprar? (Inglés) para Hero Wars Alliance',
@@ -385,6 +396,7 @@
     fr: {
       updatedPrefix: 'Mis à jour:',
       map: {
+        'Relic Tier List': 'Classement des reliques',
         'Hero Upgrade Cost Calculator': 'Calculateur du coût des améliorations de héros',
         'Titan Upgrade Cost Calculator': 'Calculateur du coût des améliorations de titans',
          'Most Players Don’t Know These SECRET FARMS': 'La plupart des joueurs ne connaissent pas ces FERMES SECRÈTES', 
@@ -420,6 +432,7 @@
  de: {
       updatedPrefix: 'Aktualisiert:',
       map: {
+        'Relic Tier List': 'Rangliste der Relikte',
         'Hero Upgrade Cost Calculator': 'Rechner für Helden-Ausbaukosten',
         'Titan Upgrade Cost Calculator': 'Rechner für Titanen-Ausbaukosten',
                  'Most Players Don’t Know These SECRET FARMS': 'Die meisten Spieler kennen diese GEHEIMEN FARMEN nicht', 
@@ -454,6 +467,7 @@
     ja: {
       updatedPrefix: '更新:',
       map: {
+        'Relic Tier List': 'レリック最強ランキング',
         'Hero Upgrade Cost Calculator': 'ヒーロー育成コスト計算ツール',
         'Titan Upgrade Cost Calculator': 'タイタン育成コスト計算ツール',
 'Most Players Don’t Know These SECRET FARMS': 'ほとんどのプレイヤーが知らない秘密の農場', 
