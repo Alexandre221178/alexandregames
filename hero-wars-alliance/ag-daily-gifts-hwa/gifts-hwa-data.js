@@ -1,8 +1,11 @@
 /* npm run update-gifts-hwa - Whats - Bonus_Link: https://hwa.nexters.com/c/ALEXANDREGAMES
-{ date:'2026-12-##', type:'daily', mission:'#', note:'daily|80',
+{ date:'2027-01-##', type:'daily', mission:'#', note:'daily|80',
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
  rewards:['NewGift x0'] },*/
 window.HWA_GIFTS = [ 
+  { date:'2027-01-01', type:'daily', mission:'3-12', note:'daily|80',
+    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+
 { date:'2026-12-31', type:'special', mission:'2-14', note:'until|2027-01-18T01:00:00Z',
        rewards:['elemental-sphere x20', 'large-skin-stone-chest x50', 'summoning-sphere x20', 'energy 2500k', 'emeralds 500k',
   '12-hour-shield x1',  'world-energy x100',  '8h-research-speedup x3', '8h-healing-speedup x3',
