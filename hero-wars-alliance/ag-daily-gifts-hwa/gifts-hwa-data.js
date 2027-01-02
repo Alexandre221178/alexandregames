@@ -3,6 +3,9 @@
     rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
  rewards:['NewGift x0'] },*/
 window.HWA_GIFTS = [
+  { date:'2027-01-02', type:'daily', mission:'2-5', note:'daily|80',
+    rewards:['silver-casket x1', 'energy x20', 'realm-casket x1'] },
+
   { date:'2027-01-01', type:'hub', code:'DUO', note:'until|2027-01-18T01:00:00Z',
   rewards:['summoning-sphere x5', 'gold 250k', 'energy x20'] },
   
